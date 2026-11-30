@@ -1,0 +1,96 @@
+# Bangladesh Civilisation
+
+An interactive, game-like atlas of Bangladesh: 8 divisions, 64 districts, rivers, and sourced facts,
+explored as a strategy-style map. Static site for GitHub Pages. No backend, no build step, no AI APIs,
+no paid services, no runtime third-party requests.
+
+## Architecture
+
+```
+index.html            Map game: stat bar, SVG map, lenses, district panel, game HUD
+atlas.html            Dashboard: sortable tables and division summaries
+about.html            About, credits, licences (links to DATA_SOURCES.md content)
+css/style.css         All styles; CSS custom properties for theme; mobile-first
+js/data.js            loadAll(): fetches every JSON file, merges source registries
+js/map.js             createMap(): SVG renderer (own projection, pan/zoom, no libraries)
+js/ui.js              Stat bar, lenses, legend, district/division panel, search, toasts
+js/app.js             Entry point for index.html: wires data + map + ui + game
+js/atlas.js           Entry point for atlas.html
+js/game-core.js       Pure game logic (no DOM): state, scoring, challenges, achievements
+js/game-ui.js         initGame(): DOM for the game HUD and challenges; uses game-core
+data/admin.json       Canonical register: divisions + districts (ids, names, Bangla names, parent)
+data/geo/*.geojson    divisions, districts, rivers (WGS84, simplified)
+data/stats/*.json     Statistics with per-value source references
+data/knowledge/*.json Sourced facts per division / district
+data/sources/*.json   Source registries (merged at load time; ids must be unique across files)
+scripts/validate.mjs  Data + site validation (run in CI)
+scripts/build-geo.mjs Rebuilds data/geo from upstream (dev-only; uses mapshaper via npx)
+research/             Data-maintenance workflow: proposals, review queue (see research/README.md)
+tests/*.test.mjs      node:test unit tests
+```
+
+Data flow: `data.js` → `{admin, geo:{divisions,districts,rivers}, stats, knowledge, sources}` → `app.js`
+passes it to `createMap`, `ui`, and `initGame`.
+
+## Module contracts (keep stable)
+
+- `js/data.js`: `export async function loadAll(base = 'data/')` → `{ admin, geo, stats, knowledge, sources }`.
+  `sources` is the merged object of every file in `data/sources/` (listed in `data/sources/index.json`).
+- `js/map.js`: `export function createMap(svg, geo, admin)` returns
+  `{ on(event, fn), setFill(fnOrNull), highlight(id, className), clearHighlights(className), focus(id), reset(), getCentroid(id) }`.
+  Events: `'districtclick'` and `'districthover'` with payload `{ id }` (district id or null).
+  District paths carry `data-id` and `data-division`; classes are additive.
+- `js/game-ui.js`: `export function initGame({ map, data, root, hud })` — `root` is `#game-panel`,
+  `hud` is `#game-hud`. It may listen to map events but must not replace them.
+- `js/game-core.js`: pure functions only, importable in Node for tests. State is a plain object;
+  persistence (`localStorage`, wrapped in try/catch) lives in game-ui.js.
+
+## Data standards
+
+- Ids: lowercase ASCII slugs from `data/admin.json`. Never key data by display name.
+- Exactly 8 divisions and 64 districts; every district has exactly one valid `division`.
+- GeoJSON: RFC 7946, WGS84 lon/lat, coordinates rounded to 4 decimals (~11 m), polygons valid,
+  each feature `properties: { id, name, division? , pcode? }`. Divisions are the dissolve of districts.
+- Every statistic is an object, never a bare number:
+  `{ "value": 1234, "unit": "persons", "year": 2022, "source": "<source id>", "status": "verified" }`.
+- Every fact: `{ "category": "history|culture|economy|education|infrastructure|geography|nature",
+  "text": "...", "source": "<source id>", "status": "verified" }`.
+- `status` ∈ `verified` (checked against the cited source) · `unverified` (plausible, not yet checked)
+  · `needs-review` (conflicting or uncertain — human must decide). The UI labels non-verified items.
+- Every `source` id must exist in a registry under `data/sources/` with `title, publisher, url,
+  licence, reference_date, accessed`.
+- No value without a source. Missing data is `null` or absent — never guessed.
+
+## Coding conventions
+
+- Vanilla ES modules, no frameworks, no bundler, no runtime dependencies. Dev tools via `npx` only.
+- All asset paths relative (`./data/...`, never `/data/...`) so the site works under `/<repo>/` on Pages.
+- File names lowercase; paths are case-sensitive on Pages.
+- UI copy in British English; Bangla names shown alongside English where available.
+- Accessibility: semantic HTML, `lang`, labelled controls, keyboard access to districts (focusable
+  paths / search), visible focus, colour is never the only signal, `prefers-reduced-motion` respected,
+  WCAG AA contrast.
+- Wrap every `localStorage` access in try/catch; the site must work without it.
+- Keep functions small; comment only the non-obvious why.
+
+## Development
+
+```
+python -m http.server 8000      # or: npx http-server -c-1  → http://localhost:8000
+npm run validate                # data + links + assets
+npm test                        # unit tests (node:test)
+```
+
+ES modules need an HTTP server; opening files via `file://` will not work.
+
+## Testing requirements
+
+Before every commit that touches data or code: `npm run validate && npm test` must pass.
+`validate` checks: 8 divisions, 64 districts, district→division links, GeoJSON validity and
+id coverage, duplicates/missing records, every source reference resolves, internal links and
+referenced assets exist. CI runs the same on every push and PR; Pages deploys only if it passes.
+
+## Research workflow
+
+See `research/README.md`. Never overwrite a `verified` value without a source that supports the new
+value; conflicts go to `research/review-queue.json` with status `needs-review` for a human.

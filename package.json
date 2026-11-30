@@ -1,0 +1,13 @@
+{
+  "name": "bangladesh-civilisation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive, game-like atlas of Bangladesh's divisions and districts. Static site for GitHub Pages.",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test tests/",
+    "serve": "python -m http.server 8000"
+  },
+  "license": "MIT"
+}

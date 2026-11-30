@@ -1,0 +1,12 @@
+{
+  "bd-gov-admin": {
+    "title": "Bangladesh National Portal — divisions and districts",
+    "publisher": "Government of the People's Republic of Bangladesh (a2i)",
+    "url": "https://bangladesh.gov.bd/",
+    "licence": "Public government information; facts (names, hierarchy) are not copyrightable",
+    "reference_date": "2018-04-02",
+    "accessed": "2026-11-30",
+    "covers": ["data/admin.json"],
+    "notes": "Romanised spellings follow the 2018 Cabinet decision (Chattogram, Cumilla, Barishal, Jashore, Bogura). Older spellings are kept as aliases for matching third-party datasets."
+  }
+}
