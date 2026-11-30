@@ -1,0 +1,24 @@
+name: Research report
+
+on:
+  schedule:
+    - cron: '0 3 1 * *'   # 03:00 UTC on the 1st of each month
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm run validate
+      - run: node scripts/research/report.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: flagged-report
+          path: research/FLAGGED.md

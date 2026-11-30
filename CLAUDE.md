@@ -26,7 +26,9 @@ data/knowledge/*.json Sourced facts per division / district
 data/sources/*.json   Source registries (merged at load time; ids must be unique across files)
 scripts/validate.mjs  Data + site validation (run in CI)
 scripts/build-geo.mjs Rebuilds data/geo from upstream (dev-only; uses mapshaper via npx)
-research/             Data-maintenance workflow: proposals, review queue (see research/README.md)
+scripts/research/     apply.mjs (proposals → data or review queue), report.mjs (→ research/FLAGGED.md)
+research/             Data-maintenance workflow: proposals, review queue, changelog (see research/README.md)
+.claude/agents/       bd-researcher: research subagent that only writes proposal files
 tests/*.test.mjs      node:test unit tests
 ```
 

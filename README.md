@@ -25,6 +25,7 @@ npm test                       # unit tests
 
 - [CLAUDE.md](CLAUDE.md) — architecture, conventions, data standards, testing requirements
 - [DATA_SOURCES.md](DATA_SOURCES.md) — sources, licences, reference dates, limitations
+- [research/README.md](research/README.md) — data-maintenance workflow (proposals → review queue → validated data)
 
 ## Licence
 

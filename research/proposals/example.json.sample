@@ -1,0 +1,32 @@
+{
+  "proposed_by": "bd-researcher agent (Claude Code) | your name",
+  "date": "2026-12-01",
+  "changes": [
+    {
+      "op": "set",
+      "file": "data/stats/districts.json",
+      "pointer": "/meherpur/area_km2",
+      "value": { "label": "Area", "value": 751.62, "unit": "km²", "year": 2011, "status": "verified" },
+      "source": "bbs-zila-meherpur-2022",
+      "evidence": "EXAMPLE — replace with the real locator, e.g. 'Zila Report Meherpur, Table 1.1, p. 3'",
+      "new_source": {
+        "title": "Population and Housing Census 2022 — Zila Report: Meherpur",
+        "publisher": "Bangladesh Bureau of Statistics",
+        "url": "https://bbs.gov.bd/",
+        "licence": "BBS official statistics; free use with attribution",
+        "reference_date": "2022-06-15",
+        "accessed": "2026-12-01",
+        "covers": ["data/stats/districts.json"],
+        "notes": "Example only — replace with the real report URL."
+      }
+    },
+    {
+      "op": "append",
+      "file": "data/knowledge/districts.json",
+      "pointer": "/meherpur/facts",
+      "value": { "category": "history", "text": "Mujibnagar, in Meherpur, is where the Provisional Government of Bangladesh took its oath on 17 April 1971.", "status": "verified" },
+      "source": "bp-meherpur-district",
+      "evidence": "Banglapedia 'Meherpur District', section History"
+    }
+  ]
+}
