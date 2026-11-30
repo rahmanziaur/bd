@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import {
   checkAdmin, checkGeo, checkStats, checkDivisionTotals, checkKnowledge,
   checkSources, collectSourceRefs, checkSite, countStatuses, selfIntersection,
-  checkUpazilaRegister, checkUpazilaTotals, checkLandmarkPlacement,
+  checkUpazilaRegister, checkUpazilaTotals, checkLandmarkPlacement, checkCities, checkUnions, checkLandcover,
 } from '../scripts/validate.mjs';
 
 const fixture = (name) => fileURLToPath(new URL(`./fixtures/${name}`, import.meta.url));
@@ -219,4 +219,33 @@ test('roads need a known class', () => {
   const road = (cls) => ({ type: 'Feature', properties: { id: 'n1', name: 'N1', class: cls }, geometry: { type: 'LineString', coordinates: [[89, 23], [90, 23.5]] } });
   assert.deepEqual(checkGeo({ ...fc([road('national')]), source: 's' }, 'roads', admin).errors, []);
   assert.ok(has(checkGeo({ ...fc([road('motorway')]), source: 's' }, 'roads', admin).errors, /class "motorway"/));
+});
+
+test('cities: needs 8 divisional and 64 district headquarters and valid urban-centre links', () => {
+  const pt = (id, kind, extra = {}) => ({ type: 'Feature', properties: { id, name: id, kind, district: 'dist0', ...extra }, geometry: { type: 'Point', coordinates: [90, 23] } });
+  const good = { features: [pt('cap', 'capital', { urban_centre: 'u1' }), ...Array.from({ length: 7 }, (_, i) => pt(`d${i}`, 'division')), ...Array.from({ length: 56 }, (_, i) => pt(`z${i}`, 'district'))] };
+  const urban = { features: [{ properties: { id: 'u1' } }] };
+  assert.deepEqual(checkCities(good, urban).errors, []);
+  const bad = checkCities({ features: [...good.features.slice(1), pt('x', 'upazila', { urban_centre: 'nope' })] }, urban).errors;
+  assert.ok(has(bad, /8 divisional/) && has(bad, /64 district/) && has(bad, /urban_centre "nope"/));
+});
+
+test('unions: every district file present, parents consistent, index matches', () => {
+  const admin = { ...makeAdmin(), upazilas: [] };
+  admin.upazilas = admin.districts.map((d, i) => ({ id: `u${i}`, name: `U${i}`, district: d.id }));
+  const files = Object.fromEntries(admin.districts.map((d, i) => [`data/geo/unions/${d.id}.geojson`,
+    { type: 'FeatureCollection', source: 's', features: [poly(`n${i}`, square(i), { upazila: `u${i}`, district: d.id })] }]));
+  files['data/geo/unions/index.json'] = { unions: admin.districts.map((d, i) => [`n${i}`, 'x', `u${i}`, d.id]) };
+  assert.deepEqual(checkUnions((rel) => files[rel], admin).errors, []);
+  files['data/geo/unions/dist1.geojson'].features[0].properties.upazila = 'u0'; // belongs to dist0
+  delete files['data/geo/unions/dist2.geojson'];
+  const errs = checkUnions((rel) => files[rel], admin).errors;
+  assert.ok(has(errs, /do not belong to file dist1/) && has(errs, /dist2.geojson is missing/) && has(errs, /index.json lists 64/));
+});
+
+test('land cover: bounds and overlay images are checked', () => {
+  const lc = { source: 's', bounds: [88, 20.5, 92.7, 26.7], treecover: { image: 't.png' }, builtup: { image: 'b.png' } };
+  assert.deepEqual(checkLandcover(lc, () => true).errors, []);
+  const errs = checkLandcover({ ...lc, bounds: [92, 20, 88, 26] }, (rel) => rel.endsWith('t.png')).errors;
+  assert.ok(has(errs, /bounds must be/) && has(errs, /builtup image/));
 });

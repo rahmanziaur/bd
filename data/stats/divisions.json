@@ -56,6 +56,26 @@
    "status": "verified",
    "derived": true,
    "note": "Derived: population / summed district area. BBS Table 01 publishes 688."
+  },
+  "tree_cover_pct": {
+   "label": "Tree cover",
+   "value": 35.4,
+   "unit": "%",
+   "year": 2021,
+   "source": "esa-worldcover-2021",
+   "status": "verified",
+   "derived": true,
+   "note": "Share of the mapped area classed as tree cover or mangrove in ESA WorldCover 2021 (80 m overview)."
+  },
+  "built_up_pct": {
+   "label": "Built-up area",
+   "value": 0.3,
+   "unit": "%",
+   "year": 2021,
+   "source": "esa-worldcover-2021",
+   "status": "verified",
+   "derived": true,
+   "note": "Share of the mapped area classed as built-up in ESA WorldCover 2021 (80 m overview)."
   }
  },
  "chattogram": {
@@ -115,6 +135,26 @@
    "status": "verified",
    "derived": true,
    "note": "Derived: population / summed district area. BBS Table 01 publishes 979."
+  },
+  "tree_cover_pct": {
+   "label": "Tree cover",
+   "value": 64.0,
+   "unit": "%",
+   "year": 2021,
+   "source": "esa-worldcover-2021",
+   "status": "verified",
+   "derived": true,
+   "note": "Share of the mapped area classed as tree cover or mangrove in ESA WorldCover 2021 (80 m overview)."
+  },
+  "built_up_pct": {
+   "label": "Built-up area",
+   "value": 0.8,
+   "unit": "%",
+   "year": 2021,
+   "source": "esa-worldcover-2021",
+   "status": "verified",
+   "derived": true,
+   "note": "Share of the mapped area classed as built-up in ESA WorldCover 2021 (80 m overview)."
   }
  },
  "dhaka": {
@@ -174,6 +214,26 @@
    "status": "verified",
    "derived": true,
    "note": "Derived: population / summed district area. BBS Table 01 publishes 2156."
+  },
+  "tree_cover_pct": {
+   "label": "Tree cover",
+   "value": 35.2,
+   "unit": "%",
+   "year": 2021,
+   "source": "esa-worldcover-2021",
+   "status": "verified",
+   "derived": true,
+   "note": "Share of the mapped area classed as tree cover or mangrove in ESA WorldCover 2021 (80 m overview)."
+  },
+  "built_up_pct": {
+   "label": "Built-up area",
+   "value": 2.8,
+   "unit": "%",
+   "year": 2021,
+   "source": "esa-worldcover-2021",
+   "status": "verified",
+   "derived": true,
+   "note": "Share of the mapped area classed as built-up in ESA WorldCover 2021 (80 m overview)."
   }
  },
  "khulna": {
@@ -233,6 +293,26 @@
    "status": "verified",
    "derived": true,
    "note": "Derived: population / summed district area. BBS Table 01 publishes 781."
+  },
+  "tree_cover_pct": {
+   "label": "Tree cover",
+   "value": 42.8,
+   "unit": "%",
+   "year": 2021,
+   "source": "esa-worldcover-2021",
+   "status": "verified",
+   "derived": true,
+   "note": "Share of the mapped area classed as tree cover or mangrove in ESA WorldCover 2021 (80 m overview)."
+  },
+  "built_up_pct": {
+   "label": "Built-up area",
+   "value": 0.8,
+   "unit": "%",
+   "year": 2021,
+   "source": "esa-worldcover-2021",
+   "status": "verified",
+   "derived": true,
+   "note": "Share of the mapped area classed as built-up in ESA WorldCover 2021 (80 m overview)."
   }
  },
  "mymensingh": {
@@ -292,6 +372,26 @@
    "status": "verified",
    "derived": true,
    "note": "Derived: population / summed district area. BBS Table 01 publishes 1146."
+  },
+  "tree_cover_pct": {
+   "label": "Tree cover",
+   "value": 29.0,
+   "unit": "%",
+   "year": 2021,
+   "source": "esa-worldcover-2021",
+   "status": "verified",
+   "derived": true,
+   "note": "Share of the mapped area classed as tree cover or mangrove in ESA WorldCover 2021 (80 m overview)."
+  },
+  "built_up_pct": {
+   "label": "Built-up area",
+   "value": 0.7,
+   "unit": "%",
+   "year": 2021,
+   "source": "esa-worldcover-2021",
+   "status": "verified",
+   "derived": true,
+   "note": "Share of the mapped area classed as built-up in ESA WorldCover 2021 (80 m overview)."
   }
  },
  "rajshahi": {
@@ -351,6 +451,26 @@
    "status": "verified",
    "derived": true,
    "note": "Derived: population / summed district area. BBS Table 01 publishes 1121."
+  },
+  "tree_cover_pct": {
+   "label": "Tree cover",
+   "value": 28.0,
+   "unit": "%",
+   "year": 2021,
+   "source": "esa-worldcover-2021",
+   "status": "verified",
+   "derived": true,
+   "note": "Share of the mapped area classed as tree cover or mangrove in ESA WorldCover 2021 (80 m overview)."
+  },
+  "built_up_pct": {
+   "label": "Built-up area",
+   "value": 1.5,
+   "unit": "%",
+   "year": 2021,
+   "source": "esa-worldcover-2021",
+   "status": "verified",
+   "derived": true,
+   "note": "Share of the mapped area classed as built-up in ESA WorldCover 2021 (80 m overview)."
   }
  },
  "rangpur": {
@@ -410,6 +530,26 @@
    "status": "verified",
    "derived": true,
    "note": "Derived: population / summed district area. BBS Table 01 publishes 1088."
+  },
+  "tree_cover_pct": {
+   "label": "Tree cover",
+   "value": 26.2,
+   "unit": "%",
+   "year": 2021,
+   "source": "esa-worldcover-2021",
+   "status": "verified",
+   "derived": true,
+   "note": "Share of the mapped area classed as tree cover or mangrove in ESA WorldCover 2021 (80 m overview)."
+  },
+  "built_up_pct": {
+   "label": "Built-up area",
+   "value": 1.4,
+   "unit": "%",
+   "year": 2021,
+   "source": "esa-worldcover-2021",
+   "status": "verified",
+   "derived": true,
+   "note": "Share of the mapped area classed as built-up in ESA WorldCover 2021 (80 m overview)."
   }
  },
  "sylhet": {
@@ -469,6 +609,26 @@
    "status": "verified",
    "derived": true,
    "note": "Derived: population / summed district area. BBS Table 01 publishes 873."
+  },
+  "tree_cover_pct": {
+   "label": "Tree cover",
+   "value": 29.2,
+   "unit": "%",
+   "year": 2021,
+   "source": "esa-worldcover-2021",
+   "status": "verified",
+   "derived": true,
+   "note": "Share of the mapped area classed as tree cover or mangrove in ESA WorldCover 2021 (80 m overview)."
+  },
+  "built_up_pct": {
+   "label": "Built-up area",
+   "value": 0.4,
+   "unit": "%",
+   "year": 2021,
+   "source": "esa-worldcover-2021",
+   "status": "verified",
+   "derived": true,
+   "note": "Share of the mapped area classed as built-up in ESA WorldCover 2021 (80 m overview)."
   }
  }
 }

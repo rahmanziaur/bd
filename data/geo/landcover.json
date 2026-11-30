@@ -1,0 +1,40 @@
+{
+ "source": "esa-worldcover-2021",
+ "bounds": [
+  88.0,
+  20.5,
+  92.7,
+  26.7
+ ],
+ "pixel_m": 445,
+ "treecover": {
+  "image": "treecover.png",
+  "legend": [
+   [
+    0,
+    "#966e46",
+    "No trees"
+   ],
+   [
+    0.35,
+    "#a0af55",
+    "Some trees"
+   ],
+   [
+    1,
+    "#145f2d",
+    "Dense forest / mangrove"
+   ]
+  ]
+ },
+ "builtup": {
+  "image": "builtup.png",
+  "legend": [
+   [
+    0.05,
+    "#eb505f",
+    "Built-up"
+   ]
+  ]
+ }
+}

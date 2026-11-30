@@ -6,11 +6,14 @@ discover every district.
 
 **Live site:** https://rahmanziaur.github.io/bd/
 
-- **Map** (`index.html`): pan/zoom SVG map, rivers, lenses, search in English or Bangla, district panels.
+- **Map** (`index.html`): pan/zoom SVG map of divisions, districts, upazilas and unions; cities, roads, railways,
+  rivers, tree cover; lenses, search in English or Bangla, distance/direction tool, share links.
+- **Earth** (`earth.html`): satellite, 3D terrain and globe views (MapLibre GL, served from this repo; imagery is
+  loaded from EOX/AWS only when you pick those views).
 - **Atlas** (`atlas.html`): division cards and a sortable table of all 64 districts.
 - **About** (`about.html`): how to play, data sources and licences.
 
-Pure static HTML/CSS/JavaScript — no backend, no AI APIs, no tracking, no external requests at runtime.
+Pure static HTML/CSS/JavaScript — no backend, no AI APIs, no tracking. No external requests at runtime except the opt-in satellite/terrain tiles of the Earth view.
 Every figure and fact links to its source; anything not yet checked is labelled.
 
 ## Run locally

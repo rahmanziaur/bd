@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Earth view — DeshDarpan দেশদর্পণ</title>
+  <meta name="description" content="Satellite, 3D terrain and globe views of Bangladesh's divisions, districts, upazilas, unions, cities, roads, rivers and forests.">
+  <meta name="theme-color" content="#0b1622">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/maplibre-gl/maplibre-gl.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/earth.css">
+  <script src="vendor/maplibre-gl/maplibre-gl.js"></script>
+  <script type="module" src="js/earth.js"></script>
+</head>
+<body class="page-map page-earth">
+  <a class="skip-link" href="#search">Skip to map search</a>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="28" height="28"> <span>DeshDarpan <span lang="bn">দেশদর্পণ</span></span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Map</a>
+      <a href="earth.html" aria-current="page">Earth</a>
+      <a href="atlas.html">Atlas</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main id="main" class="map-main earth-main">
+    <h1 class="visually-hidden">DeshDarpan — Earth view: satellite, 3D terrain and globe</h1>
+    <div id="map-stage" class="map-stage">
+      <div id="earth" class="earth" role="region" aria-label="Interactive 3D map of Bangladesh. Drag to pan, scroll to zoom, right-drag or two-finger drag to tilt and rotate."></div>
+
+      <div class="search-box">
+        <label for="search" class="visually-hidden">Search divisions, districts, upazilas and unions (English or Bangla)</label>
+        <input id="search" type="search" placeholder="Search district, upazila, union…" autocomplete="off" spellcheck="false"
+               role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results">
+        <ul id="search-results" role="listbox" aria-label="Search results" hidden></ul>
+      </div>
+
+      <fieldset class="view-modes">
+        <legend class="visually-hidden">View</legend>
+        <label><input type="radio" name="view" value="map" checked> Map</label>
+        <label><input type="radio" name="view" value="satellite"> Satellite</label>
+        <label><input type="radio" name="view" value="terrain"> 3D terrain</label>
+        <label><input type="radio" name="view" value="globe"> Globe</label>
+      </fieldset>
+      <p id="view-note" class="view-note" aria-live="polite" hidden></p>
+
+      <div id="layers" class="layers-control earth-layers"></div>
+      <div class="map-tools" role="group" aria-label="Map tools">
+        <button type="button" id="cities-btn" class="icon-btn" aria-label="Cities and urban areas" title="Cities and urban areas">◆</button>
+        <button type="button" id="measure-btn" class="icon-btn" aria-pressed="false" aria-label="Measure distance and direction" title="Measure distance and direction">⟷</button>
+        <button type="button" id="share-btn" class="icon-btn" aria-label="Share a link to this view" title="Share a link to this view">⤴</button>
+        <button type="button" id="atlas-btn" class="icon-btn" aria-label="Open this place in the 2D atlas map" title="Open in the 2D atlas map">2D</button>
+      </div>
+      <div id="measure-box" class="measure-box" role="region" aria-label="Distance and direction" aria-live="polite" hidden></div>
+      <aside id="info-panel" class="side-panel info-panel" aria-labelledby="panel-title" hidden></aside>
+    </div>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

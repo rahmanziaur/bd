@@ -72,3 +72,29 @@ export function touchesPolygon(lineGeom, g, polyBox = bboxOf(g)) {
   }
   return false;
 }
+
+// ---- distance and direction (WGS84 sphere, mean radius) ----
+const R_KM = 6371.0088;
+const rad = (d) => (d * Math.PI) / 180;
+
+/** Great-circle distance in km between [lon, lat] points (haversine). */
+export function haversineKm([lon1, lat1], [lon2, lat2]) {
+  const a = Math.sin(rad(lat2 - lat1) / 2) ** 2 + Math.cos(rad(lat1)) * Math.cos(rad(lat2)) * Math.sin(rad(lon2 - lon1) / 2) ** 2;
+  return 2 * R_KM * Math.asin(Math.min(1, Math.sqrt(a)));
+}
+
+/** Initial bearing in degrees (0 = north, clockwise) from a to b. */
+export function bearingDeg([lon1, lat1], [lon2, lat2]) {
+  const y = Math.sin(rad(lon2 - lon1)) * Math.cos(rad(lat2));
+  const x = Math.cos(rad(lat1)) * Math.sin(rad(lat2)) - Math.sin(rad(lat1)) * Math.cos(rad(lat2)) * Math.cos(rad(lon2 - lon1));
+  return ((Math.atan2(y, x) * 180) / Math.PI + 360) % 360;
+}
+
+const POINTS = ['N', 'NNE', 'NE', 'ENE', 'E', 'ESE', 'SE', 'SSE', 'S', 'SSW', 'SW', 'WSW', 'W', 'WNW', 'NW', 'NNW'];
+export const compass = (deg) => POINTS[Math.round(deg / 22.5) % 16];
+
+/** Legs of a path: [{ km, bearing }] and the total length in km. */
+export function pathLegs(points) {
+  const legs = points.slice(1).map((p, i) => ({ km: haversineKm(points[i], p), bearing: bearingDeg(points[i], p) }));
+  return { legs, totalKm: legs.reduce((s, l) => s + l.km, 0) };
+}

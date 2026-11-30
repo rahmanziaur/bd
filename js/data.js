@@ -52,12 +52,40 @@ export async function loadAll(base = 'data/') {
   };
 }
 
+const LAYER_FILES = {
+  upazilas: 'geo/upazilas.geojson', roads: 'geo/roads.geojson', railways: 'geo/railways.geojson',
+  waterways: 'geo/waterways.geojson', waterbodies: 'geo/waterbodies.geojson', landmarks: 'geo/landmarks.geojson',
+  cities: 'geo/cities.geojson', urbanCentres: 'geo/urban-centres.geojson', pourashavas: 'geo/pourashavas.geojson',
+  landcover: 'geo/landcover.json',
+};
+
 /** Map detail layers, fetched after the first render. Every file is optional (null when missing). */
 export async function loadLayers(base = 'data/') {
-  const names = ['upazilas', 'roads', 'railways', 'waterways', 'waterbodies', 'landmarks'];
-  const files = await Promise.all(names.map((n) => getJSON(`${base}geo/${n}.geojson`).catch((err) => {
+  const names = Object.keys(LAYER_FILES);
+  const files = await Promise.all(names.map((n) => getJSON(base + LAYER_FILES[n]).catch((err) => {
     console.warn('[data] layer not loaded:', err.message);
     return null;
   })));
   return Object.fromEntries(names.map((n, i) => [n, files[i]]));
+}
+
+const unionCache = new Map();
+/** Union outlines of one district (cached; null when the file is missing). */
+export function loadUnions(districtId, base = 'data/') {
+  if (!unionCache.has(districtId)) {
+    unionCache.set(districtId, getJSON(`${base}geo/unions/${districtId}.geojson`).catch((err) => {
+      console.warn('[data] unions not loaded:', err.message);
+      return null;
+    }));
+  }
+  return unionCache.get(districtId);
+}
+
+let unionIndex = null;
+/** Every union as { id, name, upazila, district } for search (fetched once, on first use). */
+export function loadUnionIndex(base = 'data/') {
+  unionIndex ??= getJSON(`${base}geo/unions/index.json`)
+    .then((j) => j.unions.map(([id, name, upazila, district]) => ({ id, name, upazila, district })))
+    .catch(() => []);
+  return unionIndex;
 }

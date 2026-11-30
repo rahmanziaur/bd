@@ -300,7 +300,8 @@ th[aria-sort="descending"] .sort-btn::after { content: "▼"; color: var(--accen
 .upazila.is-active:focus-visible { stroke: var(--accent); stroke-width: 2px; }
 .upazila.is-selected { fill: rgba(240, 213, 80, .28); stroke: var(--accent); stroke-width: 2.5px; }
 .district.is-parent { stroke: var(--accent); stroke-width: 1.5px; }
-.label-upz { fill: #fff8dc; font-weight: 500; }
+.label-upazila { fill: #fff8dc; font-weight: 500; }
+.label-union { fill: #e8f4ff; font-weight: 400; font-style: italic; }
 
 .waterbody { fill: rgba(92, 200, 255, .5); stroke: #7fd6ff; stroke-width: .6px; vector-effect: non-scaling-stroke; }
 .waterway { fill: none; stroke: #6cc4ef; stroke-opacity: .8; stroke-width: .8px; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; display: none; }
@@ -318,7 +319,7 @@ th[aria-sort="descending"] .sort-btn::after { content: "▼"; color: var(--accen
 
 .landmark { cursor: pointer; }
 .landmark circle { fill: #1a2a3a; stroke: #fff; stroke-width: 1.5px; }
-.landmark .lm-glyph { fill: #fff; font-size: 10px; pointer-events: none; }
+.mk-glyph { fill: #fff; font-size: 10px; pointer-events: none; }
 .lm-heritage circle { fill: #9c4f1f; } .lm-religious circle { fill: #2c7d6b; } .lm-museum circle { fill: #5b4a9e; }
 .lm-nature circle { fill: #2f7a2f; } .lm-landmark circle { fill: #44546a; }
 .landmark:hover circle, .landmark:focus circle { stroke: var(--accent); stroke-width: 2.5px; }
@@ -354,3 +355,73 @@ th[aria-sort="descending"] .sort-btn::after { content: "▼"; color: var(--accen
   .layers-control { top: 204px; z-index: 7; } /* under the bottom-sheet panel, like the zoom buttons */
   .layers-panel fieldset { width: min(250px, calc(100vw - 80px)); }
 }
+
+/* ---- unions, land cover, urban areas, cities, measuring ---- */
+.union { display: none; fill: transparent; stroke: rgba(230, 245, 255, .55); stroke-width: .5px; stroke-dasharray: 2 2; vector-effect: non-scaling-stroke; }
+.map .union.is-active { display: inline; pointer-events: all; cursor: pointer; }
+.union.is-active:hover, .union.is-active:focus { fill: rgba(255, 255, 255, .14); outline: none; }
+.union.is-active:focus-visible { stroke: var(--accent); stroke-width: 2px; stroke-dasharray: none; }
+.union.is-selected { fill: rgba(143, 208, 255, .3); stroke: #8fd0ff; stroke-width: 2.2px; stroke-dasharray: none; }
+.upazila.is-parent { stroke: var(--accent); stroke-width: 1.6px; stroke-dasharray: none; display: inline; }
+
+.overlays, .urban { pointer-events: none; }
+.overlay { image-rendering: auto; }
+.overlay-treecover { opacity: .92; }
+.map:not(.show-treecover) .overlay-treecover, .map:not(.show-builtup) .overlay-builtup { display: none; }
+/* Land cover replaces the division colours so the greens and browns read true */
+.map.show-treecover .district { fill-opacity: .12; }
+
+.urban-centre { fill: rgba(255, 120, 140, .10); stroke: #ff8fa3; stroke-width: 1.2px; stroke-dasharray: 5 3; vector-effect: non-scaling-stroke; }
+.urban-centre.is-selected { fill: rgba(255, 120, 140, .22); stroke-width: 2.4px; }
+.pourashava { fill: rgba(255, 209, 102, .12); stroke: #ffd166; stroke-width: 1px; vector-effect: non-scaling-stroke; }
+.pourashava.is-selected { fill: rgba(255, 209, 102, .3); stroke-width: 2.4px; }
+.hide-urban .urban-centre, .hide-pourashavas .pourashava { display: none; }
+
+.city { cursor: pointer; }
+.city circle { fill: #f6f1e3; stroke: #1b2735; stroke-width: 1.5px; }
+.city-capital circle { fill: #ffd166; } .city-division circle { fill: #ffb347; } .city-district circle { fill: #f6f1e3; }
+.city-upazila circle { fill: #cfd8e3; stroke-width: 1px; }
+.city .mk-glyph { fill: #1b2735; font-size: 9px; }
+.city-label { fill: #fff; font-size: 11.5px; font-weight: 600; paint-order: stroke; stroke: rgba(4, 12, 20, .9); stroke-width: 3px; pointer-events: none; }
+.city-district .city-label { font-weight: 500; font-size: 10.5px; }
+.city-upazila .city-label { font-weight: 400; font-size: 9.5px; fill: #dfe7ef; }
+.map[data-z="0"] .city-district .city-label, .map[data-z="0"] .city-upazila, .map[data-z="1"] .city-upazila .city-label { display: none; }
+.city:hover circle, .city:focus circle { stroke: var(--accent); stroke-width: 2.5px; }
+.city:focus { outline: none; }
+.city.is-selected circle { stroke: var(--accent); stroke-width: 3px; }
+.hide-cities .cities { display: none; }
+
+.map.is-measuring, .map.is-measuring * { cursor: crosshair !important; }
+.measure { pointer-events: none; }
+.measure-casing { fill: none; stroke: rgba(0, 0, 0, .7); stroke-width: 5px; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+.measure-line { fill: none; stroke: #ffe066; stroke-width: 2.5px; stroke-dasharray: 8 5; vector-effect: non-scaling-stroke; stroke-linecap: round; }
+.measure-pt { fill: #ffe066; stroke: #000; stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+
+/* map tools: measure + share */
+.map-tools { position: absolute; top: 204px; right: 12px; z-index: 5; display: flex; flex-direction: column; gap: 6px; }
+.icon-btn[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); background: rgba(240, 213, 80, .12); }
+.measure-box {
+  position: absolute; left: 50%; bottom: 12px; transform: translateX(-50%); z-index: 7; width: min(440px, calc(100% - 24px));
+  background: rgba(20, 37, 54, .97); border: 1px solid var(--accent); border-radius: var(--radius); box-shadow: var(--shadow);
+  padding: 10px 12px; font-size: .88rem;
+}
+.measure-box h2 { font-size: .95rem; margin: 0 0 4px; }
+.measure-total { font-size: 1.15rem; font-weight: 700; color: var(--accent); }
+.measure-legs { margin: 6px 0 0; padding: 0; list-style: none; max-height: 7.5em; overflow-y: auto; }
+.measure-legs li { display: flex; justify-content: space-between; gap: 8px; border-top: 1px solid var(--line); padding: 3px 0; }
+.measure-actions { display: flex; gap: 8px; margin-top: 8px; }
+.btn { padding: 6px 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg-2); color: var(--text); cursor: pointer; font: inherit; }
+.btn:hover { border-color: var(--accent); }
+.legend-landcover { margin-top: 8px; }
+.ramp { height: 10px; border-radius: 3px; background: linear-gradient(90deg, #966e46, #bea05f 15%, #a0af55 35%, #50964a 60%, #145f2d); }
+.ramp-labels { display: flex; justify-content: space-between; font-size: .72rem; color: var(--muted); }
+.view-switch { position: absolute; top: 60px; left: 12px; z-index: 4; display: flex; gap: 4px; }
+.view-switch a, .view-switch span { padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); background: rgba(20, 37, 54, .95); font-size: .82rem; text-decoration: none; color: var(--text); }
+.view-switch [aria-current] { border-color: var(--accent); color: var(--accent); }
+@media (max-width: 640px) {
+  .map-tools { top: 252px; z-index: 7; }
+  .view-switch { top: 56px; }
+}
+/* Country view stays readable: towns, landmarks and urban outlines appear from the first zoom step. */
+.map[data-z="0"] .city-district, .map[data-z="0"] .landmark, .map[data-z="0"] .urban-centre { display: none; }
+.map[data-z="0"] .landmark.is-selected, .map[data-z="0"] .city.is-selected, .map[data-z="0"] .urban-centre.is-selected { display: inline; }

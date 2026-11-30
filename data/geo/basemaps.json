@@ -1,0 +1,19 @@
+{
+ "_comment": "Third-party tile services used only by earth.html, and only after the visitor picks Satellite, 3D terrain or Globe.",
+ "satellite": {
+  "source": "eox-s2cloudless-2016",
+  "tiles": ["https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg"],
+  "tileSize": 256,
+  "maxzoom": 14,
+  "attribution": "<a href=\"https://s2maps.eu\" target=\"_blank\" rel=\"noopener\">Sentinel-2 cloudless 2016</a> by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), CC BY 4.0"
+ },
+ "terrain": {
+  "source": "aws-terrain-tiles",
+  "tiles": ["https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png"],
+  "encoding": "terrarium",
+  "tileSize": 256,
+  "maxzoom": 13,
+  "exaggeration": 1.8,
+  "attribution": "Elevation: <a href=\"https://registry.opendata.aws/terrain-tiles/\" target=\"_blank\" rel=\"noopener\">Terrain Tiles</a> (Mapzen, AWS Open Data; SRTM, GMTED2010, ETOPO1)"
+ }
+}

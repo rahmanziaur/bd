@@ -17,6 +17,7 @@
     <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="28" height="28"> <span>DeshDarpan <span lang="bn">দেশদর্পণ</span></span></a>
     <nav class="site-nav" aria-label="Main">
       <a href="index.html" aria-current="page">Map</a>
+      <a href="earth.html">Earth</a>
       <a href="atlas.html">Atlas</a>
       <a href="about.html">About</a>
     </nav>
@@ -46,6 +47,13 @@
       </div>
 
       <div id="layers" class="layers-control"></div>
+      <div class="map-tools" role="group" aria-label="Map tools">
+        <button type="button" id="cities-btn" class="icon-btn" aria-label="Cities and urban areas" title="Cities and urban areas">◆</button>
+        <button type="button" id="measure-btn" class="icon-btn" aria-pressed="false" aria-label="Measure distance and direction" title="Measure distance and direction">⟷</button>
+        <button type="button" id="share-btn" class="icon-btn" aria-label="Share a link to this view" title="Share a link to this view">⤴</button>
+      </div>
+      <div id="measure-box" class="measure-box" role="region" aria-label="Distance and direction" aria-live="polite" hidden></div>
+      <nav class="view-switch" aria-label="Map view"><span aria-current="page">Atlas 2D</span><a id="earth-link" href="earth.html">Earth · satellite &amp; 3D</a></nav>
       <section id="legend" class="legend" aria-label="Legend" aria-live="polite"></section>
       <div id="minimap" class="minimap" title="Overview — click to move the view"></div>
 

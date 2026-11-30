@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { pointInGeometry, touchesPolygon, bboxOf, placedInDistrict, distanceKm } from '../js/geo-util.js';
+import { pointInGeometry, touchesPolygon, bboxOf, placedInDistrict, distanceKm, haversineKm, bearingDeg, compass, pathLegs } from '../js/geo-util.js';
 
 // 10×10 square with a 2×2 hole in the middle
 const sq = { type: 'Polygon', coordinates: [[[0, 0], [10, 0], [10, 10], [0, 10], [0, 0]], [[4, 4], [6, 4], [6, 6], [4, 6], [4, 4]]] };
@@ -29,4 +29,17 @@ test('placedInDistrict: inside, near-coast gap, and inside a neighbour', () => {
   assert.equal(placedInDistrict([90.05, 21.9], own, [other]), false); // ~11 km offshore
   assert.equal(placedInDistrict([90.15, 22.05], own, [other]), false); // in the neighbour
   assert.ok(Math.abs(distanceKm([90.05, 21.99], own) - 1.11) < 0.05);
+});
+
+test('distance and bearing: Dhaka → Chattogram and cardinal directions', () => {
+  const dhaka = [90.4125, 23.8103], ctg = [91.8317, 22.3569];
+  const km = haversineKm(dhaka, ctg);
+  assert.ok(km > 210 && km < 220, `Dhaka–Chattogram straight line ≈ 214 km, got ${km}`);
+  assert.equal(compass(bearingDeg(dhaka, ctg)), 'SE');
+  assert.ok(Math.abs(bearingDeg([90, 23], [90, 24])) < 1e-9); // due north
+  assert.ok(Math.abs(bearingDeg([90, 23], [91, 23]) - 90) < 0.5); // east
+  assert.equal(compass(359), 'N');
+  const { legs, totalKm } = pathLegs([dhaka, ctg, dhaka]);
+  assert.equal(legs.length, 2);
+  assert.ok(Math.abs(totalKm - 2 * km) < 1e-9);
 });

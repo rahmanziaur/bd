@@ -13,7 +13,8 @@ export const SOURCE_FIELDS = ['title', 'publisher', 'url', 'licence', 'reference
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 export const LANDMARK_KINDS = ['heritage', 'religious', 'museum', 'nature', 'landmark'];
 export const ROAD_CLASSES = ['national', 'regional', 'zila'];
-export const LAYER_KINDS = ['roads', 'railways', 'waterways', 'waterbodies', 'landmarks'];
+export const LAYER_KINDS = ['roads', 'railways', 'waterways', 'waterbodies', 'landmarks', 'cities', 'urban-centres', 'pourashavas'];
+export const CITY_KINDS = ['capital', 'division', 'district', 'upazila'];
 const isObj = (x) => x !== null && typeof x === 'object' && !Array.isArray(x);
 const isComment = (k) => k.startsWith('_'); // "_comment" etc. are allowed in any JSON object
 const result = () => ({ errors: [], warnings: [], info: [] });
@@ -162,9 +163,11 @@ function checkGeometry(g, label, r) {
 const ALLOWED = {
   rivers: ['LineString', 'MultiLineString', 'Polygon', 'MultiPolygon'],
   roads: ['LineString', 'MultiLineString'], railways: ['LineString', 'MultiLineString'], waterways: ['LineString', 'MultiLineString'],
-  landmarks: ['Point'],
+  landmarks: ['Point'], cities: ['Point'],
 };
 const REGISTERED = { districts: 'districts', divisions: 'divisions', upazilas: 'upazilas' };
+// kinds whose features need a name but whose files are not under a single registry check
+const NAMED_ONLY = new Set(['unions']);
 
 /** kind: 'districts' | 'divisions' | 'upazilas' | 'rivers' | 'roads' | 'railways' | 'waterways' | 'waterbodies' | 'landmarks' */
 export function checkGeo(fc, kind, admin) {
@@ -195,6 +198,13 @@ export function checkGeo(fc, kind, admin) {
       if (!idx.districts.has(p.district)) r.errors.push(`${label}: unknown district ${JSON.stringify(p.district)}`);
       if (!p.source) r.errors.push(`${label}: missing properties.source`);
     }
+    if (kind === 'cities') {
+      if (!CITY_KINDS.includes(p.kind)) r.errors.push(`${label}: kind ${JSON.stringify(p.kind)} not one of ${CITY_KINDS.join('|')}`);
+      if (!idx.districts.has(p.district)) r.errors.push(`${label}: unknown district ${JSON.stringify(p.district)}`);
+      for (const k of ['upazila', 'city_corporation']) if (p[k] !== undefined && !idx.upazilas.has(p[k])) r.errors.push(`${label}: ${k} ${JSON.stringify(p[k])} is not an upazila id`);
+    }
+    if (kind === 'urban-centres' && !(Number.isFinite(p.area_km2) && Number.isFinite(p.population_2025))) r.errors.push(`${label}: needs numeric area_km2 and population_2025`);
+    if (kind === 'pourashavas' && !idx.districts.has(p.district)) r.errors.push(`${label}: unknown district ${JSON.stringify(p.district)}`);
     if (kind === 'upazilas' && idx.upazilaDistrict.has(id) && p.district !== idx.upazilaDistrict.get(id)) {
       r.errors.push(`${label}: properties.district ${JSON.stringify(p.district)} ≠ register "${idx.upazilaDistrict.get(id)}"`);
     }
@@ -226,6 +236,59 @@ export function checkLandmarkPlacement(landmarks, districtsGeo, knowledge) {
     if (!knowledge?.[p.district]?.landmarks?.some((l) => l.name === p.name)) r.warnings.push(`landmark "${p.id}" has no matching entry in data/knowledge/districts.json`);
   }
   r.info.push(`${landmarks?.features?.length ?? 0} landmarks placed`);
+  return r;
+}
+
+/** Headquarters: exactly 8 divisional (incl. the capital) and 64 district towns; urban-centre links resolve. */
+export function checkCities(cities, urban) {
+  const r = result();
+  const fs = cities?.features ?? [];
+  const n = (k) => fs.filter((f) => f.properties?.kind === k).length;
+  if (n('capital') + n('division') !== 8) r.errors.push(`expected 8 divisional headquarters (incl. the capital), found ${n('capital') + n('division')}`);
+  if (n('capital') + n('division') + n('district') !== 64) r.errors.push(`expected 64 district headquarters, found ${n('capital') + n('division') + n('district')}`);
+  const ucs = new Set((urban?.features ?? []).map((f) => f.properties?.id));
+  for (const f of fs) if (f.properties?.urban_centre && !ucs.has(f.properties.urban_centre)) r.errors.push(`city "${f.properties.id}": urban_centre "${f.properties.urban_centre}" not in urban-centres.geojson`);
+  r.info.push(`${n('capital')} capital, ${n('division')} divisional, ${n('district')} district, ${n('upazila')} upazila HQs`);
+  return r;
+}
+
+/** Union files (one per district) and their search index. readJson(rel) → parsed JSON or undefined. */
+export function checkUnions(readJson, admin) {
+  const r = result();
+  const idx = adminIndex(admin);
+  const ids = new Set();
+  let count = 0;
+  for (const d of idx.districts) {
+    const fc = readJson(`data/geo/unions/${d}.geojson`);
+    if (!fc) { r.errors.push(`data/geo/unions/${d}.geojson is missing`); continue; }
+    const g = checkGeo(fc, 'unions', admin);
+    r.errors.push(...g.errors.map((m) => `${d}: ${m}`));
+    for (const f of fc.features ?? []) {
+      const p = f.properties ?? {};
+      count++;
+      if (ids.has(p.id)) r.errors.push(`duplicate union id "${p.id}"`);
+      ids.add(p.id);
+      if (idx.upazilaDistrict.get(p.upazila) !== d || p.district !== d) r.errors.push(`union "${p.id}": upazila "${p.upazila}" / district "${p.district}" do not belong to file ${d}`);
+    }
+  }
+  const index = readJson('data/geo/unions/index.json');
+  if (!index) r.errors.push('data/geo/unions/index.json is missing');
+  else if (index.unions?.length !== count || index.unions.some(([id]) => !ids.has(id))) r.errors.push(`index.json lists ${index.unions?.length} unions; the district files hold ${count}`);
+  r.info.push(`${count} unions in ${idx.districts.size} files`);
+  return r;
+}
+
+/** landcover.json: bounds inside the country box and both overlay images present. */
+export function checkLandcover(lc, exists) {
+  const r = result();
+  const b = lc?.bounds;
+  if (!Array.isArray(b) || b.length !== 4 || !b.every(Number.isFinite) || b[0] >= b[2] || b[1] >= b[3]) r.errors.push('bounds must be [west, south, east, north]');
+  else if (b[0] < BBOX.minLon || b[2] > BBOX.maxLon || b[1] < BBOX.minLat || b[3] > BBOX.maxLat) r.errors.push('bounds fall outside the Bangladesh bbox');
+  for (const k of ['treecover', 'builtup']) {
+    const img = lc?.[k]?.image;
+    if (!img || !exists(`data/geo/${img}`)) r.errors.push(`${k} image ${JSON.stringify(img)} is missing`);
+  }
+  if (!lc?.source) r.errors.push('missing "source"');
   return r;
 }
 
@@ -428,7 +491,7 @@ function walkFiles(dir, root, pred, out = []) {
   let names;
   try { names = readdirSync(join(root, dir)); } catch { return out; }
   for (const n of names) {
-    if (n === '.git' || n === 'node_modules' || n === '_site') continue;
+    if (n === '.git' || n === 'node_modules' || n === '_site' || n === '.cache' || n === 'vendor') continue; // build cache and vendored libraries are not ours to lint
     const rel = dir ? `${dir}/${n}` : n;
     if (rel === 'tests/fixtures') continue; // deliberately broken validator fixtures
     if (statSync(join(root, rel)).isDirectory()) walkFiles(rel, root, pred, out);
@@ -559,6 +622,9 @@ export function runAll(root) {
   const knowledge = {};
   for (const kind of ['divisions', 'districts']) knowledge[kind] = withLoad(`Knowledge data/knowledge/${kind}.json`, `data/knowledge/${kind}.json`, (d) => checkKnowledge(d, kind, admin));
   group('Landmarks placed inside their districts', checkLandmarkPlacement(geo.landmarks, geo.districts, knowledge.districts));
+  group('Cities and towns (headquarters, links)', checkCities(geo.cities, geo['urban-centres']));
+  group('Unions (data/geo/unions/)', checkUnions((rel) => { try { return exists(rel) ? JSON.parse(readFileSync(join(root, rel), 'utf8')) : undefined; } catch { return undefined; } }, admin));
+  withLoad('Land cover overlays (data/geo/landcover.json)', 'data/geo/landcover.json', (d) => checkLandcover(d, exists));
 
   // Sources: registry files listed in index.json, refs collected from every JSON/GeoJSON under data/
   const sr = result();
@@ -580,7 +646,7 @@ export function runAll(root) {
   group('Sources (data/sources/)', { errors: [...sr.errors, ...s.errors], warnings: [...sr.warnings, ...s.warnings], info: s.info });
 
   const site = checkSite(root);
-  for (const p of ['index.html', 'atlas.html', 'about.html']) if (!exists(p)) site.errors.unshift(`${p} is missing`);
+  for (const p of ['index.html', 'earth.html', 'atlas.html', 'about.html', 'vendor/maplibre-gl/maplibre-gl.js']) if (!exists(p)) site.errors.unshift(`${p} is missing`);
   group('Site links and assets', site);
 
   const counts = countStatuses([stats, knowledge]);

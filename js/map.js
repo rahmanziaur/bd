@@ -61,7 +61,13 @@ function el(tag, attrs, parent) {
 
 // Shape glyphs so landmark kinds differ by more than colour (legend in the Layers panel).
 export const GLYPH = { heritage: '♜', religious: '✦', museum: '▣', nature: '▲', landmark: '●' };
-const clickEvent = (t) => (t.classList.contains('upazila') ? 'upazilaclick' : t.classList.contains('landmark') ? 'landmarkclick' : 'districtclick');
+export const CITY_GLYPH = { capital: '★', division: '◆', district: '■', upazila: '' };
+const CITY_R = { capital: 10, division: 9, district: 6.5, upazila: 3.5 };
+// Clickable things, in the order a click resolves them; each emits '<kind>click' with { id }.
+const KINDS = ['district', 'upazila', 'union', 'landmark', 'city'];
+const PICKABLE = KINDS.map((k) => '.' + k).join(', ');
+const clickEvent = (t) => `${KINDS.find((k) => t.classList.contains(k))}click`;
+export const unproject = ([x, y]) => [x / (K * S), -y / S];
 
 const reducedMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 
@@ -78,17 +84,26 @@ export function createMap(svg, geo, admin) {
   svg.classList.add('map');
   // Drawing order, bottom to top. Detail layers are filled later by addLayers().
   const gDist = el('g', { class: 'districts' }, svg);
+  const gOver = el('g', { class: 'overlays', 'aria-hidden': 'true' }, svg);
+  const gUrban = el('g', { class: 'urban', 'aria-hidden': 'true' }, svg);
   const gUpz = el('g', { class: 'upazilas' }, svg);
+  const gUni = el('g', { class: 'unions' }, svg);
   const gWater = el('g', { class: 'waterbodies', 'aria-hidden': 'true' }, svg);
   const gWays = el('g', { class: 'waterways', 'aria-hidden': 'true' }, svg);
   const gRiv = el('g', { class: 'rivers', 'aria-hidden': 'true' }, svg);
   const gRoads = el('g', { class: 'roads', 'aria-hidden': 'true' }, svg);
   const gRail = el('g', { class: 'railways', 'aria-hidden': 'true' }, svg);
   const gDiv = el('g', { class: 'division-borders', 'aria-hidden': 'true' }, svg);
+  const gCity = el('g', { class: 'cities' }, svg);
   const gLm = el('g', { class: 'landmarks' }, svg);
   const gLab = el('g', { class: 'labels', 'aria-hidden': 'true' }, svg);
-  const upz = new Map(); // id → { path, bbox, label, need, district, active, shown }
-  const marks = new Map(); // landmark id → { g, x, y }
+  const gMeasure = el('g', { class: 'measure', 'aria-hidden': 'true' }, svg);
+  // Sub-units shown inside a selected parent: upazilas of a district, unions of an upazila.
+  const units = { upazila: new Map(), union: new Map() }; // id → { path, bbox, label, need, parent, active, shown }
+  const unitGroup = { upazila: gUpz, union: gUni };
+  const marks = { landmark: new Map(), city: new Map() }; // id → { g, x, y }
+  const areas = new Map(); // urban-centre / pourashava id → path
+  let measuring = false;
 
   const features = new Map(); // id → { path, bbox, centroid, label, need, shown }
   let full = null;
@@ -148,12 +163,14 @@ export function createMap(svg, geo, admin) {
       const show = s >= f.need;
       if (show !== f.shown) { f.shown = show; f.label.style.display = show ? '' : 'none'; }
     }
-    for (const u of upz.values()) {
+    for (const map of Object.values(units)) for (const u of map.values()) {
       const show = u.active && s >= u.need;
       if (show !== u.shown) { u.shown = show; u.label.style.display = show ? '' : 'none'; }
     }
     const k = (1 / s).toFixed(4);
-    for (const m of marks.values()) m.g.setAttribute('transform', `translate(${m.x} ${m.y}) scale(${k})`);
+    for (const map of Object.values(marks)) for (const m of map.values()) m.g.setAttribute('transform', `translate(${m.x} ${m.y}) scale(${k})`);
+    gMeasure.setAttribute('data-k', k);
+    for (const c of gMeasure.querySelectorAll('circle')) c.setAttribute('r', (5 / s).toFixed(4));
     const zoom = home.w / view.w; // CSS shows minor roads and rivers only when zoomed in
     svg.dataset.z = zoom >= 6 ? 2 : zoom >= 2.5 ? 1 : 0;
     emit('viewchange', { view: { ...view }, home: { ...home } });
@@ -211,7 +228,7 @@ export function createMap(svg, geo, admin) {
     rect = svg.getBoundingClientRect();
     pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
     if (pts.size === 1) {
-      downTarget = e.target.closest?.('.district, .upazila, .landmark');
+      downTarget = measuring ? null : e.target.closest?.(PICKABLE);
       moved = false;
       startPt = { x: e.clientX, y: e.clientY };
     } else pinch = null;
@@ -245,7 +262,10 @@ export function createMap(svg, geo, admin) {
     pinch = null;
     if (pts.size === 0) {
       svg.classList.remove('dragging');
-      if (!moved && downTarget && e.type === 'pointerup') emit(clickEvent(downTarget), { id: downTarget.dataset.id });
+      if (!moved && e.type === 'pointerup') {
+        if (measuring) { const u = toUser(e.clientX, e.clientY); emit('mapclick', { lonlat: unproject([u.x, u.y]) }); }
+        else if (downTarget) emit(clickEvent(downTarget), { id: downTarget.dataset.id });
+      }
       downTarget = null;
     }
   };
@@ -267,14 +287,16 @@ export function createMap(svg, geo, admin) {
   gDist.addEventListener('pointerleave', () => setHover(null));
   gDist.addEventListener('focusin', (e) => setHover(e.target.dataset.id ?? null));
   gDist.addEventListener('focusout', () => setHover(null));
-  let upzHovered = null;
-  const setUpzHover = (id) => { if (id !== upzHovered) { upzHovered = id; emit('upazilahover', { id }); } };
-  gUpz.addEventListener('pointerover', (e) => { if (!pts.size) setUpzHover(e.target.closest('.upazila')?.dataset.id ?? null); });
-  gUpz.addEventListener('pointerleave', () => setUpzHover(null));
-  gUpz.addEventListener('focusin', (e) => setUpzHover(e.target.dataset.id ?? null));
-  gUpz.addEventListener('focusout', () => setUpzHover(null));
+  for (const [kind, g] of Object.entries(unitGroup)) {
+    let last = null;
+    const set = (id) => { if (id !== last) { last = id; emit(`${kind}hover`, { id }); } };
+    g.addEventListener('pointerover', (e) => { if (!pts.size) set(e.target.closest('.' + kind)?.dataset.id ?? null); });
+    g.addEventListener('pointerleave', () => set(null));
+    g.addEventListener('focusin', (e) => set(e.target.dataset.id ?? null));
+    g.addEventListener('focusout', () => set(null));
+  }
   svg.addEventListener('keydown', (e) => {
-    const t = e.target.closest?.('.district, .upazila, .landmark');
+    const t = e.target.closest?.(PICKABLE);
     if (t && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); emit(clickEvent(t), { id: t.dataset.id }); }
     else if (e.key === '+' || e.key === '=') api.zoomBy(1.5);
     else if (e.key === '-') api.zoomBy(1 / 1.5);
@@ -302,12 +324,14 @@ export function createMap(svg, geo, admin) {
     setView(v) { animateTo({ ...view, ...v }); },
     getCentroid(id) { const c = features.get(id)?.centroid; return c ? { ...c } : null; },
 
-    // ---- detail layers (upazilas, roads, rail, water, landmarks) ----
+    // ---- detail layers (upazilas, unions, roads, rail, water, landmarks, cities, overlays) ----
     addLayers(L) { addLayers(L); apply(); },
-    /** Makes the upazilas of one district (or none: null) visible, clickable and focusable. */
-    showUpazilasOf(districtId) {
-      for (const u of upz.values()) {
-        const on = u.district === districtId;
+    /** Adds union outlines (one district file at a time; repeats are ignored). */
+    addUnions(fc) { addUnits('union', fc, 'upazila', (p) => `${p.name} union`); apply(); },
+    /** Makes the sub-units of one parent (or none: null) visible, clickable and focusable. */
+    showUnitsOf(kind, parentId) {
+      for (const u of units[kind].values()) {
+        const on = u.parent === parentId;
         if (on === u.active) continue;
         u.active = on;
         u.path.classList.toggle('is-active', on);
@@ -315,14 +339,85 @@ export function createMap(svg, geo, admin) {
       }
       render();
     },
-    highlightUpazila(id, className) { upz.get(id)?.path.classList.add(className); },
-    clearUpazilaHighlights(className) { for (const u of upz.values()) u.path.classList.remove(className); },
-    focusUpazila(id) { const u = upz.get(id); if (u) animateTo(fitBox(u.bbox)); },
-    highlightLandmark(id, className) { marks.get(id)?.g.classList.add(className); },
-    clearLandmarkHighlights(className) { for (const m of marks.values()) m.g.classList.remove(className); },
-    focusLandmark(id) { const m = marks.get(id); if (m) animateTo(fitBox([m.x - 6, m.y - 6, m.x + 6, m.y + 6])); },
-    setLayer(name, on) { svg.classList.toggle(`hide-${name}`, !on); },
+    showUpazilasOf(districtId) { api.showUnitsOf('upazila', districtId); },
+    highlightUnit(kind, id, className) { units[kind].get(id)?.path.classList.add(className); },
+    clearUnitHighlights(kind, className) { for (const u of units[kind].values()) u.path.classList.remove(className); },
+    focusUnit(kind, id) { const u = units[kind].get(id); if (u) animateTo(fitBox(u.bbox)); },
+    highlightUpazila(id, className) { api.highlightUnit('upazila', id, className); },
+    clearUpazilaHighlights(className) { api.clearUnitHighlights('upazila', className); },
+    focusUpazila(id) { api.focusUnit('upazila', id); },
+    highlightMarker(kind, id, className) { marks[kind].get(id)?.g.classList.add(className); },
+    clearMarkerHighlights(kind, className) { for (const m of marks[kind].values()) m.g.classList.remove(className); },
+    focusMarker(kind, id, span = 6) { const m = marks[kind].get(id); if (m) animateTo(fitBox([m.x - span, m.y - span, m.x + span, m.y + span])); },
+    highlightLandmark(id, className) { api.highlightMarker('landmark', id, className); },
+    clearLandmarkHighlights(className) { api.clearMarkerHighlights('landmark', className); },
+    focusLandmark(id) { api.focusMarker('landmark', id); },
+    highlightArea(id, className) { areas.get(id)?.classList.add(className); },
+    clearAreaHighlights(className) { for (const p of areas.values()) p.classList.remove(className); },
+    focusArea(id) { const p = areas.get(id); if (p) animateTo(fitBox(p.__bbox)); },
+    setLayer(name, on) { svg.classList.toggle(`hide-${name}`, !on); svg.classList.toggle(`show-${name}`, on); },
+    /** Raster overlay (PNG in plain lon/lat), bounds = [west, south, east, north]. */
+    addOverlay(name, href, [w, s, e, n]) {
+      const [x0, y0] = project([w, n]), [x1, y1] = project([e, s]);
+      el('image', { href, x: x0, y: y0, width: (x1 - x0).toFixed(3), height: (y1 - y0).toFixed(3), preserveAspectRatio: 'none', class: `overlay overlay-${name}` }, gOver);
+    },
+    // ---- measuring: map clicks emit 'mapclick' { lonlat } instead of selecting ----
+    setMeasuring(on) { measuring = on; svg.classList.toggle('is-measuring', on); },
+    drawMeasure(points) {
+      gMeasure.replaceChildren();
+      if (!points.length) return;
+      const xy = points.map(project);
+      if (xy.length > 1) {
+        el('path', { d: 'M' + xy.map((p) => p.join(',')).join('L'), class: 'measure-casing' }, gMeasure);
+        el('path', { d: 'M' + xy.map((p) => p.join(',')).join('L'), class: 'measure-line' }, gMeasure);
+      }
+      const r = (5 / scale()).toFixed(4);
+      for (const [x, y] of xy) el('circle', { cx: x, cy: y, r, class: 'measure-pt' }, gMeasure);
+    },
+    /** Centre and zoom (1 = whole country) for share links. */
+    getCenter() {
+      const [lon, lat] = unproject([view.x + view.w / 2, view.y + view.h / 2]);
+      return { lon: +lon.toFixed(4), lat: +lat.toFixed(4), zoom: +(home.w / view.w).toFixed(2) };
+    },
+    setCenter({ lon, lat, zoom }, animate = false) {
+      const [x, y] = project([lon, lat]);
+      const w = home.w / Math.max(zoom || 1, 0.8);
+      const v = { x: x - w / 2, y: y - w / aspect / 2, w, h: w / aspect };
+      if (animate) animateTo(v); else { view = clamp(v); render(); }
+    },
   };
+
+  function addUnits(kind, fc, parentKey, describe) {
+    const map = units[kind];
+    for (const f of fc?.features ?? []) {
+      const p = f.properties ?? {};
+      const pg = projectGeometry(f.geometry);
+      if (!p.id || !pg.parts.length || map.has(p.id)) continue;
+      const bbox = bboxOf(pg.parts);
+      const c = pg.outers.map(ringCentroid).sort((a, b) => b.area - a.area)[0];
+      const path = el('path', {
+        d: toPath(pg), class: kind, 'data-id': p.id, [`data-${parentKey}`]: p[parentKey],
+        tabindex: -1, role: 'button', 'aria-label': describe(p),
+      }, unitGroup[kind]);
+      const label = el('text', { x: c.x.toFixed(2), y: c.y.toFixed(2), class: `label label-${kind}` }, gLab);
+      label.textContent = p.name;
+      label.style.display = 'none';
+      const need = (p.name.length * LABEL_PX * 0.58) / Math.max(bbox[2] - bbox[0], 0.01);
+      map.set(p.id, { path, bbox, label, need, parent: p[parentKey], active: false, shown: false });
+    }
+  }
+
+  function marker(kind, f, cls, label, glyph, r) {
+    const p = f.properties ?? {};
+    if (!p.id || f.geometry?.type !== 'Point' || marks[kind].has(p.id)) return;
+    const [x, y] = project(f.geometry.coordinates);
+    const g = el('g', { class: cls, 'data-id': p.id, tabindex: 0, role: 'button', 'aria-label': label }, kind === 'city' ? gCity : gLm);
+    el('title', {}, g).textContent = p.name;
+    el('circle', { r }, g);
+    if (glyph) el('text', { class: 'mk-glyph', 'text-anchor': 'middle', 'dominant-baseline': 'central' }, g).textContent = glyph;
+    if (kind === 'city') el('text', { class: 'city-label', x: r + 3, 'dominant-baseline': 'central' }, g).textContent = p.name;
+    marks[kind].set(p.id, { g, x, y });
+  }
 
   function addLayers(L) {
     const paths = (g, fc, cls) => {
@@ -338,32 +433,23 @@ export function createMap(svg, geo, admin) {
     paths(gRail, L.railways, () => 'rail-base');
     paths(gRail, L.railways, () => 'rail-dash');
 
-    for (const f of L.upazilas?.features ?? []) {
-      const p = f.properties ?? {};
-      const pg = projectGeometry(f.geometry);
-      if (!p.id || !pg.parts.length || upz.has(p.id)) continue;
-      const bbox = bboxOf(pg.parts);
-      const c = pg.outers.map(ringCentroid).sort((a, b) => b.area - a.area)[0];
-      const path = el('path', {
-        d: toPath(pg), class: 'upazila', 'data-id': p.id, 'data-district': p.district,
-        tabindex: -1, role: 'button', 'aria-label': `${p.name} upazila, ${districtsById.get(p.district)?.name ?? p.district} District`,
-      }, gUpz);
-      const label = el('text', { x: c.x.toFixed(2), y: c.y.toFixed(2), class: 'label label-upz' }, gLab);
-      label.textContent = p.name;
-      label.style.display = 'none';
-      const need = (p.name.length * LABEL_PX * 0.58) / Math.max(bbox[2] - bbox[0], 0.01);
-      upz.set(p.id, { path, bbox, label, need, district: p.district, active: false, shown: false });
+    addUnits('upazila', L.upazilas, 'district', (p) => `${p.name} upazila, ${districtsById.get(p.district)?.name ?? p.district} District`);
+    for (const [fc, cls] of [[L.urbanCentres, 'urban-centre'], [L.pourashavas, 'pourashava']]) {
+      for (const f of fc?.features ?? []) {
+        const pg = projectGeometry(f.geometry);
+        if (!pg.parts.length) continue;
+        const path = el('path', { d: toPath(pg), class: cls, 'data-id': f.properties.id }, gUrban);
+        path.__bbox = bboxOf(pg.parts);
+        areas.set(f.properties.id, path);
+      }
     }
-
+    for (const f of L.cities?.features ?? []) {
+      const k = f.properties.kind;
+      marker('city', f, `city city-${k}`, `${f.properties.name}, ${k === 'upazila' ? 'upazila town' : k === 'district' ? 'district town' : k === 'capital' ? 'capital city' : 'divisional city'}`, CITY_GLYPH[k], CITY_R[k]);
+    }
     for (const f of L.landmarks?.features ?? []) {
       const p = f.properties ?? {};
-      if (!p.id || f.geometry?.type !== 'Point' || marks.has(p.id)) continue;
-      const [x, y] = project(f.geometry.coordinates);
-      const g = el('g', { class: `landmark lm-${p.kind ?? 'landmark'}`, 'data-id': p.id, tabindex: 0, role: 'button', 'aria-label': `${p.name}, landmark` }, gLm);
-      el('title', {}, g).textContent = p.name;
-      el('circle', { r: 8 }, g);
-      el('text', { class: 'lm-glyph', 'text-anchor': 'middle', 'dominant-baseline': 'central' }, g).textContent = GLYPH[p.kind] ?? GLYPH.landmark;
-      marks.set(p.id, { g, x, y });
+      marker('landmark', f, `landmark lm-${p.kind ?? 'landmark'}`, `${p.name}, landmark`, GLYPH[p.kind] ?? GLYPH.landmark, 8);
     }
   }
   apply();

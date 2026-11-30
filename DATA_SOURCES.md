@@ -4,7 +4,7 @@ Every dataset in `data/` is listed here with its source, licence, reference date
 The machine-readable registries are in `data/sources/*.json`; every `source` id used in the data must
 exist there (`npm run validate` enforces this). Accessed dates are 2026-11-30 unless stated.
 
-Status of the data at the last validation: **1523 verified · 3 unverified · 9 needs review**
+Status of the data at the last validation: **2681 verified · 3 unverified · 9 needs review**
 (run `npm run validate` for the current count; open items are listed in `research/review-queue.json`).
 
 ## Summary
@@ -20,6 +20,13 @@ Status of the data at the last validation: **1523 verified · 3 unverified · 9 
 | Lakes, reservoirs, haors, wetlands (≥ 1 km²) | `data/geo/waterbodies.geojson` | OpenStreetMap via Overpass API | ODbL 1.0 | 2026-11-30 |
 | Roads (national N, regional R, zila Z) | `data/geo/roads.geojson` | OpenStreetMap via Overpass API | ODbL 1.0 | 2026-11-30 |
 | Railways | `data/geo/railways.geojson` | OpenStreetMap via Overpass API | ODbL 1.0 | 2026-11-30 |
+| Unions and wards (5,160) | `data/geo/unions/*.geojson` | [geoBoundaries gbOpen BGD ADM4](https://www.geoboundaries.org/api/current/gbOpen/BGD/ADM4/) (BBS/OCHA 2015) | CC BY 3.0 IGO | 2015 |
+| Cities and towns (8 divisional, 64 district, 443 upazila HQs) | `data/geo/cities.geojson` | OCHA COD-AB v03 administrative capitals | CC BY-IGO | 2023 |
+| Pourashava outlines (32, partial) | `data/geo/pourashavas.geojson` | OpenStreetMap via Overpass API | ODbL 1.0 | 2026-11-30 |
+| Urban agglomerations (239) with modelled 2025 population | `data/geo/urban-centres.geojson` | [GHSL Urban Centre Database R2024A](https://human-settlement.emergency.copernicus.eu/ghs_ucdb_2024.php) (JRC) | CC BY 4.0 | 2025 |
+| Tree cover and built-up overlays; tree / built-up % per division, district, upazila | `data/geo/treecover.png`, `builtup.png`, `data/stats/*.json` | [ESA WorldCover 2021 v200](https://esa-worldcover.org/en) | CC BY 4.0 | 2021 |
+| Satellite imagery (Earth view only, loaded on request) | not stored | [Sentinel-2 cloudless 2016](https://s2maps.eu) by EOX | CC BY 4.0 | 2016 |
+| Elevation (3D terrain only, loaded on request) | not stored | [AWS Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) (SRTM, GMTED2010, ETOPO1) | open data, attribution | — |
 | Landmark locations (78 of 145 landmarks) | `data/geo/landmarks.geojson` | [Wikidata](https://www.wikidata.org/) coordinates (P625) | CC0 1.0 | 2026-11-30 |
 | District/division population, households, urban share, literacy | `data/stats/districts.json`, `divisions.json` | BBS Population and Housing Census 2022, National Report Vol. I (final, Nov 2023), Tables 01, P02, P14 | BBS official statistics, free use with attribution | Census night 2022-06-14/15 |
 | District areas | `data/stats/districts.json` | BBS Statistical Yearbook Bangladesh 2022, Table 2.02 | as above | 2011 (area basis) |
@@ -50,6 +57,26 @@ Status of the data at the last validation: **1523 verified · 3 unverified · 9 
 - Rivers named only in Bangla in OSM are not in `waterways.geojson`.
 - What an upazila panel lists as "on the map" is worked out in the browser from the simplified lines, so a road
   that only grazes a border may be listed or missed.
+
+### Unions, cities and urban areas
+- Unions are the 2015 BBS edition; they were assigned to 2023 upazilas by location, so union and upazila edges
+  do not always coincide, and new upazilas (e.g. Eidgaon, Lalmai) show their 2015 unions. No union population is
+  given (no reliable open source).
+- City corporations are the 12 "City Corporation" units of the 2023 boundary set; district towns are the
+  official headquarters points. Pourashava outlines exist in OpenStreetMap for only 32 of about 330 pourashavas
+  (mostly Rangpur division), so most towns are shown as points only.
+- GHSL urban centres follow a statistical definition (≥ 1,500 people/km² in contiguous 1 km cells). In dense
+  Bangladesh they can be very large — "Dhaka" covers ~6,600 km² from Gazipur to Narayanganj and parts of Cumilla —
+  and their 2025 population is a model estimate, labelled as such; it is not the city-corporation population.
+
+### Tree cover and built-up
+- ESA WorldCover 2021 at ≈80 m (percentages) and ≈450 m (overlay images); 77% overall accuracy. Village homestead
+  groves count as tree cover where dense; tea gardens and orchards may be classed either way. Mangroves (the
+  Sundarbans) count as tree cover and are excluded from the water-body layer.
+
+### Earth view imagery
+- Satellite tiles are a 2016 cloud-free mosaic and do not show newer construction or river changes. Terrain
+  heights are exaggerated ×1.8. Both are fetched from third-party servers only when the visitor chooses those views.
 
 ### Landmarks
 - Only landmarks already in `data/knowledge/districts.json` are placed. A Wikidata coordinate is used only when it

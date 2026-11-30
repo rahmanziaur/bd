@@ -153,9 +153,12 @@ async function waterRaw() {
   return writeTmp('water-ided.geojson', gj.features.filter((f) => /Polygon/.test(f.geometry?.type)).map((f) => {
     const t = f.properties.tags ?? f.properties;
     const en = [t['name:en'], t.name].find(latin)?.trim(), bn = [t['name:bn'], t.name].find(bengali)?.trim();
+    // Mangrove and swamp forests (the Sundarbans, Ratargul) are tree cover, not water; bare generic
+    // words ("Beel", "flooding") are not names.
+    if (t.wetland === 'mangrove' || /forest|sundarban/i.test(`${t.name} ${t['name:en']}`) || /^(the )?(beel|bil|flooding)$/i.test(en ?? '')) return null;
     const kind = t.natural === 'wetland' ? 'wetland' : (t.water ?? 'lake');
     return { type: 'Feature', properties: { key: en ?? bn ?? '', name_bn: en ? (bn ?? '') : '', kind }, geometry: f.geometry };
-  }).filter((f) => f.properties.key));
+  }).filter((f) => f?.properties.key));
 }
 
 // Unique slug ids for features keyed by a display string (Bangla-only names fall back to "feature").
@@ -274,7 +277,12 @@ ${reg.join(',\n')}
   ]
 }
 `);
-writeFileSync(join(ROOT, 'data', 'stats', 'upazilas.json'), JSON.stringify(upazilaStats(upz.list), null, 1) + '\n');
+// Merge: build-landcover.py adds its own metrics to the same file, so only refresh ours.
+const statsPath = join(ROOT, 'data', 'stats', 'upazilas.json');
+const prevStats = existsSync(statsPath) ? JSON.parse(readFileSync(statsPath, 'utf8')) : {};
+const nextStats = upazilaStats(upz.list);
+for (const id of Object.keys(nextStats)) nextStats[id] = { ...(prevStats[id] ?? {}), ...nextStats[id] };
+writeFileSync(statsPath, JSON.stringify(nextStats, null, 1) + '\n');
 
 if (dist.features.length !== 64 || new Set(dist.features.map((f) => f.properties.id)).size !== 64) fail('districts output is not 64 unique ids');
 if (div.features.length !== 8 || div.features.some((f) => !f.properties.name)) fail('divisions output is not 8 named divisions');

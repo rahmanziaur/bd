@@ -87,5 +87,82 @@
       "data/geo/landmarks.geojson"
     ],
     "notes": "Built by scripts/build-landmarks.mjs: each landmark name already sourced in the knowledge file was searched on Wikidata (label/alias search, then a full-text search limited to items with country Bangladesh and a coordinate). A result is used only when (1) its English label or matched alias names the same place — it contains every word of our name and adds only generic words such as 'museum' or 'ruins' — and (2) its coordinate lies inside the landmark's own district, or in no district (sea or river gap, because the coastline is generalised) within 3 km of it. 78 of 145 landmarks were placed; the rest had no such match and are left off the map rather than placed by guess. The Wikidata item id is stored in properties.wikidata. Bangla names are Wikidata's bn labels. The symbol kind (heritage, religious, museum, nature) is assigned from keywords in the name and the Wikidata description. Coordinates rounded to 4 decimals."
+  },
+  "geoboundaries-bgd-adm4": {
+    "title": "geoBoundaries gbOpen — Bangladesh ADM4 (unions and city wards), boundary ID BGD-ADM4",
+    "publisher": "geoBoundaries (William & Mary geoLab); upstream Bangladesh Bureau of Statistics (BBS) and OCHA ROAP via HDX",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/BGD/ADM4/",
+    "licence": "CC BY 3.0 IGO (attribution: BBS, OCHA ROAP; geoBoundaries)",
+    "reference_date": "2015",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/geo/unions/"
+    ],
+    "notes": "5,160 unions and wards from the 2015 BBS edition (geoBoundaries boundaryYear 2020). The source has names only, so scripts/build-unions.mjs assigns each to the 2023 (OCHA COD-AB v03) upazila containing a point inside it; one union on a changed coastline was assigned to the nearest upazila within 3 km. Because the editions differ, union edges do not always match upazila edges, and unions in upazilas created after 2015 keep their 2015 shape. Names are English as published. Simplified (mapshaper, 80 m), coordinates rounded to 4 decimals; area_km2 is computed from the simplified polygon. Split into one file per district plus a search index."
+  },
+  "osm-bgd-pourashavas": {
+    "title": "OpenStreetMap — pourashava (municipality) boundaries in Bangladesh",
+    "publisher": "OpenStreetMap contributors, queried via the Overpass API",
+    "url": "https://www.openstreetmap.org/copyright",
+    "licence": "ODbL 1.0 — attribution required: \"© OpenStreetMap contributors\"; derived database must remain under ODbL",
+    "reference_date": "2026-11-30",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/geo/pourashavas.geojson"
+    ],
+    "notes": "Administrative boundary relations whose English or local name ends in Pourashava, Paurashava or Municipality, clipped to Bangladesh. Coverage is partial: Bangladesh has about 330 pourashavas and only those mapped as boundaries in OSM appear. Simplified (40 m); area computed from the polygon."
+  },
+  "esa-worldcover-2021": {
+    "title": "ESA WorldCover 10 m 2021 v200 (land cover)",
+    "publisher": "European Space Agency (ESA) WorldCover consortium",
+    "url": "https://esa-worldcover.org/en",
+    "licence": "CC BY 4.0 (© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium)",
+    "reference_date": "2021",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/geo/treecover.png",
+      "data/geo/builtup.png",
+      "data/geo/landcover.json",
+      "data/stats/divisions.json",
+      "data/stats/districts.json",
+      "data/stats/upazilas.json"
+    ],
+    "notes": "Read from the public Cloud-Optimised GeoTIFFs on AWS (tiles N18–N24, E087–E090) at the 1/8 overview (≈80 m) by scripts/build-landcover.py. Tree cover = classes 10 (tree cover) and 95 (mangroves); built-up = class 50. tree_cover_pct and built_up_pct are the exact share of 80 m cells inside each upazila (districts and divisions are sums). The overlay images aggregate to ≈450 m and colour each cell from brown (no trees) to deep green (dense forest or mangrove); cells mostly water are left clear. Map accuracy is about 77% overall (ESA validation); homestead tree groves and tea gardens may be classed as tree cover or cropland."
+  },
+  "ghsl-ucdb-r2024a": {
+    "title": "GHSL Urban Centre Database R2024A (GHS-UCDB), general characteristics, epoch 2025",
+    "publisher": "European Commission, Joint Research Centre (JRC) — Global Human Settlement Layer",
+    "url": "https://human-settlement.emergency.copernicus.eu/ghs_ucdb_2024.php",
+    "licence": "CC BY 4.0 (© European Union)",
+    "reference_date": "2025",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/geo/urban-centres.geojson"
+    ],
+    "notes": "Urban centres are contiguous 1 km cells with at least 1,500 inhabitants per km² and 50,000 people in total (Degree of Urbanisation). Population (GC_POP_TOT_2025) is modelled from satellite-derived built-up area and census inputs, not a census count. In densely settled Bangladesh some centres join many towns: \"Dhaka\" covers about 6,600 km² from Gazipur and Narsingdi to Narayanganj and parts of Cumilla. Read remotely from the published GeoPackage (version 1.1) and reprojected from Mollweide to WGS84; 239 centres in Bangladesh."
+  },
+  "eox-s2cloudless-2016": {
+    "title": "Sentinel-2 cloudless 2016 (s2cloudless_3857) — satellite imagery tiles, Earth view only",
+    "publisher": "EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016)",
+    "url": "https://s2maps.eu",
+    "licence": "CC BY 4.0",
+    "reference_date": "2016",
+    "accessed": "2026-11-30",
+    "covers": [
+      "earth.html (Satellite, 3D terrain and Globe views)"
+    ],
+    "notes": "Not stored in this repository: tiles are requested from tiles.maps.eox.at by the visitor's browser only after they choose the Satellite, 3D terrain or Globe view. The 2016 edition is used because later editions are CC BY-NC-SA. Imagery is a cloud-free mosaic of 2016 scenes, so recent construction and river changes are not shown."
+  },
+  "aws-terrain-tiles": {
+    "title": "Terrain Tiles (terrarium elevation tiles) — 3D terrain view only",
+    "publisher": "Mapzen / Linux Foundation, hosted by Amazon Web Services Open Data",
+    "url": "https://registry.opendata.aws/terrain-tiles/",
+    "licence": "Open data; attribution to the underlying sources (SRTM, GMTED2010, ETOPO1 and others) as listed by the provider",
+    "reference_date": "2017",
+    "accessed": "2026-11-30",
+    "covers": [
+      "earth.html (3D terrain view)"
+    ],
+    "notes": "Not stored in this repository: elevation tiles are requested from s3.amazonaws.com by the visitor's browser only in the 3D terrain view. Heights are exaggerated ×1.8 for visibility because most of Bangladesh is within 10 m of sea level."
   }
 }

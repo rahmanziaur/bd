@@ -33,6 +33,7 @@
     <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="28" height="28"> <span>DeshDarpan <span lang="bn">দেশদর্পণ</span></span></a>
     <nav class="site-nav" aria-label="Main">
       <a href="index.html">Map</a>
+      <a href="earth.html">Earth</a>
       <a href="atlas.html">Atlas</a>
       <a href="about.html" aria-current="page">About</a>
     </nav>
@@ -49,6 +50,12 @@
       <li><strong>Select a district</strong> by clicking it, or press <kbd>Tab</kbd> to move between districts and <kbd>Enter</kbd> to open one. <kbd>Esc</kbd> closes the panel. A selected district shows its <strong>upazilas</strong>: click one (or pick it from the panel) to see its population, area and the highways, railway, rivers, water bodies and landmarks inside it.</li>
       <li><strong>Layers</strong> (☰ under the zoom buttons) switch landmarks, national, regional and zila roads, railways, rivers, lakes and haors, and all upazila borders on or off. Smaller roads and rivers appear as you zoom in. Landmark symbols: ♜ heritage, ✦ place of worship, ▣ museum, ▲ natural site.</li>
       <li><strong>Search</strong> (<kbd>/</kbd>) in English or Bangla, including older spellings such as “Comilla” or “Chittagong”. Use the arrow keys and <kbd>Enter</kbd>.</li>
+      <li><strong>Unions and wards</strong>: select an upazila to see its unions; click one for its area and what runs through it. Search finds all 5,160 by name.</li>
+      <li><strong>Cities</strong> (◆): the capital and divisional cities, the 12 city corporations and all 64 district towns, each with its built-up and tree-cover share and the wider urban area it belongs to (GHSL, modelled population).</li>
+      <li><strong>Tree cover</strong> (in ☰ Layers): green for forest and mangrove, through olive to brown for little or no tree cover (ESA WorldCover 2021). The <em>Tree cover</em> and <em>Built-up area</em> lenses colour districts by the same data.</li>
+      <li><strong>Distance and direction</strong> (⟷): click points on the map for straight-line distance and compass bearing of each leg.</li>
+      <li><strong>Share</strong> (⤴): copies or shares a link that reopens exactly this place and selection.</li>
+      <li><strong>Earth view</strong>: satellite imagery, tilted 3D terrain and a globe, with the same boundaries, search, panels and tools.</li>
       <li><strong>Lenses</strong> along the bottom recolour the map by division, population, density, literacy and other available statistics. The legend explains the colours.</li>
       <li><strong>Challenges</strong>: when the game module is available, its controls appear in the top bar.</li>
       <li>The <a href="atlas.html">Atlas</a> page lists every district in a sortable table.</li>
@@ -67,8 +74,12 @@
     <h2>Disclaimer</h2>
     <p class="notice">Boundaries shown are simplified and illustrative only; they are <strong>not authoritative</strong> and
       do not imply any position on borders. Statistics come from the cited sources and may be revised by their publishers.</p>
-    <p>This site is static: it uses no AI services, no analytics, no cookies and no tracking, and makes no requests to third-party servers.
-      Your game progress, if any, is stored only in your own browser.</p>
+    <p>This site is static: it uses no AI services, no analytics, no cookies and no tracking. Everything is served from this site,
+      with one opt-in exception: in the <a href="earth.html">Earth view</a>, choosing <strong>Satellite</strong>, <strong>3D terrain</strong>
+      or <strong>Globe</strong> makes your browser load imagery tiles from EOX (tiles.maps.eox.at) and, for 3D terrain, elevation tiles
+      from Amazon Web Services (s3.amazonaws.com). Those services see your IP address and the map area requested, as with any website.
+      The 2D map, the Atlas and the Earth view's default Map mode make no third-party requests.
+      Your game progress and layer choices, if any, are stored only in your own browser.</p>
   </main>
 
   <footer class="site-footer">DeshDarpan <span lang="bn">দেশদর্পণ</span> · code under the MIT licence · data under the licences listed above.</footer>
