@@ -1,0 +1,474 @@
+{
+ "barishal": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 9100104,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15. Equals the sum of its 6 districts (9100104)."
+  },
+  "households": {
+   "label": "Households",
+   "value": 2219707,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 25.1,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 77.74,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 13225.2,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: sum of district areas (Statistical Yearbook 2022, Table 2.02)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 688,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / summed district area. BBS Table 01 publishes 688."
+  }
+ },
+ "chattogram": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 33202357,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15. Equals the sum of its 11 districts (33202357)."
+  },
+  "households": {
+   "label": "Households",
+   "value": 7528141,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 33.7,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 76.7,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 33908.6,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: sum of district areas (Statistical Yearbook 2022, Table 2.02)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 979,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / summed district area. BBS Table 01 publishes 979."
+  }
+ },
+ "dhaka": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 44215759,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15. Equals the sum of its 13 districts (44215759)."
+  },
+  "households": {
+   "label": "Households",
+   "value": 11627601,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 47.0,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 78.24,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 20509.1,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: sum of district areas (Statistical Yearbook 2022, Table 2.02)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 2156,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / summed district area. BBS Table 01 publishes 2156."
+  }
+ },
+ "khulna": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 17415924,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15. Equals the sum of its 10 districts (17415924)."
+  },
+  "households": {
+   "label": "Households",
+   "value": 4500969,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 24.8,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 75.13,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 22284.1,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: sum of district areas (Statistical Yearbook 2022, Table 2.02)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 782,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / summed district area. BBS Table 01 publishes 781."
+  }
+ },
+ "mymensingh": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 12225449,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15. Equals the sum of its 4 districts (12225449)."
+  },
+  "households": {
+   "label": "Households",
+   "value": 3057543,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 22.3,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 67.23,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 10668.8,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: sum of district areas (Statistical Yearbook 2022, Table 2.02)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1146,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / summed district area. BBS Table 01 publishes 1146."
+  }
+ },
+ "rajshahi": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 20353116,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15. Equals the sum of its 8 districts (20353116)."
+  },
+  "households": {
+   "label": "Households",
+   "value": 5371658,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 23.8,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 72.01,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 18153.0,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: sum of district areas (Statistical Yearbook 2022, Table 2.02)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1121,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / summed district area. BBS Table 01 publishes 1121."
+  }
+ },
+ "rangpur": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 17610955,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15. Equals the sum of its 8 districts (17610955)."
+  },
+  "households": {
+   "label": "Households",
+   "value": 4488954,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 21.9,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 70.86,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 16185.0,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: sum of district areas (Statistical Yearbook 2022, Table 2.02)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1088,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / summed district area. BBS Table 01 publishes 1088."
+  }
+ },
+ "sylhet": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 11034952,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15. Equals the sum of its 4 districts (11034952)."
+  },
+  "households": {
+   "label": "Households",
+   "value": 2213644,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 18.7,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 72.06,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 12635.3,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: sum of district areas (Statistical Yearbook 2022, Table 2.02)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 873,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / summed district area. BBS Table 01 publishes 873."
+  }
+ }
+}

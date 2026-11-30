@@ -10,7 +10,8 @@ no paid services, no runtime third-party requests.
 index.html            Map game: stat bar, SVG map, lenses, district panel, game HUD
 atlas.html            Dashboard: sortable tables and division summaries
 about.html            About, credits, licences (links to DATA_SOURCES.md content)
-css/style.css         All styles; CSS custom properties for theme; mobile-first
+css/style.css         Site styles; CSS custom properties for theme; mobile-first
+css/game.css          Game HUD/challenge styles (uses the same custom properties)
 js/data.js            loadAll(): fetches every JSON file, merges source registries
 js/map.js             createMap(): SVG renderer (own projection, pan/zoom, no libraries)
 js/ui.js              Stat bar, lenses, legend, district/division panel, search, toasts
@@ -53,6 +54,13 @@ passes it to `createMap`, `ui`, and `initGame`.
   each feature `properties: { id, name, division? , pcode? }`. Divisions are the dissolve of districts.
 - Every statistic is an object, never a bare number:
   `{ "value": 1234, "unit": "persons", "year": 2022, "source": "<source id>", "status": "verified" }`.
+  Metric objects also carry a human `label` (e.g. "Population"); `derived: true` marks values computed
+  from other sourced values (e.g. density), with `source` naming the inputs' source.
+- Stats files: `data/stats/national.json` `{ <metricKey>: metric }`; `data/stats/divisions.json` and
+  `data/stats/districts.json` `{ <id>: { <metricKey>: metric } }`. Shared keys: `population`,
+  `area_km2`, `density_per_km2`, `literacy_rate` (percent). Extra keys allowed; the UI is generic.
+- Knowledge files: `data/knowledge/divisions.json` / `districts.json`
+  `{ <id>: { summary: {text, source, status}, facts: [fact], landmarks: [{name, text, source, status}] } }`.
 - Every fact: `{ "category": "history|culture|economy|education|infrastructure|geography|nature",
   "text": "...", "source": "<source id>", "status": "verified" }`.
 - `status` ∈ `verified` (checked against the cited source) · `unverified` (plausible, not yet checked)

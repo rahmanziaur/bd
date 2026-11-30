@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Bangladesh Civilisation</title>
+  <meta name="description" content="About Bangladesh Civilisation: how to play, data sources and licences, and disclaimers.">
+  <meta name="theme-color" content="#0b1622">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module">
+    import { loadAll } from './js/data.js';
+    import { esc, sourceLink } from './js/ui.js';
+    const list = document.getElementById('source-list');
+    try {
+      const { sources } = await loadAll('./data/');
+      const rows = Object.entries(sources).sort((a, b) => String(a[1].title).localeCompare(String(b[1].title)));
+      list.innerHTML = rows.map(([id, s]) => `<li>
+        <strong>${esc(s.title || id)}</strong> ${sourceLink(sources, id, 'link')}
+        <div class="meta">${esc(s.publisher || '')}${s.reference_date ? ` · reference ${esc(s.reference_date)}` : ''}${s.accessed ? ` · accessed ${esc(s.accessed)}` : ''}</div>
+        <div class="meta">Licence: ${esc(s.licence || 'not stated')}</div>
+        ${s.notes ? `<div class="meta">${esc(s.notes)}</div>` : ''}
+        <div class="meta"><code>${esc(id)}</code></div>
+      </li>`).join('') || '<li>No sources registered yet.</li>';
+    } catch (err) {
+      list.innerHTML = `<li role="alert"><strong>Data loading failed.</strong> ${esc(err.message)}</li>`;
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="28" height="28"> <span>Bangladesh Civilisation</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Map</a>
+      <a href="atlas.html">Atlas</a>
+      <a href="about.html" aria-current="page">About</a>
+    </nav>
+  </header>
+
+  <main id="main" class="page prose">
+    <h1>About</h1>
+    <p class="lead">Bangladesh Civilisation (<span lang="bn">বাংলাদেশ</span>) is an interactive, strategy-game-styled atlas of Bangladesh's
+      8 divisions and 64 districts — their rivers, statistics and history — where every figure and fact carries its source.</p>
+
+    <h2>How to explore</h2>
+    <ul>
+      <li><strong>Pan and zoom</strong> the map by dragging, scrolling or pinching; use the <kbd>+</kbd> / <kbd>−</kbd> buttons or keys, and <kbd>⌂</kbd> to reset.</li>
+      <li><strong>Select a district</strong> by clicking it, or press <kbd>Tab</kbd> to move between districts and <kbd>Enter</kbd> to open one. <kbd>Esc</kbd> closes the panel.</li>
+      <li><strong>Search</strong> (<kbd>/</kbd>) in English or Bangla, including older spellings such as “Comilla” or “Chittagong”. Use the arrow keys and <kbd>Enter</kbd>.</li>
+      <li><strong>Lenses</strong> along the bottom recolour the map by division, population, density, literacy and other available statistics. The legend explains the colours.</li>
+      <li><strong>Challenges</strong>: when the game module is available, its controls appear in the top bar.</li>
+      <li>The <a href="atlas.html">Atlas</a> page lists every district in a sortable table.</li>
+    </ul>
+
+    <h2>Trust labels</h2>
+    <p>Each item is marked with its review status. Unmarked items have been checked against the cited source;
+      <span class="tag tag-warn">unverified</span> items are plausible but not yet checked; <span class="tag tag-review">needs review</span>
+      items have conflicting or uncertain sources and await a human decision. Missing data is left blank rather than guessed.</p>
+
+    <h2 id="sources">Data sources &amp; licences</h2>
+    <p>This list is generated from the project's source registry. The full notes are in
+      <a href="https://github.com/rahmanziaur/bd/blob/main/DATA_SOURCES.md">DATA_SOURCES.md on GitHub</a>.</p>
+    <ul id="source-list" class="source-list"><li>Loading sources…</li></ul>
+
+    <h2>Disclaimer</h2>
+    <p class="notice">Boundaries shown are simplified and illustrative only; they are <strong>not authoritative</strong> and
+      do not imply any position on borders. Statistics come from the cited sources and may be revised by their publishers.</p>
+    <p>This site is static: it uses no AI services, no analytics, no cookies and no tracking, and makes no requests to third-party servers.
+      Your game progress, if any, is stored only in your own browser.</p>
+  </main>
+
+  <footer class="site-footer">Bangladesh Civilisation · code under the MIT licence · data under the licences listed above.</footer>
+</body>
+</html>

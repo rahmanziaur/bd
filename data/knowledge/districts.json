@@ -1,0 +1,3337 @@
+{
+  "barguna": {
+    "summary": {
+      "text": "A coastal district facing the Bay of Bengal, threaded by rivers such as the Payra, Bishkhali and Baleshwar. Land once under Sundarbans forest is now farmed and fished.",
+      "source": "wiki-barguna-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Barguna became a subdivision in 1969 and a full district in 1984.",
+        "source": "bp-barguna-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "Its southern edge meets the Bay of Bengal; principal rivers include the Bishkhali, Baleshwari, Payra and Andharmanik.",
+        "source": "bp-barguna-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Rice and pulses are the main crops, and marine fishing, including shrimp, is an important livelihood.",
+        "source": "wiki-barguna-district",
+        "status": "verified"
+      },
+      {
+        "category": "nature",
+        "text": "The area was formerly part of the Sundarbans forest, cleared over time by settlers.",
+        "source": "wiki-barguna-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Barguna Zilla School, founded in 1927, is the oldest school in the town.",
+        "source": "wiki-barguna-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Tengragiri Wildlife Sanctuary",
+        "text": "Protected coastal forest in the district, alongside the Haringhata reserved forest.",
+        "source": "wiki-barguna-district",
+        "status": "verified"
+      },
+      {
+        "name": "Bibi Chini Mosque",
+        "text": "Historic mosque in Betagi upazila.",
+        "source": "bp-barguna-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "barishal": {
+    "summary": {
+      "text": "A river district at the heart of the southern delta, first constituted in 1797 as Bakerganj. Its chief town is the headquarters of Barishal Division.",
+      "source": "bp-barishal-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "The district was formed in 1797 under the name Bakerganj and was later renamed Barishal.",
+        "source": "bp-barishal-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "Major rivers include the Meghna, Arial Khan, Kirtankhola and Tentulia.",
+        "source": "bp-barishal-district",
+        "status": "verified"
+      },
+      {
+        "category": "infrastructure",
+        "text": "Barishal municipality, formed in 1957, was raised to a city corporation in 2000.",
+        "source": "bp-barishal-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Government B.M. College dates from 1889; Sher-e-Bangla Medical College is also in the district.",
+        "source": "bp-barishal-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "One suggested origin of the name is a Perso-Arabic phrase used by traders about the dangerous southern sea route.",
+        "source": "wiki-barishal-district",
+        "status": "needs-review",
+        "note": "Etymology is described as likely, not established."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Durga Sagar",
+        "text": "Large lake (dighi) listed among the district's main visitor sites.",
+        "source": "wiki-barishal-district",
+        "status": "verified"
+      },
+      {
+        "name": "Guthia Mosque",
+        "text": "Mosque complex shown among the district's notable sites.",
+        "source": "wiki-barishal-district",
+        "status": "verified"
+      },
+      {
+        "name": "Oxford Mission Church",
+        "text": "Church listed among the district's heritage sites.",
+        "source": "wiki-barishal-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "bhola": {
+    "summary": {
+      "text": "An island district in the Meghna estuary, bounded by the Meghna, the Tentulia and the Bay of Bengal. Bhola Island is described as the largest island in Bangladesh.",
+      "source": "wiki-bhola-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Bhola began as a subdivision of Noakhali in 1845, was transferred to Barishal district in 1869, and became a district in 1984.",
+        "source": "bp-bhola-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "Bhola Island is described as the largest island of Bangladesh, with the Meghna to the east and the Tentulia to the west.",
+        "source": "wiki-bhola-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Agriculture is the main source of income, and fishing is widespread; industry is limited to small factories.",
+        "source": "wiki-bhola-district",
+        "status": "verified"
+      },
+      {
+        "category": "infrastructure",
+        "text": "The Shahbazpur gas field lies in the district.",
+        "source": "wiki-bhola-district",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "A memorial museum in Alinagar union honours Bir Sreshtha Mohammad Mostafa Kamal, a hero of the 1971 war.",
+        "source": "bp-bhola-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Char Kukri Mukri",
+        "text": "Coastal char with mangrove forest, protected as a wildlife sanctuary.",
+        "source": "wiki-bhola-district",
+        "status": "verified"
+      },
+      {
+        "name": "Manpura Island",
+        "text": "Island in the Meghna estuary listed among the district's natural sites.",
+        "source": "bp-bhola-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "jhalokati": {
+    "summary": {
+      "text": "A small riverine district in Barishal Division whose official motto highlights its guava orchards and shitalpati mat weaving.",
+      "source": "wiki-jhalokati-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Jhalokati subdivision was created in 1972 and upgraded to a district in 1984.",
+        "source": "bp-jhalokati-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Bishkhali, Gajalia, Nalchity and Kalijira rivers flow through the district.",
+        "source": "bp-jhalokati-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Shitalpati, a cool woven mat, and guava orchards are emblems of the district.",
+        "source": "wiki-jhalokati-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Jhalokati Government High School dates from 1872 and Nalchity Islamia Fazil Madrasa from 1910.",
+        "source": "bp-jhalokati-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Kirtipasha Zamindar Bari",
+        "text": "Ruins of a former landlord's residence.",
+        "source": "wiki-jhalokati-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "patuakhali": {
+    "summary": {
+      "text": "A coastal district on the Bay of Bengal, made a district in 1969, home to Kuakata beach and Patuakhali Science and Technology University.",
+      "source": "bp-patuakhali-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Formerly a subdivision of Bakerganj, Patuakhali became a district in 1969.",
+        "source": "bp-patuakhali-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "Rivers include the Andharmanik, Agunmukha, Tentulia and Galachipa, along with the Rabnabad channel.",
+        "source": "bp-patuakhali-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Dried fish from the drying villages near Kuakata is sent to other parts of the country.",
+        "source": "bp-patuakhali-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Patuakhali Science and Technology University was founded in 2001.",
+        "source": "bp-patuakhali-district",
+        "status": "verified"
+      },
+      {
+        "category": "infrastructure",
+        "text": "Payra Port in Kalapara upazila opened in 2016, planned as the country's third seaport after Chattogram and Mongla.",
+        "source": "wiki-payra-port",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Kuakata beach",
+        "text": "Long sandy beach where both sunrise and sunset over the Bay of Bengal can be seen; the town has a Rakhine community and an old Buddhist temple.",
+        "source": "wiki-kuakata",
+        "status": "verified"
+      },
+      {
+        "name": "Fatrar Char",
+        "text": "Mangrove-covered char near Kuakata.",
+        "source": "bp-patuakhali-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "pirojpur": {
+    "summary": {
+      "text": "A riverine district in Barishal Division known for floating markets, guava gardens and fruit and betel crops.",
+      "source": "wiki-pirojpur-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "A peasant revolt at Singkhali in Bhandaria in 1857 opposed British rule and local landlords.",
+        "source": "bp-pirojpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "Pirojpur became a district in 1984.",
+        "source": "bp-pirojpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Baleshwari, Swarupkati, Katcha and Kaliganga rivers and the Chatar Beel wetland lie in the district.",
+        "source": "bp-pirojpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Crops include paddy, jute and sugar cane, with guava, banana, coconut, betel leaf and betel nut as notable products.",
+        "source": "wiki-pirojpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Tradition derives the name from Firozpur, after an 18th-century landlord, Firoz Uddin.",
+        "source": "wiki-pirojpur-district",
+        "status": "needs-review",
+        "note": "Wikipedia gives this account without a citation."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Kuriana floating market",
+        "text": "Market where vendors trade from boats, next to guava gardens.",
+        "source": "wiki-pirojpur-district",
+        "status": "verified"
+      },
+      {
+        "name": "Momin Mosque",
+        "text": "Restored wooden mosque.",
+        "source": "wiki-pirojpur-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "bandarban": {
+    "summary": {
+      "text": "One of the Chittagong Hill Tracts districts, established in 1981. Its hills and the Sangu and Matamuhuri rivers are home to Marma, Mru, Bawm and other communities.",
+      "source": "bp-bandarban-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Bandarban was established as a district on 1 October 1981.",
+        "source": "bp-bandarban-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Indigenous peoples include the Marma, Chakma, Bawm, Mru (Murong), Tripura, Khyang, Khumi and Lushei.",
+        "source": "bp-bandarban-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Sangu and Matamuhuri are the main rivers; Keokradong is among the notable hills.",
+        "source": "bp-bandarban-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Buddha Dhatu Jadi, a Theravada Buddhist temple near Bandarban town, houses the second-largest Buddha statue in Bangladesh.",
+        "source": "wiki-bandarban-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Agriculture is the main source of household income; industry contributes little.",
+        "source": "bp-bandarban-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Keokradong",
+        "text": "One of the best-known peaks of the district's hill ranges.",
+        "source": "bp-bandarban-district",
+        "status": "verified"
+      },
+      {
+        "name": "Buddha Dhatu Jadi",
+        "text": "Theravada Buddhist temple in Balaghata.",
+        "source": "wiki-bandarban-district",
+        "status": "verified"
+      },
+      {
+        "name": "Shoilo Propat",
+        "text": "Waterfall at Milanchhari.",
+        "source": "wiki-bandarban-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "brahmanbaria": {
+    "summary": {
+      "text": "An eastern district crossed by the Meghna and Titas rivers, formed in 1984 from part of former Comilla (Tippera) district.",
+      "source": "bp-brahmanbaria-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "The district was created in 1984; Brahmanbaria town became a municipality in 1869.",
+        "source": "bp-brahmanbaria-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Meghna, Titas, Buri and Kulkulia are the main rivers.",
+        "source": "bp-brahmanbaria-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "The Titas gas field, described as the largest in Bangladesh, lies in the district.",
+        "source": "wiki-brahmanbaria-district",
+        "status": "verified"
+      },
+      {
+        "category": "infrastructure",
+        "text": "Ashuganj hosts a major thermal power plant, and Akhaura is the district's largest railway junction.",
+        "source": "wiki-brahmanbaria-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Folk performance forms such as jarigan, sarigan, baul, kavigan and jatra are part of local culture.",
+        "source": "bp-brahmanbaria-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Tomb of Bir Sreshtha Mostafa Kamal",
+        "text": "Grave of the 1971 war hero at Daruin village, where he fell.",
+        "source": "bp-brahmanbaria-district",
+        "status": "verified"
+      },
+      {
+        "name": "Arifil Mosque",
+        "text": "Mosque in Sarail upazila listed among the district's notable sites.",
+        "source": "wiki-brahmanbaria-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "chandpur": {
+    "summary": {
+      "text": "Chandpur lies where the Padma, Meghna and Dakatia rivers meet and is nicknamed the home of hilsa.",
+      "source": "wiki-chandpur-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Chandpur became a subdivision of Tippera in 1878 and a district in 1984.",
+        "source": "bp-chandpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Padma, Meghna and Dakatia converge at Chandpur town.",
+        "source": "wiki-chandpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "It is regarded as the biggest hilsa trading hub in Bangladesh, with its river port a main distribution point.",
+        "source": "wiki-chandpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Several origins are proposed for the name, including a Bikrampur landlord, Chand Ray.",
+        "source": "wiki-chandpur-district",
+        "status": "needs-review",
+        "note": "Competing explanations; none established."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Molhead (Boro Station)",
+        "text": "Riverside point where the three rivers meet; a popular viewpoint.",
+        "source": "wiki-chandpur-district",
+        "status": "verified"
+      },
+      {
+        "name": "Hajiganj Boro Masjid",
+        "text": "Large mosque at Hajiganj.",
+        "source": "wiki-chandpur-district",
+        "status": "verified"
+      },
+      {
+        "name": "Rupsha Zamindar Bari",
+        "text": "Former landlord's house listed as a visitor site.",
+        "source": "bp-chandpur-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "chattogram": {
+    "summary": {
+      "text": "Chattogram holds Bangladesh's main seaport and is often called its commercial capital. The district spans coast and hills along the Karnaphuli, Halda and Sangu rivers.",
+      "source": "bp-chattogram-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Mughal forces drove out the Portuguese in 1666 and renamed the area Islamabad.",
+        "source": "bp-chattogram-district",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "In April 1930 revolutionaries led by Surya Sen raided the Chittagong armoury.",
+        "source": "bp-chattogram-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "The country's first export processing zone opened here in 1983.",
+        "source": "bp-chattogram-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "The University of Chittagong and Chittagong University of Engineering and Technology are in the district.",
+        "source": "bp-chattogram-district",
+        "status": "verified"
+      },
+      {
+        "category": "infrastructure",
+        "text": "A road tunnel under the Karnaphuli opened in October 2023, the first underwater road tunnel in South Asia.",
+        "source": "wiki-karnaphuli-tunnel",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Karnaphuli Tunnel",
+        "text": "Road tunnel beneath the Karnaphuli river, opened in 2023.",
+        "source": "wiki-karnaphuli-tunnel",
+        "status": "verified"
+      },
+      {
+        "name": "Foy's Lake",
+        "text": "Lake and leisure area in the port city.",
+        "source": "bp-chattogram-district",
+        "status": "verified"
+      },
+      {
+        "name": "Patenga sea beach",
+        "text": "Sea beach listed among the district's tourist sites.",
+        "source": "bp-chattogram-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "coxs-bazar": {
+    "summary": {
+      "text": "A coastal district in the far south-east, named after Captain Hiram Cox, with a long sea beach and offshore islands. It became a district in 1984.",
+      "source": "bp-coxs-bazar-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "The town is named after Captain Hiram Cox, who worked to resettle Arakanese refugees in 1799; a market founded in his honour gave the place its name.",
+        "source": "bp-coxs-bazar-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "Offshore islands include Maheshkhali, Kutubdia, Matarbari, Sonadia and St Martin's; rivers include the Matamuhuri, Bakkhali and Naf.",
+        "source": "bp-coxs-bazar-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Ramu has Buddhist monasteries (keyangs), and the Adinath temple stands on Maheshkhali Island.",
+        "source": "bp-coxs-bazar-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Tourism is a major economic draw; beach sands contain minerals such as zircon, ilmenite and magnetite.",
+        "source": "bp-coxs-bazar-district",
+        "status": "verified"
+      },
+      {
+        "category": "nature",
+        "text": "St Martin's Island is the only coral island in Bangladesh and its southernmost point.",
+        "source": "wiki-st-martins-island",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Cox's Bazar beach",
+        "text": "Sandy beach of roughly 120 km, often described as the longest natural sea beach in Asia.",
+        "source": "wiki-coxs-bazar-beach",
+        "status": "verified"
+      },
+      {
+        "name": "St Martin's Island",
+        "text": "Small coral island off Teknaf, locally called Narikel Jinjira.",
+        "source": "wiki-st-martins-island",
+        "status": "verified"
+      },
+      {
+        "name": "Himchhari",
+        "text": "Waterfall listed among the district's tourist sites.",
+        "source": "bp-coxs-bazar-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "cumilla": {
+    "summary": {
+      "text": "Set up in 1790 as Tippera and renamed in 1960, Cumilla lies in the east and is renowned for the Buddhist ruins of Lalmai-Mainamati.",
+      "source": "bp-cumilla-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "The district was created in 1790 as Tippera and renamed Comilla in 1960.",
+        "source": "bp-cumilla-district",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "The area belonged to ancient Samatata; Deva and Chandra dynasties ruled Lalmai-Mainamati between the 8th and 11th centuries.",
+        "source": "bp-cumilla-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Meghna, Gumti, Dakatia and Little Feni are the main rivers.",
+        "source": "bp-cumilla-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Comilla Victoria College (1899), Comilla Zila School (1837) and the rural development academy BARD are in the district.",
+        "source": "bp-cumilla-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "The family house of composer Sachin Dev Burman is a visitor site.",
+        "source": "bp-cumilla-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Shalban Vihara",
+        "text": "Central Buddhist monastery of the Mainamati group, with cells around a courtyard and a cross-shaped shrine (8th–12th century).",
+        "source": "wiki-mainamati",
+        "status": "verified"
+      },
+      {
+        "name": "Mainamati Museum",
+        "text": "Site museum beside Shalban Vihara holding copper plates, coins and bronzes from the excavations.",
+        "source": "wiki-mainamati",
+        "status": "verified"
+      }
+    ]
+  },
+  "feni": {
+    "summary": {
+      "text": "One of the smallest districts in Bangladesh, Feni sits on the Dhaka–Chattogram corridor and borders the Indian state of Tripura.",
+      "source": "wiki-feni-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Feni became a district in 1984.",
+        "source": "bp-feni-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Feni, Little Feni and Muhuri rivers drain the district, whose low-lying land is highly flood-prone.",
+        "source": "wiki-feni-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Rice and freshwater fish farming are major activities, and remittances from workers abroad are a significant income source.",
+        "source": "wiki-feni-district",
+        "status": "verified"
+      },
+      {
+        "category": "infrastructure",
+        "text": "The Muhuri irrigation project, built in the 1980s, regulates river flow with embankments and sluices; Sonagazi has a large solar plant.",
+        "source": "wiki-feni-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Feni Government College dates from 1922; Feni Girls' Cadet College opened in 2004.",
+        "source": "bp-feni-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Muhuri Irrigation Project",
+        "text": "Embankment and regulator scheme near the Muhuri estuary.",
+        "source": "wiki-feni-district",
+        "status": "verified"
+      },
+      {
+        "name": "Belonia land port",
+        "text": "Border crossing with Tripura at Parshuram.",
+        "source": "wiki-feni-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "khagrachhari": {
+    "summary": {
+      "text": "A Chittagong Hill Tracts district made in 1983, home to Chakma, Marma, Tripura and Tanchangya peoples, drained by the Chengi and Maini rivers.",
+      "source": "bp-khagrachhari-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Formerly a subdivision of the Chittagong Hill Tracts (a district since 1860), Khagrachhari became a district in 1983.",
+        "source": "bp-khagrachhari-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Spring festivals include Biju (Chakma), Sangrai (Marma) and Baisabi (Tripura).",
+        "source": "bp-khagrachhari-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "The name likely combines local words for the catkin grass (khagra) and stream (chhara) along the Chengi.",
+        "source": "wiki-khagrachhari-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Many residents depend on jhum (shifting) cultivation; tourism is a growing income source.",
+        "source": "wiki-khagrachhari-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Chengi and Maini are the main rivers, among ranges such as Golamoon and Chotto Panchari.",
+        "source": "bp-khagrachhari-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Alutila Cave",
+        "text": "Natural cave and the district's best-known natural attraction.",
+        "source": "wiki-khagrachhari-district",
+        "status": "verified"
+      },
+      {
+        "name": "Ramgarh Lake",
+        "text": "Lake at Ramgarh listed among visitor sites.",
+        "source": "bp-khagrachhari-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "lakshmipur": {
+    "summary": {
+      "text": "A flat delta district on the lower Meghna, built of river alluvium with shifting chars and mostly farmland.",
+      "source": "wiki-lakshmipur-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Lakshmipur became a subdivision in 1979 and a district in 1984.",
+        "source": "bp-lakshmipur-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Meghna and Dakatia are the main rivers; the land is alluvial with shifting chars.",
+        "source": "wiki-lakshmipur-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Agriculture is the largest income source, followed by commerce and services.",
+        "source": "bp-lakshmipur-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Lakshmipur Government College dates from 1964 and Lakshmipur Government Girls' High School from 1898.",
+        "source": "bp-lakshmipur-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Sreerampur Rajbari",
+        "text": "Former zamindar residence listed as a visitor site.",
+        "source": "bp-lakshmipur-district",
+        "status": "verified"
+      },
+      {
+        "name": "Tita Khan Jame Masjid",
+        "text": "Mosque listed among the district's notable sites.",
+        "source": "wiki-lakshmipur-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "noakhali": {
+    "summary": {
+      "text": "A coastal district on the Meghna estuary, formed in 1821 as Bhulua and renamed Noakhali in 1868. It includes Hatiya island.",
+      "source": "bp-noakhali-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "The district was established in 1821 as Bhulua and renamed Noakhali in 1868.",
+        "source": "bp-noakhali-district",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "Mahatma Gandhi visited Noakhali in 1946 after communal riots; the Gandhi Ashram Trust grew out of that peace mission.",
+        "source": "wiki-gandhi-ashram-trust",
+        "status": "verified"
+      },
+      {
+        "category": "nature",
+        "text": "Nijhum Dwip, which emerged from the sea in the 1950s, was declared a national park in 2001 and is known for spotted deer.",
+        "source": "wiki-nijhum-dwip",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Meghna and the Hatiya and Sandwip channels are its chief waterways.",
+        "source": "bp-noakhali-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Noakhali Zila School was founded in 1853.",
+        "source": "bp-noakhali-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Nijhum Dwip National Park",
+        "text": "Island forest in Hatiya upazila with a large herd of spotted deer.",
+        "source": "wiki-nijhum-dwip",
+        "status": "verified"
+      },
+      {
+        "name": "Gandhi Ashram Trust",
+        "text": "Rural development and peace organisation inspired by Gandhi's 1946 visit.",
+        "source": "wiki-gandhi-ashram-trust",
+        "status": "verified"
+      }
+    ]
+  },
+  "rangamati": {
+    "summary": {
+      "text": "A Chittagong Hill Tracts district made in 1983, centred on Kaptai Lake and home to Chakma, Marma, Tanchangya and other communities.",
+      "source": "bp-rangamati-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Rangamati became a district in 1983.",
+        "source": "bp-rangamati-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Indigenous groups include the Chakma, Marma, Tanchangya, Tripura, Lushei and Pankho.",
+        "source": "bp-rangamati-district",
+        "status": "verified"
+      },
+      {
+        "category": "infrastructure",
+        "text": "The Kaptai Dam on the Karnaphuli, built 1956–1961 for hydropower, created Kaptai Lake, the largest artificial lake in Bangladesh.",
+        "source": "wiki-kaptai-lake",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "The reservoir drowned farmland and the old Chakma royal palace and displaced around 100,000 people.",
+        "source": "wiki-kaptai-lake",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "The Karnaphuli Paper Mill and the Kaptai hydroelectric station are major installations.",
+        "source": "bp-rangamati-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Kaptai Lake",
+        "text": "Reservoir on the Karnaphuli formed by the Kaptai Dam.",
+        "source": "wiki-kaptai-lake",
+        "status": "verified"
+      },
+      {
+        "name": "Hanging Bridge",
+        "text": "Hanging footbridge, a popular visitor site.",
+        "source": "bp-rangamati-district",
+        "status": "verified"
+      },
+      {
+        "name": "Shuvolong Waterfall",
+        "text": "Waterfall listed among the district's visitor sites.",
+        "source": "bp-rangamati-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "dhaka": {
+    "summary": {
+      "text": "Dhaka district contains the national capital, set on the Buriganga, Turag and Dhaleshwari rivers. Mughal and colonial monuments stand alongside the country's leading universities.",
+      "source": "bp-dhaka-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Pakistani forces surrendered at the Ramna Race Course on 16 December 1971, ending the Liberation War.",
+        "source": "bp-dhaka-district",
+        "status": "verified"
+      },
+      {
+        "category": "infrastructure",
+        "text": "Dhaka became a municipality in 1864 and a city corporation in 1990.",
+        "source": "bp-dhaka-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "The University of Dhaka (1921), BUET (1962) and Dhaka Medical College (1946) are here.",
+        "source": "bp-dhaka-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "Rivers include the Padma, Buriganga, Dhaleshwari, Turag, Bangshi and Ichamati.",
+        "source": "bp-dhaka-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Religious monuments include the Dhakeshwari Temple and the 18th-century Star Mosque.",
+        "source": "bp-dhaka-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Lalbagh Fort",
+        "text": "Mughal fort complex listed among Dhaka's chief monuments.",
+        "source": "bp-dhaka-district",
+        "status": "verified"
+      },
+      {
+        "name": "Ahsan Manzil",
+        "text": "Historic palace listed among Dhaka's chief monuments.",
+        "source": "bp-dhaka-district",
+        "status": "verified"
+      },
+      {
+        "name": "Star Mosque",
+        "text": "18th-century mosque.",
+        "source": "bp-dhaka-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "faridpur": {
+    "summary": {
+      "text": "A district on the Padma formed in 1815, associated with the rural poet Jasimuddin.",
+      "source": "bp-faridpur-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Faridpur district was formed in 1815; its municipality dates from 1869.",
+        "source": "bp-faridpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Padma, Arial Khan, Gorai and Kumar rivers and several large beels lie in the district.",
+        "source": "bp-faridpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "The home of the poet Jasimuddin (Palli Kabi) is a visitor site.",
+        "source": "bp-faridpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Government Rajendra College (1918), Faridpur Medical College (1985) and Faridpur Zila School (1840) are here.",
+        "source": "bp-faridpur-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Jasimuddin's house",
+        "text": "Family home of the poet Jasimuddin.",
+        "source": "bp-faridpur-district",
+        "status": "verified"
+      },
+      {
+        "name": "Mathurapur Deul",
+        "text": "Historic temple tower listed among the district's heritage sites.",
+        "source": "bp-faridpur-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "gazipur": {
+    "summary": {
+      "text": "A district north of Dhaka, created in 1984, with the Bhawal sal forest, many universities and industrial areas.",
+      "source": "bp-gazipur-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Gazipur became a district in 1984.",
+        "source": "bp-gazipur-district",
+        "status": "verified"
+      },
+      {
+        "category": "nature",
+        "text": "Bhawal National Park protects sal forest in the district.",
+        "source": "bp-gazipur-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "The Islamic University of Technology, DUET, Bangabandhu Sheikh Mujibur Rahman Agricultural University and Bangladesh Open University are here.",
+        "source": "bp-gazipur-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Industry is concentrated around the Tongi BSCIC industrial area.",
+        "source": "bp-gazipur-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "Rivers include the Old Brahmaputra, Shitalakshya, Turag and Balu.",
+        "source": "bp-gazipur-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Bhawal National Park",
+        "text": "Sal forest reserve.",
+        "source": "bp-gazipur-district",
+        "status": "verified"
+      },
+      {
+        "name": "Bhawal Rajbari",
+        "text": "Palace of the former Bhawal estate.",
+        "source": "bp-gazipur-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "gopalganj": {
+    "summary": {
+      "text": "A low-lying district of beels and rivers such as the Madhumati, made a district in 1984 from part of Faridpur.",
+      "source": "bp-gopalganj-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Formerly a subdivision of Faridpur, Gopalganj became a district in 1984.",
+        "source": "bp-gopalganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Madhumati, Ghagar and old Kumar rivers and the Madaripur Beel Route canal cross the district.",
+        "source": "bp-gopalganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Agriculture is the main source of income, followed by commerce and services.",
+        "source": "bp-gopalganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Government S.K. College and A.R. Ali Khan College were both founded in 1942.",
+        "source": "bp-gopalganj-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Bangabandhu Memorial Complex",
+        "text": "Memorial complex at Tungipara dedicated to Sheikh Mujibur Rahman.",
+        "source": "bp-gopalganj-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "kishoreganj": {
+    "summary": {
+      "text": "A district with monsoon-flooded haor wetlands in the east, with a history linked to Isa Khan.",
+      "source": "wiki-kishoreganj-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Kishoreganj was a subdivision of Mymensingh from 1860 and became a district in 1984.",
+        "source": "bp-kishoreganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The eastern part is a basin of haors that flood in the monsoon, around Nikli, Itna, Mithamain and Austagram.",
+        "source": "wiki-kishoreganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "Isa Khan fought Man Singh at Egarosindur in the 16th century; remains of his fort survive.",
+        "source": "wiki-kishoreganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "The Sholakia Eid congregation in Kishoreganj town is a notable gathering.",
+        "source": "bp-kishoreganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "infrastructure",
+        "text": "Bhairab has a railway bridge and the Bangladesh–UK Friendship road bridge over the Meghna.",
+        "source": "bp-kishoreganj-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Egarosindur",
+        "text": "Village with fort remains and the Shah Mahmud and Sadi mosques.",
+        "source": "wiki-kishoreganj-district",
+        "status": "verified"
+      },
+      {
+        "name": "Chandravati Shiva Temple",
+        "text": "Late 16th-century temple near Kishoreganj town.",
+        "source": "wiki-kishoreganj-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "madaripur": {
+    "summary": {
+      "text": "A Padma-side district that moved from Bakerganj to Faridpur in 1873 and became a district in 1984.",
+      "source": "bp-madaripur-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Madaripur became a subdivision of Bakerganj in 1854, moved to Faridpur in 1873 and became a district in 1984.",
+        "source": "bp-madaripur-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Padma, Arial Khan and Kumar rivers and the Madaripur Beel Route canal cross the district.",
+        "source": "bp-madaripur-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "The tomb of the reformer Haji Shariatullah is at Shibchar.",
+        "source": "bp-madaripur-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Rajkumar Edward Institution dates from 1902 and Government Nazimuddin College from 1948.",
+        "source": "bp-madaripur-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Shokuni Lake",
+        "text": "Lake in Madaripur town.",
+        "source": "bp-madaripur-district",
+        "status": "verified"
+      },
+      {
+        "name": "Auliapur Neelkuthi",
+        "text": "Remains of a colonial indigo factory.",
+        "source": "bp-madaripur-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "manikganj": {
+    "summary": {
+      "text": "A district west of Dhaka on the Padma, Jamuna and Dhaleshwari, a subdivision from 1845 and a district from 1984.",
+      "source": "bp-manikganj-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Manikganj was a subdivision from 1845 and became a district in 1984.",
+        "source": "bp-manikganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Padma, Jamuna, Dhaleshwari, Ichamati and Kaliganga rivers flow through it.",
+        "source": "bp-manikganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "The Baliati palace complex is linked to the estate of salt merchant Gobinda Ram Saha; the Department of Archaeology has managed it since 1987.",
+        "source": "wiki-baliati-palace",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Teota Academy dates from 1891 and Government Devendra College from 1942.",
+        "source": "bp-manikganj-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Baliati Palace",
+        "text": "Zamindar palace complex in Saturia upazila.",
+        "source": "wiki-baliati-palace",
+        "status": "verified"
+      }
+    ]
+  },
+  "munshiganj": {
+    "summary": {
+      "text": "A district between the Padma, Meghna and Dhaleshwari rivers, made a district in 1984.",
+      "source": "bp-munshiganj-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Munshiganj became a district in 1984; it was liberated on 11 December 1971.",
+        "source": "bp-munshiganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Padma, Meghna, Dhaleshwari and Ichamati rivers surround it.",
+        "source": "bp-munshiganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "Historic sites include Idrakpur Fort, the dighis of Ballal Sena, and Baba Adam's tomb and mosque at Rampal.",
+        "source": "bp-munshiganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "infrastructure",
+        "text": "The Padma Bridge, opened in June 2022, links Louhajang in Munshiganj with Zajira in Shariatpur by road and rail.",
+        "source": "wiki-padma-bridge",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Idrakpur Fort",
+        "text": "Historic fort, a noted visitor site.",
+        "source": "bp-munshiganj-district",
+        "status": "verified"
+      },
+      {
+        "name": "Baba Adam's Mosque",
+        "text": "Historic mosque and tomb at Rampal.",
+        "source": "bp-munshiganj-district",
+        "status": "verified"
+      },
+      {
+        "name": "Padma Bridge",
+        "text": "Road-rail bridge, the longest in Bangladesh.",
+        "source": "wiki-padma-bridge",
+        "status": "verified"
+      }
+    ]
+  },
+  "narayanganj": {
+    "summary": {
+      "text": "A river district east of Dhaka on the Shitalakshya and Meghna that includes Sonargaon, home of the Folk Arts and Crafts Foundation.",
+      "source": "bp-narayanganj-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Narayanganj became a subdivision in 1882 and a district in 1984.",
+        "source": "bp-narayanganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "Sonargaon was a regional capital of the Bengal Sultanate and later the seat of Isa Khan, who resisted the Mughals.",
+        "source": "wiki-sonargaon",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "The Sonargaon area was historically a centre of fine cotton (muslin) weaving and trade.",
+        "source": "wiki-sonargaon",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "The Bangladesh Folk Arts and Crafts Foundation in Sonargaon was founded in 1975 by painter Zainul Abedin.",
+        "source": "wiki-sonargaon",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Shitalakshya, Meghna, Old Brahmaputra, Buriganga and Dhaleshwari flow through the district.",
+        "source": "bp-narayanganj-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Panam Nagar",
+        "text": "Street of colonial-era merchant townhouses in Sonargaon.",
+        "source": "wiki-sonargaon",
+        "status": "verified"
+      },
+      {
+        "name": "Hajiganj Fort",
+        "text": "Fort at Hajiganj associated with Isa Khan.",
+        "source": "bp-narayanganj-district",
+        "status": "verified"
+      },
+      {
+        "name": "Sonakanda Fort",
+        "text": "Historic fort listed among the district's sites.",
+        "source": "bp-narayanganj-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "narsingdi": {
+    "summary": {
+      "text": "A district north-east of Dhaka on the Meghna, made a district in 1984.",
+      "source": "bp-narsingdi-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Formerly a subdivision of Dhaka district, Narsingdi became a district in 1984.",
+        "source": "bp-narsingdi-district",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "Wari-Bateshwar in Belabo is a fortified Iron Age settlement, mainly occupied around 400–100 BCE, yielding punch-marked coins and beads.",
+        "source": "wiki-wari-bateshwar",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Meghna, Old Brahmaputra, Arial Khan and Shitalakshya drain the district.",
+        "source": "bp-narsingdi-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Narsingdi Government College dates from 1949.",
+        "source": "bp-narsingdi-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Wari-Bateshwar",
+        "text": "Excavated early urban site with walls, moat and paved roads.",
+        "source": "wiki-wari-bateshwar",
+        "status": "verified"
+      }
+    ]
+  },
+  "rajbari": {
+    "summary": {
+      "text": "A Padma-side district created in 1984 from the Goalanda subdivision.",
+      "source": "bp-rajbari-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "The district was formed in 1984 when Goalanda subdivision was upgraded and renamed Rajbari.",
+        "source": "bp-rajbari-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Padma, Gorai, Chandana and Chitra rivers flow through it.",
+        "source": "bp-rajbari-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "The writer Mir Mosharraf Hossain is buried in Baliakandi.",
+        "source": "bp-rajbari-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Rajbari Government High School dates from 1892.",
+        "source": "bp-rajbari-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Goalanda ferry ghat",
+        "text": "Historic Padma river crossing point.",
+        "source": "bp-rajbari-district",
+        "status": "verified"
+      },
+      {
+        "name": "Tomb of Mir Mosharraf Hossain",
+        "text": "Grave of the author of Bishad Sindhu.",
+        "source": "bp-rajbari-district",
+        "status": "unverified",
+        "note": "Banglapedia lists the tomb; the book attribution is general knowledge, not from the cited page."
+      }
+    ]
+  },
+  "shariatpur": {
+    "summary": {
+      "text": "A district on the Padma and Meghna named after the 19th-century reformer Haji Shariatullah, now linked to Dhaka by the Padma Bridge.",
+      "source": "wiki-shariatpur-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Shariatpur became a district in 1984.",
+        "source": "bp-shariatpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "It is named after Haji Shariatullah (1781–1840), founder of the Faraizi movement.",
+        "source": "wiki-shariatpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Padma and Meghna are the main rivers, with the Palong and Jayanti.",
+        "source": "bp-shariatpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "infrastructure",
+        "text": "The southern end of the Padma Bridge lands at Zajira upazila.",
+        "source": "wiki-padma-bridge",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Many residents have migrated abroad for work, notably to Italy.",
+        "source": "wiki-shariatpur-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Fateh Jangapur Fort",
+        "text": "Historic fort in Naria.",
+        "source": "bp-shariatpur-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "tangail": {
+    "summary": {
+      "text": "Tangail, east of the Jamuna, is famed for handloom sarees and contains part of the Madhupur sal forest.",
+      "source": "wiki-tangail-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Tangail became a subdivision in 1870 and a district in 1969.",
+        "source": "bp-tangail-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Cotton and silk handloom sarees are woven in Tangail Sadar, Delduar and Kalihati.",
+        "source": "wiki-tangail-district",
+        "status": "verified"
+      },
+      {
+        "category": "nature",
+        "text": "Madhupur National Park protects sal forest; a Garo community lives nearby.",
+        "source": "wiki-tangail-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Mawlana Bhashani Science and Technology University, Kumudini Medical College and Mirzapur Cadet College are here.",
+        "source": "bp-tangail-district",
+        "status": "verified"
+      },
+      {
+        "category": "infrastructure",
+        "text": "The Bangabandhu Jamuna Multipurpose Bridge links Bhuapur in Tangail across the Jamuna.",
+        "source": "bp-tangail-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Atia Mosque",
+        "text": "Mughal-period mosque built in 1609.",
+        "source": "wiki-tangail-district",
+        "status": "verified"
+      },
+      {
+        "name": "Madhupur National Park",
+        "text": "Sal forest reserve.",
+        "source": "bp-tangail-district",
+        "status": "verified"
+      },
+      {
+        "name": "Jamuna Bridge",
+        "text": "Multipurpose bridge over the Jamuna between Bhuapur and Kalihati.",
+        "source": "bp-tangail-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "bagerhat": {
+    "summary": {
+      "text": "A south-western district on the edge of the Sundarbans, home to the Shatgumbad (Sixty Dome) Mosque, Khan Jahan Ali's tomb and Mongla port.",
+      "source": "bp-bagerhat-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Khan Jahan Ali founded the town, then called Khalifatabad, in the 15th century under the Bengal Sultanate.",
+        "source": "wiki-mosque-city-bagerhat",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "The Mosque City of Bagerhat is a UNESCO World Heritage Site.",
+        "source": "wiki-mosque-city-bagerhat",
+        "status": "needs-review",
+        "note": "Wikipedia gives both 1983 and 1985 as the inscription year; the UNESCO page could not be fetched."
+      },
+      {
+        "category": "nature",
+        "text": "Parts of the Sundarbans, including Karamjal and Hiron Point, lie in the district.",
+        "source": "bp-bagerhat-district",
+        "status": "verified"
+      },
+      {
+        "category": "infrastructure",
+        "text": "Mongla seaport is in the district.",
+        "source": "bp-bagerhat-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Pasur, Madhumati, Baleshwari and Bhola are among its rivers.",
+        "source": "bp-bagerhat-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Sixty Dome Mosque",
+        "text": "Largest mosque of the Mosque City, founded around 1440, with 60 pillars and 77 domes.",
+        "source": "wiki-mosque-city-bagerhat",
+        "status": "verified"
+      },
+      {
+        "name": "Tomb of Khan Jahan Ali",
+        "text": "Mausoleum of the town's founder.",
+        "source": "bp-bagerhat-district",
+        "status": "verified"
+      },
+      {
+        "name": "Sundarbans",
+        "text": "World's largest mangrove forest, habitat of the Bengal tiger.",
+        "source": "wiki-sundarbans",
+        "status": "verified"
+      }
+    ]
+  },
+  "chuadanga": {
+    "summary": {
+      "text": "A western district, part of Nadia before 1947, made a district in 1984.",
+      "source": "bp-chuadanga-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Chuadanga was part of Nadia before Partition, then of Kushtia, and became a district in 1984.",
+        "source": "bp-chuadanga-district",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "More than a hundred clashes between freedom fighters and the Pakistani army took place here in 1971.",
+        "source": "bp-chuadanga-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Mathabhanga, Bhairab, Chitra, Nabaganga and Kumar rivers flow through it, with several beels and baors.",
+        "source": "bp-chuadanga-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Heritage includes the Thakurpur Mosque (1698) and indigo-era buildings at Gholdari and Karpasdanga.",
+        "source": "bp-chuadanga-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Chuadanga Government College dates from 1962.",
+        "source": "bp-chuadanga-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Gholdari Jami Mosque",
+        "text": "Historic mosque.",
+        "source": "bp-chuadanga-district",
+        "status": "verified"
+      },
+      {
+        "name": "Karpasdanga Neelkuthi",
+        "text": "Former indigo planter's house.",
+        "source": "bp-chuadanga-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "jashore": {
+    "summary": {
+      "text": "A south-western district formed in 1781, crossed by the Bhairab, Chitra, Kobadak and Betna rivers.",
+      "source": "bp-jashore-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Jashore (Jessore) district was formed in 1781.",
+        "source": "bp-jashore-district",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "It is described as the first district freed in the 1971 war; liberation was completed on 7 December.",
+        "source": "wiki-jashore-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Benapole is described as the largest land port in Bangladesh and the main trade gateway with India.",
+        "source": "wiki-jashore-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Flowers grown around Godkhali and Jhikargachha are sold nationwide; date-palm sugar (patali) is made in winter.",
+        "source": "wiki-jashore-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "The poet Michael Madhusudan Dutt was born at Sagardari, where his house is a museum.",
+        "source": "wiki-jashore-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Benapole land port",
+        "text": "Main road crossing and trade gateway to India.",
+        "source": "wiki-jashore-district",
+        "status": "verified"
+      },
+      {
+        "name": "Madhu Palli, Sagardari",
+        "text": "Birthplace and museum of Michael Madhusudan Dutt.",
+        "source": "wiki-jashore-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "jhenaidah": {
+    "summary": {
+      "text": "A western district of rivers and baors that grew from a colonial police outpost and became a district in 1984.",
+      "source": "bp-jhenaidah-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Jhenaidah became a thana in 1793, a subdivision in 1862 and a district in 1984.",
+        "source": "bp-jhenaidah-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Gorai, Kumar, Nabaganga, Chitra, Bhairab and Kobadak rivers cross it, with many beels and baors.",
+        "source": "bp-jhenaidah-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Jhenaidah Cadet College was founded in 1963.",
+        "source": "bp-jhenaidah-district",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "Ruins of Muhammadabad, a Bengal Sultanate mint town, lie in Kaliganj upazila.",
+        "source": "wiki-jhenaidah-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Galakata",
+        "text": "Pond and mosque complex in Kaliganj upazila.",
+        "source": "wiki-jhenaidah-district",
+        "status": "verified"
+      },
+      {
+        "name": "Shailkupa Jami Mosque",
+        "text": "Historic mosque in Shailkupa.",
+        "source": "wiki-jhenaidah-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "khulna": {
+    "summary": {
+      "text": "A south-western district on the Rupsa formed in 1882, an industrial centre bordering the Sundarbans.",
+      "source": "bp-khulna-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Khulna district was formed in 1882; Khulna became a city corporation in 1990.",
+        "source": "bp-khulna-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Industrial sites include Khulna Shipyard and paper and hardboard mills.",
+        "source": "bp-khulna-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "KUET (1969), Khulna University (1991) and Khulna Medical College (1992) are here.",
+        "source": "bp-khulna-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Rupsa (Bhairab), Shibsa and Pasur are the main rivers.",
+        "source": "bp-khulna-district",
+        "status": "verified"
+      },
+      {
+        "category": "nature",
+        "text": "Part of the Sundarbans lies in the district.",
+        "source": "bp-khulna-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Rupsa Bridge",
+        "text": "Khan Jahan Ali Bridge over the Rupsa river.",
+        "source": "bp-khulna-district",
+        "status": "verified"
+      },
+      {
+        "name": "Sundarbans",
+        "text": "Mangrove forest, UNESCO World Heritage Site (Bangladesh part inscribed 1997).",
+        "source": "wiki-sundarbans",
+        "status": "verified"
+      }
+    ]
+  },
+  "kushtia": {
+    "summary": {
+      "text": "Formed in 1947 from part of Nadia, Kushtia is a centre of Bengali culture, linked to Lalon Shah and Rabindranath Tagore.",
+      "source": "bp-kushtia-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Kushtia district was formed in 1947 from subdivisions of the former Nadia district.",
+        "source": "bp-kushtia-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "The tomb of the mystic singer Lalon Shah is in the district.",
+        "source": "bp-kushtia-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Rabindranath Tagore's kuthibari and novelist Mir Mosharraf Hossain's homestead at Kumarkhali are heritage sites.",
+        "source": "bp-kushtia-district",
+        "status": "verified"
+      },
+      {
+        "category": "infrastructure",
+        "text": "The Hardinge Bridge, built in 1912, and the Bheramara thermal power station are major installations.",
+        "source": "bp-kushtia-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "The Islamic University was established in 1979.",
+        "source": "bp-kushtia-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Lalon Shah's shrine",
+        "text": "Tomb of the Baul mystic Lalon.",
+        "source": "bp-kushtia-district",
+        "status": "verified"
+      },
+      {
+        "name": "Tagore's Kuthibari",
+        "text": "Estate house used by Rabindranath Tagore.",
+        "source": "bp-kushtia-district",
+        "status": "verified"
+      },
+      {
+        "name": "Hardinge Bridge",
+        "text": "Historic bridge built in 1912.",
+        "source": "bp-kushtia-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "magura": {
+    "summary": {
+      "text": "A small western district on the Gorai-Madhumati and Nabaganga rivers, made a district in 1984.",
+      "source": "bp-magura-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Magura became a district on 1 March 1984; in 1971 it fell under Sector 8.",
+        "source": "bp-magura-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Gorai-Madhumati, Nabaganga and Kumar are the main rivers.",
+        "source": "bp-magura-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Folk forms include jarigan, sarigan, bhatiali, kavigan and jatra.",
+        "source": "bp-magura-district",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "The local zamindar Sitaram Ray revolted against Mughal authority under Murshid Quli Khan and was defeated.",
+        "source": "wiki-magura-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Gorai Bridge",
+        "text": "Road bridge over the Gorai river.",
+        "source": "wiki-magura-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "meherpur": {
+    "summary": {
+      "text": "A western district where Bangladesh's provisional government was sworn in at Mujibnagar in April 1971.",
+      "source": "bp-meherpur-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "In April 1971 the first provisional government of Bangladesh took its oath at Mujibnagar.",
+        "source": "bp-meherpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "The area was part of Nadia under British rule and became a district in 1984.",
+        "source": "bp-meherpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Bhairab, Ichamati, Mathabhanga and Kazla rivers flow through it.",
+        "source": "bp-meherpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Baul songs and other folk forms are part of local tradition.",
+        "source": "bp-meherpur-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Mujibnagar Memorial Complex",
+        "text": "Monument at the site of the 1971 oath-taking.",
+        "source": "bp-meherpur-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "narail": {
+    "summary": {
+      "text": "A district on the Chitra and Madhumati, birthplace of painter S. M. Sultan and home of the Shankar family.",
+      "source": "wiki-narail-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Narail became a district in 1984.",
+        "source": "bp-narail-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Madhumati, Chitra, Nabaganga and Bhairab rivers cross it; Chachuri Beel is its best-known wetland.",
+        "source": "bp-narail-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Painter S. M. Sultan was born here; sitarist Ravi Shankar and dancer Uday Shankar are linked to the district.",
+        "source": "wiki-narail-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Narail Victoria Collegiate School dates from 1857 and Narail Government Victoria College from 1886.",
+        "source": "bp-narail-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Goal Bathan Mosque",
+        "text": "Mosque dated 1654.",
+        "source": "bp-narail-district",
+        "status": "verified"
+      },
+      {
+        "name": "Narail zamindar palace remains",
+        "text": "Remains of a landlord's mansion with temples and a ghat on the Chitra.",
+        "source": "wiki-narail-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "satkhira": {
+    "summary": {
+      "text": "The south-western corner of Bangladesh, bordered by West Bengal and the Bay of Bengal and including part of the Sundarbans.",
+      "source": "bp-satkhira-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Satkhira was a subdivision before becoming a district in 1984.",
+        "source": "bp-satkhira-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "It borders West Bengal to the west and the Bay of Bengal to the south; rivers include the Kobadak, Betna, Ichamati and Raimangal.",
+        "source": "bp-satkhira-district",
+        "status": "verified"
+      },
+      {
+        "category": "nature",
+        "text": "Part of the Sundarbans mangrove forest lies in the district.",
+        "source": "bp-satkhira-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Satkhira Government College and Satkhira Polytechnic Institute are here.",
+        "source": "bp-satkhira-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Jahajghata Naval Fort",
+        "text": "Historic fort site in Shyamnagar.",
+        "source": "bp-satkhira-district",
+        "status": "verified"
+      },
+      {
+        "name": "Sundarbans",
+        "text": "Mangrove forest shared by Satkhira, Khulna and Bagerhat.",
+        "source": "bp-satkhira-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "jamalpur": {
+    "summary": {
+      "text": "A northern district on the Jamuna and Old Brahmaputra, formed in 1978, reaching the Garo Hills in the north.",
+      "source": "bp-jamalpur-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Jamalpur became a district in 1978; the area saw the Fakir-Sannyasi uprising and an 1829 indigo protest.",
+        "source": "bp-jamalpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Jamuna, Old Brahmaputra, Banar and Jhinai are the main rivers.",
+        "source": "bp-jamalpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Boat races on the Jamuna and the Garo Bigan Gala festival are part of local life.",
+        "source": "bp-jamalpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Jamalpur Zilla School dates from 1881.",
+        "source": "bp-jamalpur-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Garo Hills (Bakshiganj)",
+        "text": "Foothills of the Garo range in Bakshiganj upazila.",
+        "source": "bp-jamalpur-district",
+        "status": "verified"
+      },
+      {
+        "name": "Narapara Fort",
+        "text": "Historic fort in Sarishabari.",
+        "source": "bp-jamalpur-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "mymensingh": {
+    "summary": {
+      "text": "A district formed in 1787 on the Old Brahmaputra, home to Bangladesh Agricultural University and national research institutes.",
+      "source": "bp-mymensingh-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Mymensingh district was formed in 1787; the town was formerly called Nasirabad.",
+        "source": "bp-mymensingh-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Bangladesh Agricultural University (1960), Mymensingh Medical College and national nuclear-agriculture and fisheries research institutes are here.",
+        "source": "bp-mymensingh-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Old Brahmaputra flows past Mymensingh city on its west bank.",
+        "source": "wiki-mymensingh-district",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "Muktagachha was one of the region's major zamindari estates.",
+        "source": "wiki-mymensingh-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Shashi Lodge",
+        "text": "Zamindar mansion in Mymensingh city.",
+        "source": "wiki-mymensingh-district",
+        "status": "verified"
+      },
+      {
+        "name": "Muktagachha Zamindar Bari",
+        "text": "Palace of the Muktagachha estate.",
+        "source": "wiki-mymensingh-district",
+        "status": "verified"
+      },
+      {
+        "name": "Zainul Udyan",
+        "text": "Riverside park on the Brahmaputra.",
+        "source": "wiki-mymensingh-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "netrokona": {
+    "summary": {
+      "text": "A northern district with monsoon-flooded haors in the south-east, home to Garo and Hajong communities.",
+      "source": "wiki-netrokona-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "A subdivision from 1882, Netrokona became a district in 1984.",
+        "source": "bp-netrokona-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Indigenous groups include the Garo, Hajong, Hodi and Banai; the Birisiri Tribal Cultural Academy is here.",
+        "source": "bp-netrokona-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Susang Durgapur is a major source of china clay for ceramics.",
+        "source": "wiki-netrokona-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "Haors in the south-east flood in the monsoon; the Someshwari is one of the main rivers.",
+        "source": "wiki-netrokona-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "The Maimansingha gitika ballads and Baul songs are part of local folk heritage.",
+        "source": "bp-netrokona-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Birisiri Tribal Cultural Academy",
+        "text": "Cultural centre for the area's indigenous communities.",
+        "source": "bp-netrokona-district",
+        "status": "verified"
+      },
+      {
+        "name": "Ranikhong Catholic Church",
+        "text": "Hilltop church at Durgapur.",
+        "source": "bp-netrokona-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "sherpur": {
+    "summary": {
+      "text": "A northern district on the Old Brahmaputra and Bhogai rivers, made a district in 1984.",
+      "source": "bp-sherpur-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Sherpur municipality dates from 1869; the subdivision became a district in 1984.",
+        "source": "bp-sherpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Old Brahmaputra, Someshwari, Bhogai and Kangsa rivers cross it.",
+        "source": "bp-sherpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Folk songs such as bhatiali, jarigan and murshidi are popular.",
+        "source": "bp-sherpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Sherpur Government Victoria Academy dates from 1887.",
+        "source": "bp-sherpur-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Gazni",
+        "text": "Hill recreation area in Jhenaigati.",
+        "source": "bp-sherpur-district",
+        "status": "verified"
+      },
+      {
+        "name": "Madhutila Ecopark",
+        "text": "Forest eco-park in Nalitabari.",
+        "source": "bp-sherpur-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "bogura": {
+    "summary": {
+      "text": "A northern district on the Karatoya, formed in 1821, containing the ancient site of Mahasthangarh.",
+      "source": "bp-bogura-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Bogura district was formed in 1821; Joypurhat was later separated from it.",
+        "source": "bp-bogura-district",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "Mahasthangarh was the ancient city of Pundranagara, dated to at least the 3rd century BCE.",
+        "source": "wiki-mahasthangarh",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Karatoya, Jamuna, Nagar and Bangali rivers flow through it.",
+        "source": "bp-bogura-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Government Azizul Haque College (1939) and Bogura Zila School (1853) are here.",
+        "source": "bp-bogura-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Mahasthangarh",
+        "text": "Fortified ancient city site at Shibganj on the Karatoya.",
+        "source": "wiki-mahasthangarh",
+        "status": "verified"
+      },
+      {
+        "name": "Kherua Mosque",
+        "text": "Historic mosque.",
+        "source": "bp-bogura-district",
+        "status": "verified"
+      },
+      {
+        "name": "Gokul Medh",
+        "text": "Ancient mound listed among the district's heritage sites.",
+        "source": "bp-bogura-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "chapainawabganj": {
+    "summary": {
+      "text": "A north-western district on the Padma and Mahananda, famed for mangoes and the ruins of Gaur.",
+      "source": "wiki-chapainawabganj-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Part of Malda district until 1947, it became a subdivision of Rajshahi and then a district in 1984.",
+        "source": "bp-chapainawabganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "It is a major mango-growing district, especially Shibganj, Bholahat and Gomastapur.",
+        "source": "wiki-chapainawabganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "Part of the ruined city of Gaur, once a capital of Bengal, lies in the district.",
+        "source": "wiki-chapainawabganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Padma, Mahananda and Pagla are the main rivers.",
+        "source": "bp-chapainawabganj-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Choto Sona Mosque",
+        "text": "Sultanate mosque at Gaur from the reign of Alauddin Husain Shah (1493–1519).",
+        "source": "wiki-chapainawabganj-district",
+        "status": "verified"
+      },
+      {
+        "name": "Darasbari Mosque",
+        "text": "Terracotta-decorated mosque built in 1479.",
+        "source": "wiki-chapainawabganj-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "joypurhat": {
+    "summary": {
+      "text": "A small northern district separated from Bogura in 1984, home to a large sugar mill.",
+      "source": "wiki-joypurhat-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Joypurhat became a district in 1984; the independence flag was raised there on 23 March 1971.",
+        "source": "bp-joypurhat-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "The name comes from Jaipur Hat, chosen for the 1884 railway station to avoid confusion with Jaipur in India.",
+        "source": "wiki-joypurhat-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Joypurhat Sugar Mill is described as the largest in Bangladesh; sugarcane is grown locally.",
+        "source": "wiki-joypurhat-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Little Jamuna, Tulsiganga and Harabati rivers cross it.",
+        "source": "bp-joypurhat-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Patharghata",
+        "text": "Visitor site in Panchbibi upazila.",
+        "source": "bp-joypurhat-district",
+        "status": "verified"
+      },
+      {
+        "name": "Hinda Kasba Shahi Mosque",
+        "text": "Historic mosque.",
+        "source": "wiki-joypurhat-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "naogaon": {
+    "summary": {
+      "text": "A north-western district on the Atrai, separated from Rajshahi in 1984, home to the Paharpur Buddhist vihara.",
+      "source": "bp-naogaon-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Naogaon was a subdivision of Rajshahi from 1877 and a district from 1984.",
+        "source": "bp-naogaon-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Somapura Mahavihara at Paharpur, built by the Pala king Dharmapala in the 8th century, was inscribed by UNESCO in 1985.",
+        "source": "wiki-somapura-mahavihara",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "Other heritage includes Halud Vihara, Jagaddala Vihara, Dibor Dighi and Kusumba Mosque.",
+        "source": "bp-naogaon-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Atrai, Punarbhaba and Little Jamuna rivers and part of Chalan Beel lie in the district.",
+        "source": "bp-naogaon-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Somapura Mahavihara (Paharpur)",
+        "text": "Great Buddhist monastery of the Pala period.",
+        "source": "wiki-somapura-mahavihara",
+        "status": "verified"
+      },
+      {
+        "name": "Kusumba Mosque",
+        "text": "Historic mosque.",
+        "source": "bp-naogaon-district",
+        "status": "verified"
+      },
+      {
+        "name": "Dibor Dighi",
+        "text": "Historic tank (dighi) in Patnitala.",
+        "source": "bp-naogaon-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "natore": {
+    "summary": {
+      "text": "A district of rajbaris and the Chalan Beel wetland, a subdivision from 1845 and a district from 1984.",
+      "source": "bp-natore-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Natore was a subdivision of Rajshahi from 1845 and became a district in 1984; it saw indigo resistance in 1859–60.",
+        "source": "bp-natore-district",
+        "status": "verified"
+      },
+      {
+        "category": "nature",
+        "text": "Chalan Beel, a large wetland, lies partly in the district.",
+        "source": "bp-natore-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Padma, Baral and Nagar rivers flow through it.",
+        "source": "bp-natore-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "The Rani Bhabani Rajbari and the Dighapatia Rajbari are major heritage sites.",
+        "source": "bp-natore-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Uttara Ganabhaban",
+        "text": "The former Dighapatia Rajbari palace.",
+        "source": "bp-natore-district",
+        "status": "verified"
+      },
+      {
+        "name": "Rani Bhabani Rajbari",
+        "text": "Palace of the Natore estate.",
+        "source": "bp-natore-district",
+        "status": "verified"
+      },
+      {
+        "name": "Chalan Beel",
+        "text": "Large wetland basin.",
+        "source": "bp-natore-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "pabna": {
+    "summary": {
+      "text": "A district on the Padma and Jamuna, established in 1832, that includes part of the Chalan Beel wetland.",
+      "source": "bp-pabna-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Pabna district was established in 1832.",
+        "source": "bp-pabna-district",
+        "status": "verified"
+      },
+      {
+        "category": "infrastructure",
+        "text": "The Hardinge and Lalon Shah bridges cross the Padma at Paksey, linking Pabna with Kushtia.",
+        "source": "wiki-pabna-district",
+        "status": "verified"
+      },
+      {
+        "category": "infrastructure",
+        "text": "The Rooppur Nuclear Power Plant is among the district's landmarks.",
+        "source": "wiki-pabna-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Pabna Edward College (1898) and Pabna Zila School (1853) are here.",
+        "source": "bp-pabna-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Cottage industries include handloom weaving, bamboo and cane work and pottery.",
+        "source": "wiki-pabna-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Hardinge Bridge",
+        "text": "Bridge over the Padma at Paksey.",
+        "source": "wiki-pabna-district",
+        "status": "verified"
+      },
+      {
+        "name": "Rooppur Nuclear Power Plant",
+        "text": "Nuclear power station in the district.",
+        "source": "wiki-pabna-district",
+        "status": "verified"
+      },
+      {
+        "name": "Pabna Mental Hospital",
+        "text": "Psychiatric hospital at Hemayetpur.",
+        "source": "wiki-pabna-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "rajshahi": {
+    "summary": {
+      "text": "A district on the Padma, known as the silk hub of Bangladesh and for its mangoes.",
+      "source": "wiki-rajshahi-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Rajshahi district was formed in 1772; Bogura, Pabna and Natore were later carved from its territory.",
+        "source": "bp-rajshahi-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Rajshahi is known as the silk hub of the country, with the Sericulture Development Board based there.",
+        "source": "wiki-rajshahi-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "The district is also known for mango production.",
+        "source": "wiki-rajshahi-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Rajshahi University (1953) and Rajshahi College (1873) are here.",
+        "source": "bp-rajshahi-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Padma forms much of the southern boundary.",
+        "source": "wiki-rajshahi-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Varendra Research Museum",
+        "text": "Historic research museum building.",
+        "source": "bp-rajshahi-district",
+        "status": "verified"
+      },
+      {
+        "name": "Puthia Temple Complex",
+        "text": "Group of temples near the Puthia Rajbari.",
+        "source": "wiki-rajshahi-district",
+        "status": "verified"
+      },
+      {
+        "name": "Bagha Mosque",
+        "text": "Historic mosque listed among the district's sites.",
+        "source": "wiki-rajshahi-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "sirajganj": {
+    "summary": {
+      "text": "A Jamuna-side district known for handloom weaving, dairy farming and the Jamuna Bridge.",
+      "source": "wiki-sirajganj-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Sirajganj was a subdivision of Pabna from 1885 and became a district in 1984.",
+        "source": "bp-sirajganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "The name is linked to zamindar Siraj Ali Chowdhury, whose land emerged after a shift in the Jamuna.",
+        "source": "wiki-sirajganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Handloom cottage industries and dairy farming are prominent.",
+        "source": "wiki-sirajganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "infrastructure",
+        "text": "The Bangabandhu Jamuna Multipurpose Bridge reaches the district's side of the Jamuna.",
+        "source": "bp-sirajganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "nature",
+        "text": "Chalan Beel extends partly into Tarash upazila.",
+        "source": "bp-sirajganj-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Jamuna Bridge",
+        "text": "Multipurpose bridge over the Jamuna.",
+        "source": "bp-sirajganj-district",
+        "status": "verified"
+      },
+      {
+        "name": "Shahzadpur Kachharibari",
+        "text": "Estate office associated with Rabindranath Tagore.",
+        "source": "wiki-sirajganj-district",
+        "status": "unverified",
+        "note": "Wikipedia lists the site; the Tagore link is not stated there."
+      }
+    ]
+  },
+  "dinajpur": {
+    "summary": {
+      "text": "A north-western district formed in 1786, known for the Kantanagar (Kantajew) Temple and the great tank of Ramsagar.",
+      "source": "bp-dinajpur-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Dinajpur district was set up in 1786; Thakurgaon and Panchagarh were separated from it in 1984.",
+        "source": "bp-dinajpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Kantajew Temple, built between 1704 and 1752, is a showpiece of terracotta architecture; its nine spires fell in an 1897 earthquake.",
+        "source": "wiki-kantajew-temple",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Hajee Mohammad Danesh Science and Technology University (1999) and Dinajpur Zila School (1854) are here.",
+        "source": "bp-dinajpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Punarbhaba, Atrai and Tulsiganga are among its rivers.",
+        "source": "bp-dinajpur-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Kantajew Temple",
+        "text": "Terracotta Hindu temple at Kantanagar.",
+        "source": "wiki-kantajew-temple",
+        "status": "verified"
+      },
+      {
+        "name": "Ramsagar Dighi",
+        "text": "Large historic tank.",
+        "source": "bp-dinajpur-district",
+        "status": "verified"
+      },
+      {
+        "name": "Dinajpur Rajbari",
+        "text": "Palace of the former Dinajpur estate.",
+        "source": "bp-dinajpur-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "gaibandha": {
+    "summary": {
+      "text": "A northern district on the Brahmaputra-Jamuna and Teesta whose shifting chars are home to many people.",
+      "source": "wiki-gaibandha-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "The subdivision was formed in 1858; its headquarters moved to Gaibandha in 1875 after erosion; it became a district in 1984.",
+        "source": "bp-gaibandha-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "The name is linked to words for tying cattle, and to legend of King Birat's herds.",
+        "source": "wiki-gaibandha-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Brahmaputra-Jamuna, Teesta and Karatoya flow through it, creating shifting chars.",
+        "source": "wiki-gaibandha-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Rice, jute and vegetables are the main crops; banana growing has expanded.",
+        "source": "wiki-gaibandha-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Bardhan Kuthi",
+        "text": "17th-century structure in Gobindaganj.",
+        "source": "bp-gaibandha-district",
+        "status": "verified"
+      },
+      {
+        "name": "Naldanga Zamindar Bari",
+        "text": "Former landlord's house.",
+        "source": "bp-gaibandha-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "kurigram": {
+    "summary": {
+      "text": "A northern border district crossed by the Brahmaputra-Jamuna, Teesta and Dharla, with island chars.",
+      "source": "wiki-kurigram-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Kurigram became a subdivision in 1874 and a district in 1984.",
+        "source": "bp-kurigram-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "The name is said to come from words in the Kol (Munda) language meaning \"twenty\" and \"village\".",
+        "source": "wiki-kurigram-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "Char Rajibpur is an island subdistrict reachable only by boat.",
+        "source": "wiki-kurigram-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Bhawaiya folk songs are a strong local tradition.",
+        "source": "bp-kurigram-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Chandamari Mosque",
+        "text": "Historic mosque.",
+        "source": "wiki-kurigram-district",
+        "status": "verified"
+      },
+      {
+        "name": "Dharla Bridge",
+        "text": "Bridge linking the northern upazilas to the south.",
+        "source": "wiki-kurigram-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "lalmonirhat": {
+    "summary": {
+      "text": "A northern border district on the Teesta, home to the Teesta Barrage and the Tin Bigha Corridor.",
+      "source": "bp-lalmonirhat-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Lalmonirhat became a district in 1984 and was freed on 6 December 1971.",
+        "source": "bp-lalmonirhat-district",
+        "status": "verified"
+      },
+      {
+        "category": "infrastructure",
+        "text": "The Teesta Barrage is in Hatibandha upazila.",
+        "source": "bp-lalmonirhat-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Tin Bigha Corridor connects the Dahagram-Angarpota enclave to the mainland.",
+        "source": "bp-lalmonirhat-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Burimari land port in Patgram is a border trade point.",
+        "source": "bp-lalmonirhat-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Accounts of the name include red stone found while building the railway.",
+        "source": "wiki-lalmonirhat-district",
+        "status": "needs-review",
+        "note": "Several competing explanations."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Tin Bigha Corridor",
+        "text": "Strip of land linking Dahagram-Angarpota to Bangladesh.",
+        "source": "bp-lalmonirhat-district",
+        "status": "verified"
+      },
+      {
+        "name": "Teesta Barrage",
+        "text": "Irrigation barrage on the Teesta.",
+        "source": "bp-lalmonirhat-district",
+        "status": "verified"
+      },
+      {
+        "name": "Burimari land port",
+        "text": "Border crossing at Patgram.",
+        "source": "bp-lalmonirhat-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "nilphamari": {
+    "summary": {
+      "text": "A northern district named after colonial indigo farms, with the Saidpur railway workshop and the Uttara EPZ.",
+      "source": "wiki-nilphamari-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "culture",
+        "text": "The name derives from the British-era indigo (nil) farms in the area.",
+        "source": "wiki-nilphamari-district",
+        "status": "verified"
+      },
+      {
+        "category": "infrastructure",
+        "text": "Saidpur has a railway workshop founded in 1870 and an airport with domestic flights.",
+        "source": "wiki-nilphamari-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "The Uttara Export Processing Zone makes the district an industrial centre for the region.",
+        "source": "wiki-nilphamari-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Teesta is the main river; the Teesta Barrage stands in Dimla upazila.",
+        "source": "bp-nilphamari-district",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "Nilphamari became a district in 1984.",
+        "source": "bp-nilphamari-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Nilsagar",
+        "text": "Large historic tank associated with Raja Birat.",
+        "source": "wiki-nilphamari-district",
+        "status": "verified"
+      },
+      {
+        "name": "Dharmapal's fort",
+        "text": "18th-century fort and palace remains of Raja Dharmapal.",
+        "source": "wiki-nilphamari-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "panchagarh": {
+    "summary": {
+      "text": "The northernmost district of Bangladesh, named after five forts, known for tea gardens and views of Kangchenjunga from Tetulia.",
+      "source": "wiki-panchagarh-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "culture",
+        "text": "The name most likely means \"five forts\", among them Bhitargarh.",
+        "source": "wiki-panchagarh-district",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "Once a thana of Jalpaiguri, it joined Dinajpur in 1947 and became a district in 1984.",
+        "source": "bp-panchagarh-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Tea is a major part of the economy, with many gardens around Tetulia.",
+        "source": "wiki-panchagarh-district",
+        "status": "verified"
+      },
+      {
+        "category": "infrastructure",
+        "text": "Banglabandha land port at the north-western tip handles transit trade with Nepal via India.",
+        "source": "wiki-panchagarh-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Karatoya, Atrai, Mahananda and Tangon are the main rivers.",
+        "source": "bp-panchagarh-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Tetulia",
+        "text": "Tea-garden area with views of Kangchenjunga.",
+        "source": "wiki-panchagarh-district",
+        "status": "verified"
+      },
+      {
+        "name": "Bhitargarh",
+        "text": "Ancient fort site with the Maharaja Dighi tank.",
+        "source": "wiki-panchagarh-district",
+        "status": "verified"
+      },
+      {
+        "name": "Banglabandha",
+        "text": "Land port at the country's north-western tip.",
+        "source": "wiki-panchagarh-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "rangpur": {
+    "summary": {
+      "text": "A northern district on the Teesta and Ghaghat, with Carmichael College and the Begum Rokeya Memorial Centre at Pairabandh.",
+      "source": "bp-rangpur-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Pakistani forces in Rangpur surrendered on 17 December 1971.",
+        "source": "bp-rangpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Teesta, Ghaghat, Jamuneshwari and Karatoya flow through it.",
+        "source": "bp-rangpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Carmichael College (1916), Rangpur Medical College (1966) and Begum Rokeya University (2008) are here.",
+        "source": "bp-rangpur-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "The Begum Rokeya Memorial Centre at Pairabandh honours the pioneering writer.",
+        "source": "bp-rangpur-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Tajhat Zamindar Bari",
+        "text": "Former zamindar palace.",
+        "source": "bp-rangpur-district",
+        "status": "verified"
+      },
+      {
+        "name": "Begum Rokeya Memorial Centre",
+        "text": "Memorial at Pairabandh.",
+        "source": "bp-rangpur-district",
+        "status": "verified"
+      },
+      {
+        "name": "Keramatia Mosque",
+        "text": "Three-domed mosque.",
+        "source": "bp-rangpur-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "thakurgaon": {
+    "summary": {
+      "text": "A north-western district, a subdivision of Dinajpur from 1860 and a district from 1984, with surviving sal forests.",
+      "source": "bp-thakurgaon-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Thakurgaon was a subdivision of Dinajpur from 1860 and became a district in 1984.",
+        "source": "bp-thakurgaon-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Thakurgaon Sugar Mill is a key local employer, supplied by sugarcane growers.",
+        "source": "wiki-thakurgaon-district",
+        "status": "verified"
+      },
+      {
+        "category": "nature",
+        "text": "Sal forests survive at Saguni and Thumnia in Pirganj.",
+        "source": "bp-thakurgaon-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Tangon, Nagar and Kulik rivers flow through it.",
+        "source": "bp-thakurgaon-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Haripur Rajbari",
+        "text": "Palace of a former local estate.",
+        "source": "wiki-thakurgaon-district",
+        "status": "verified"
+      },
+      {
+        "name": "Jagadal Zamindar Bari",
+        "text": "Landlord's house in Ranisankail.",
+        "source": "bp-thakurgaon-district",
+        "status": "verified"
+      },
+      {
+        "name": "Horinmari mango tree",
+        "text": "Centuries-old mango tree said to spread over about an acre.",
+        "source": "wiki-thakurgaon-district",
+        "status": "needs-review",
+        "note": "Size claim from a photo caption in an article flagged for possible machine-generated text."
+      }
+    ]
+  },
+  "habiganj": {
+    "summary": {
+      "text": "A district of tea gardens and gas fields in Sylhet Division, made a district in 1984.",
+      "source": "bp-habiganj-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Habiganj was a subdivision from 1874 and became a district in 1984.",
+        "source": "bp-habiganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "In 1971 senior officers including General Osmani met at the Teliapara tea garden bungalow to plan the war.",
+        "source": "bp-habiganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "The Rashidpur, Bibiyana and Habiganj gas fields are in the district, along with many tea gardens.",
+        "source": "wiki-habiganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "The town was founded as Habibganj by Syed Habib Ullah.",
+        "source": "wiki-habiganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Kushiyara, Khowai and Barak are among its rivers.",
+        "source": "bp-habiganj-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Rema-Kalenga Wildlife Sanctuary",
+        "text": "Forest reserve in Chunarughat.",
+        "source": "wiki-habiganj-district",
+        "status": "verified"
+      },
+      {
+        "name": "Satchari National Park",
+        "text": "Hill forest park.",
+        "source": "wiki-habiganj-district",
+        "status": "unverified",
+        "note": "Named only in an image caption on the cited page."
+      },
+      {
+        "name": "Sultanshi Haveli",
+        "text": "Mansion associated with the poet Syed Sultan.",
+        "source": "bp-habiganj-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "moulvibazar": {
+    "summary": {
+      "text": "Moulvibazar has more tea gardens than any other district, with Srimangal known as the tea capital of Bangladesh.",
+      "source": "wiki-moulvibazar-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "economy",
+        "text": "Srimangal is called the tea capital of Bangladesh, and the district has the most tea estates.",
+        "source": "wiki-moulvibazar-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "The name is linked to Syed Qudratullah, who set up a market around 1771.",
+        "source": "wiki-moulvibazar-district",
+        "status": "verified"
+      },
+      {
+        "category": "nature",
+        "text": "Lawachara National Park is noted for biodiversity and was a filming location for Around the World in 80 Days (1956).",
+        "source": "wiki-moulvibazar-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Manipuri, Khasi and Tripura communities live mainly in Kamalganj, Srimangal and Kulaura.",
+        "source": "wiki-moulvibazar-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "The Bangladesh Tea Research Institute is based in Srimangal.",
+        "source": "wiki-moulvibazar-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Lawachara National Park",
+        "text": "Hill forest reserve.",
+        "source": "wiki-moulvibazar-district",
+        "status": "verified"
+      },
+      {
+        "name": "Madhabkunda Waterfall",
+        "text": "Waterfall in Barlekha.",
+        "source": "wiki-moulvibazar-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "sunamganj": {
+    "summary": {
+      "text": "A haor district in the north-east on the Surma, home to Tanguar Haor and to the mystic song traditions of Hason Raja and Shah Abdul Karim.",
+      "source": "wiki-sunamganj-district",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Sunamganj became a district in 1984; its municipality dates from 1960.",
+        "source": "bp-sunamganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Surma, Kushiyara and Jadukata are the main rivers.",
+        "source": "bp-sunamganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "nature",
+        "text": "Tanguar Haor was designated a Ramsar wetland in 2000 and hosts many migratory birds in winter.",
+        "source": "wiki-tanguar-haor",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Mystic poet Hason Raja and songwriter Shah Abdul Karim are associated with the district.",
+        "source": "wiki-sunamganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Dhamail songs and dances are a local folk form.",
+        "source": "bp-sunamganj-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Tanguar Haor",
+        "text": "Ramsar wetland in Dharmapasha and Tahirpur.",
+        "source": "wiki-tanguar-haor",
+        "status": "verified"
+      }
+    ]
+  },
+  "sylhet": {
+    "summary": {
+      "text": "A north-eastern district taken in 1303 in the campaign associated with the Sufi saint Shah Jalal, whose shrine is in Sylhet city.",
+      "source": "wiki-shah-jalal",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Sylhet was taken in 1303 from King Gour Govinda in the campaign associated with Shah Jalal.",
+        "source": "wiki-shah-jalal",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "Sylhet moved to Assam province in 1878 and joined East Pakistan in 1947 after a referendum.",
+        "source": "bp-sylhet-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Shahjalal University of Science and Technology (1987) and MAG Osmani Medical College are here.",
+        "source": "bp-sylhet-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Gas fields include Kailashtila, Jalalabad, Beanibazar and Fenchuganj; tea estates such as Malnichhara are important.",
+        "source": "wiki-sylhet-district",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Surma, Kushiyara and Piyain are the main rivers.",
+        "source": "bp-sylhet-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Shrine of Shah Jalal",
+        "text": "Dargah of the Sufi saint in Sylhet city.",
+        "source": "wiki-shah-jalal",
+        "status": "verified"
+      },
+      {
+        "name": "Ratargul Swamp Forest",
+        "text": "Seasonally flooded freshwater swamp forest in Gowainghat.",
+        "source": "wiki-ratargul",
+        "status": "verified"
+      },
+      {
+        "name": "Jaflong",
+        "text": "Hill and river scenery on the Meghalaya border, known for its stones.",
+        "source": "wiki-jaflong",
+        "status": "verified"
+      }
+    ]
+  }
+}

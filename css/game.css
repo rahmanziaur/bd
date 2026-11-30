@@ -1,0 +1,85 @@
+/* Game HUD + challenge panel. Theme comes from css/style.css custom properties. */
+
+.game-hud {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem;
+  padding: .5rem .75rem; background: var(--panel, #1c2430); color: var(--text, #eef2f5);
+  border-radius: 8px; position: relative;
+}
+.game-hud__stats { display: flex; flex-wrap: wrap; gap: .25rem 1rem; flex: 1 1 auto; }
+.game-hud__stat { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.game-hud__label { color: var(--muted, #a9b4bf); font-size: .85em; }
+
+.game-btn {
+  font: inherit; cursor: pointer; padding: .45rem .8rem; min-height: 44px;
+  border-radius: 6px; border: 1px solid var(--muted, #a9b4bf);
+  background: transparent; color: var(--text, #eef2f5);
+}
+.game-btn:hover:not(:disabled) { border-color: var(--accent, #f0b429); }
+.game-btn:focus-visible { outline: 3px solid var(--accent, #f0b429); outline-offset: 2px; }
+.game-btn:disabled { cursor: default; opacity: .85; }
+.game-btn--primary { background: var(--accent, #f0b429); border-color: var(--accent, #f0b429); color: var(--bg, #10161d); font-weight: 600; }
+.game-btn--danger { border-color: var(--bad, #ff6b6b); color: var(--bad, #ff6b6b); }
+
+.game-panel {
+  background: var(--panel, #1c2430); color: var(--text, #eef2f5);
+  padding: 1rem; border-radius: 8px; max-height: 70vh; overflow-y: auto;
+}
+.game-panel[hidden] { display: none; }
+.game-panel__title { margin: .25rem 0 .75rem; font-size: 1.15rem; }
+.game-panel__title:focus { outline: none; }
+.game-panel h3 { font-size: 1rem; margin: 1rem 0 .5rem; }
+.game-muted { color: var(--muted, #a9b4bf); font-size: .9em; margin: .25rem 0; }
+
+.game-menu, .game-options { display: grid; gap: .5rem; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); }
+.game-menu__item { display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: .15rem; }
+.game-menu__item span { color: var(--muted, #a9b4bf); font-size: .85em; }
+.game-option { text-align: left; }
+.game-option.is-good { border-color: var(--good, #4cc38a); border-width: 2px; }
+.game-option.is-bad { border-color: var(--bad, #ff6b6b); border-width: 2px; }
+
+.game-fact {
+  margin: .5rem 0; padding: .5rem .75rem; border-left: 4px solid var(--accent, #f0b429);
+  background: var(--bg, #10161d); border-radius: 4px;
+}
+.game-feedback { min-height: 1.5em; margin: .75rem 0; }
+.game-feedback.is-good { color: var(--good, #4cc38a); }
+.game-feedback.is-bad { color: var(--bad, #ff6b6b); }
+.game-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
+
+.game-achievements { list-style: none; padding: 0; margin: 0; display: grid; gap: .35rem; }
+.game-achievements li { display: flex; gap: .5rem; align-items: baseline; font-size: .9em; }
+.game-achievements .is-locked { color: var(--muted, #a9b4bf); }
+.game-achievements__mark { color: var(--accent, #f0b429); }
+
+.game-sr {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+.game-toasts {
+  position: fixed; z-index: 1000; right: 1rem; bottom: 1rem; left: auto;
+  display: flex; flex-direction: column; gap: .5rem; max-width: min(24rem, calc(100vw - 2rem));
+  pointer-events: none;
+}
+.game-toast {
+  margin: 0; padding: .6rem .9rem; border-radius: 6px; box-shadow: 0 4px 14px rgb(0 0 0 / .35);
+  background: var(--panel, #1c2430); color: var(--text, #eef2f5); border: 1px solid var(--muted, #a9b4bf);
+  animation: game-toast-in .25s ease-out;
+}
+.game-toast--achievement { border-color: var(--accent, #f0b429); border-width: 2px; }
+@keyframes game-toast-in { from { opacity: 0; transform: translateY(.5rem); } }
+
+/* Map classes applied via map.highlight(). Stroke + dash so colour is not the only signal. */
+.game-discovered { stroke: var(--accent, #f0b429); stroke-opacity: .55; }
+.game-hint { stroke: var(--accent, #f0b429); stroke-width: 2.5px; stroke-dasharray: 4 3; }
+.game-target { stroke: var(--good, #4cc38a); stroke-width: 3.5px; }
+
+@media (max-width: 600px) {
+  .game-panel { max-height: 50vh; padding: .75rem; }
+  .game-toasts { left: 1rem; right: 1rem; bottom: .75rem; max-width: none; }
+  .game-hud__stats { gap: .15rem .75rem; font-size: .9rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .game-toast { animation: none; }
+}

@@ -1,0 +1,530 @@
+{
+  "barishal": {
+    "summary": {
+      "text": "A south-central coastal division of six districts created in 1993. It faces the Bay of Bengal and is crossed by a dense web of rivers.",
+      "source": "bp-barishal-division",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Barishal Division was created on 1 January 1993 from part of Khulna Division.",
+        "source": "wiki-divisions-of-bangladesh",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "Major rivers include the Meghna, Tentulia, Kirtankhola, Bishkhali and Baleshwari.",
+        "source": "bp-barishal-division",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Agriculture is the largest source of income, followed by commerce.",
+        "source": "bp-barishal-division",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Institutions include Patuakhali Science and Technology University, Sher-e-Bangla Medical College and Barishal Cadet College.",
+        "source": "bp-barishal-division",
+        "status": "verified"
+      },
+      {
+        "category": "infrastructure",
+        "text": "Payra Port in Patuakhali opened in 2016.",
+        "source": "wiki-payra-port",
+        "status": "verified"
+      },
+      {
+        "category": "nature",
+        "text": "Bhola, in the Meghna estuary, is described as the largest island in Bangladesh.",
+        "source": "wiki-bhola-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Kuakata beach",
+        "text": "Beach with views of both sunrise and sunset.",
+        "source": "wiki-kuakata",
+        "status": "verified"
+      },
+      {
+        "name": "Durga Sagar",
+        "text": "Large lake in Barishal district.",
+        "source": "wiki-barishal-district",
+        "status": "verified"
+      },
+      {
+        "name": "Char Kukri Mukri",
+        "text": "Mangrove wildlife sanctuary off Bhola.",
+        "source": "wiki-bhola-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "chattogram": {
+    "summary": {
+      "text": "A south-eastern division of 11 districts spanning the coastal plain, Bay of Bengal islands and the hill ranges of Rangamati, Khagrachhari and Bandarban.",
+      "source": "bp-chattogram-division",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Chattogram is one of the original divisions, dated to 1829.",
+        "source": "wiki-divisions-of-bangladesh",
+        "status": "needs-review",
+        "note": "Banglapedia gives 1984; Wikipedia gives 1829."
+      },
+      {
+        "category": "history",
+        "text": "Sylhet was separated from it as a new division in 1995.",
+        "source": "bp-chattogram-division",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "Islands include Sandwip, Hatiya, Kutubdia, Maheshkhali and St Martin's.",
+        "source": "bp-chattogram-division",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "Rivers include the Meghna, Karnaphuli, Matamuhuri, Feni, Sangu and Gumti.",
+        "source": "bp-chattogram-division",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Chattogram port is the country's main seaport; the first export processing zone opened there in 1983.",
+        "source": "bp-chattogram-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "The University of Chittagong (1966) and CUET (1968) are in the division.",
+        "source": "bp-chattogram-division",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Cox's Bazar beach",
+        "text": "Very long natural sea beach.",
+        "source": "wiki-coxs-bazar-beach",
+        "status": "verified"
+      },
+      {
+        "name": "Mainamati",
+        "text": "Buddhist archaeological sites near Cumilla.",
+        "source": "wiki-mainamati",
+        "status": "verified"
+      },
+      {
+        "name": "Kaptai Lake",
+        "text": "Largest artificial lake in Bangladesh.",
+        "source": "wiki-kaptai-lake",
+        "status": "verified"
+      }
+    ]
+  },
+  "dhaka": {
+    "summary": {
+      "text": "The central division of 13 districts around the capital, formed in 1829 and crossed by the Padma, Meghna, Jamuna and Buriganga.",
+      "source": "bp-dhaka-division",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Dhaka Division was formed in 1829.",
+        "source": "bp-dhaka-division",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "Mymensingh Division was carved from its northern part in 2015.",
+        "source": "wiki-divisions-of-bangladesh",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Padma, Meghna, Jamuna and Buriganga are its largest rivers, with many beels and haors.",
+        "source": "bp-dhaka-division",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "The University of Dhaka, BUET and Jahangirnagar University are in the division.",
+        "source": "bp-dhaka-division",
+        "status": "verified"
+      },
+      {
+        "category": "infrastructure",
+        "text": "The Padma Bridge, opened in 2022, links Munshiganj with Shariatpur.",
+        "source": "wiki-padma-bridge",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "Sonargaon was a seat of the Bengal Sultanate and of Isa Khan.",
+        "source": "wiki-sonargaon",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Lalbagh Fort",
+        "text": "Mughal fort in Old Dhaka.",
+        "source": "bp-dhaka-district",
+        "status": "verified"
+      },
+      {
+        "name": "Panam Nagar",
+        "text": "Colonial merchant street in Sonargaon.",
+        "source": "wiki-sonargaon",
+        "status": "verified"
+      },
+      {
+        "name": "Padma Bridge",
+        "text": "Longest bridge in Bangladesh.",
+        "source": "wiki-padma-bridge",
+        "status": "verified"
+      },
+      {
+        "name": "Wari-Bateshwar",
+        "text": "Iron Age fortified settlement in Narsingdi.",
+        "source": "wiki-wari-bateshwar",
+        "status": "verified"
+      }
+    ]
+  },
+  "khulna": {
+    "summary": {
+      "text": "A south-western division of ten districts, formed in 1960, bordering West Bengal and the Bay of Bengal and containing the Bangladesh Sundarbans.",
+      "source": "bp-khulna-division",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Khulna Division was formed in 1960.",
+        "source": "bp-khulna-division",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "Rivers include the Padma, Gorai-Madhumati, Rupsa-Pasur, Bhairab and Kobadak.",
+        "source": "bp-khulna-division",
+        "status": "verified"
+      },
+      {
+        "category": "nature",
+        "text": "The Bangladesh part of the Sundarbans was inscribed as a World Heritage Site in 1997.",
+        "source": "wiki-sundarbans",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "Khan Jahan Ali's 15th-century mosque city at Bagerhat is in the division.",
+        "source": "wiki-mosque-city-bagerhat",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Benapole in Jashore is the largest land port in the country.",
+        "source": "wiki-jashore-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Khulna University and KUET are in the division.",
+        "source": "bp-khulna-division",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Sundarbans",
+        "text": "Largest mangrove forest in the world.",
+        "source": "wiki-sundarbans",
+        "status": "verified"
+      },
+      {
+        "name": "Sixty Dome Mosque",
+        "text": "15th-century mosque at Bagerhat.",
+        "source": "wiki-mosque-city-bagerhat",
+        "status": "verified"
+      },
+      {
+        "name": "Lalon Shah's shrine",
+        "text": "Tomb of the Baul mystic in Kushtia.",
+        "source": "bp-kushtia-district",
+        "status": "verified"
+      },
+      {
+        "name": "Mujibnagar Memorial Complex",
+        "text": "Site of the 1971 provisional government oath.",
+        "source": "bp-meherpur-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "mymensingh": {
+    "summary": {
+      "text": "The newest division, created in 2015 from northern Dhaka Division, with four districts and its seat at Mymensingh city.",
+      "source": "wiki-mymensingh-division",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Mymensingh Division was declared in 2015, carved from the northern part of Dhaka Division.",
+        "source": "wiki-mymensingh-division",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Old Brahmaputra flows past Mymensingh city.",
+        "source": "wiki-mymensingh-district",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Bangladesh Agricultural University is in Mymensingh.",
+        "source": "wiki-mymensingh-division",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Garo and Hajong communities live in the northern districts; Birisiri has a tribal cultural academy.",
+        "source": "bp-netrokona-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Susang Durgapur in Netrokona is a major source of china clay.",
+        "source": "wiki-netrokona-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Shashi Lodge",
+        "text": "Zamindar mansion in Mymensingh city.",
+        "source": "wiki-mymensingh-district",
+        "status": "verified"
+      },
+      {
+        "name": "Birisiri Tribal Cultural Academy",
+        "text": "Cultural academy for the area's indigenous communities.",
+        "source": "bp-netrokona-district",
+        "status": "verified"
+      },
+      {
+        "name": "Gazni",
+        "text": "Hill recreation area in Sherpur.",
+        "source": "bp-sherpur-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "rajshahi": {
+    "summary": {
+      "text": "A north-western division of eight districts on the Padma, Jamuna and Atrai, rich in ancient Buddhist and Sultanate heritage.",
+      "source": "bp-rajshahi-division",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Rajshahi is one of the original divisions, dating from 1829; Rangpur Division was separated from it in 2010.",
+        "source": "wiki-divisions-of-bangladesh",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "The Padma, Jamuna, Atrai and Mahananda flow through it, with the Chalan Beel wetland.",
+        "source": "bp-rajshahi-division",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "Somapura Mahavihara at Paharpur is a UNESCO World Heritage Site (1985).",
+        "source": "wiki-somapura-mahavihara",
+        "status": "verified"
+      },
+      {
+        "category": "history",
+        "text": "Mahasthangarh in Bogura is the earliest known urban site in Bangladesh.",
+        "source": "wiki-mahasthangarh",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Rajshahi University and RUET are in the division.",
+        "source": "bp-rajshahi-division",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Chapainawabganj is a major mango-growing district.",
+        "source": "wiki-chapainawabganj-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Somapura Mahavihara",
+        "text": "Pala-era Buddhist monastery at Paharpur.",
+        "source": "wiki-somapura-mahavihara",
+        "status": "verified"
+      },
+      {
+        "name": "Mahasthangarh",
+        "text": "Ancient city of Pundranagara.",
+        "source": "wiki-mahasthangarh",
+        "status": "verified"
+      },
+      {
+        "name": "Choto Sona Mosque",
+        "text": "Sultanate mosque at Gaur.",
+        "source": "wiki-chapainawabganj-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "rangpur": {
+    "summary": {
+      "text": "The northernmost division, formed in 2010 with eight districts, bordering West Bengal, Assam and Meghalaya and crossed by the Teesta.",
+      "source": "wiki-rangpur-division",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Rangpur Division was created on 1 July 2010 from part of Rajshahi Division.",
+        "source": "wiki-divisions-of-bangladesh",
+        "status": "verified"
+      },
+      {
+        "category": "geography",
+        "text": "It covers the northernmost part of Bangladesh; the Teesta and Jamuna flow through it.",
+        "source": "wiki-rangpur-division",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Agriculture, especially rice, potatoes and sugarcane, is central to the economy.",
+        "source": "wiki-rangpur-division",
+        "status": "verified"
+      },
+      {
+        "category": "culture",
+        "text": "The Kantajew Temple in Dinajpur is a celebrated example of terracotta architecture.",
+        "source": "wiki-kantajew-temple",
+        "status": "verified"
+      },
+      {
+        "category": "infrastructure",
+        "text": "The Teesta Barrage supports irrigation in the region.",
+        "source": "bp-lalmonirhat-district",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Kantajew Temple",
+        "text": "18th-century terracotta temple in Dinajpur.",
+        "source": "wiki-kantajew-temple",
+        "status": "verified"
+      },
+      {
+        "name": "Tajhat Palace",
+        "text": "Zamindar palace in Rangpur.",
+        "source": "wiki-rangpur-division",
+        "status": "verified"
+      },
+      {
+        "name": "Tin Bigha Corridor",
+        "text": "Link to the Dahagram-Angarpota enclave.",
+        "source": "bp-lalmonirhat-district",
+        "status": "verified"
+      }
+    ]
+  },
+  "sylhet": {
+    "summary": {
+      "text": "A north-eastern division of four districts formed in 1995, in the Surma-Kushiyara basin, known for tea gardens, haors and gas fields.",
+      "source": "bp-sylhet-division",
+      "status": "verified"
+    },
+    "facts": [
+      {
+        "category": "history",
+        "text": "Sylhet Division was formed in 1995.",
+        "source": "bp-sylhet-division",
+        "status": "verified",
+        "note": "Wikipedia's divisions table lists 1996; Banglapedia gives 1995."
+      },
+      {
+        "category": "geography",
+        "text": "The Surma, Kushiyara, Khowai and Manu are its main rivers.",
+        "source": "bp-sylhet-division",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Srimangal in Moulvibazar is known as the tea capital of Bangladesh.",
+        "source": "wiki-moulvibazar-district",
+        "status": "verified"
+      },
+      {
+        "category": "economy",
+        "text": "Gas fields such as Rashidpur and Bibiyana lie in the division.",
+        "source": "wiki-habiganj-district",
+        "status": "verified"
+      },
+      {
+        "category": "nature",
+        "text": "Tanguar Haor in Sunamganj is a Ramsar wetland.",
+        "source": "wiki-tanguar-haor",
+        "status": "verified"
+      },
+      {
+        "category": "education",
+        "text": "Shahjalal University of Science and Technology is in Sylhet.",
+        "source": "bp-sylhet-division",
+        "status": "verified"
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Shrine of Shah Jalal",
+        "text": "Dargah of the 14th-century saint in Sylhet.",
+        "source": "wiki-shah-jalal",
+        "status": "verified"
+      },
+      {
+        "name": "Ratargul Swamp Forest",
+        "text": "Freshwater swamp forest.",
+        "source": "wiki-ratargul",
+        "status": "verified"
+      },
+      {
+        "name": "Lawachara National Park",
+        "text": "Hill forest in Moulvibazar.",
+        "source": "wiki-moulvibazar-district",
+        "status": "verified"
+      },
+      {
+        "name": "Tanguar Haor",
+        "text": "Wetland in Sunamganj.",
+        "source": "wiki-tanguar-haor",
+        "status": "verified"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+ "bbs-phc2022-national-report": {
+  "title": "Population and Housing Census 2022: National Report, Volume I",
+  "publisher": "Bangladesh Bureau of Statistics (BBS), Statistics and Informatics Division, Ministry of Planning",
+  "url": "https://bbs.portal.gov.bd/sites/default/files/files/bbs.portal.gov.bd/page/b343a8b4_956b_45ca_872f_4cf9b2f1a6e0/2024-01-31-15-51-b53c55dd692233ae401ba013060b9cbb.pdf",
+  "licence": "Government of Bangladesh official statistics; free public use with attribution to BBS (no open licence stated). Facts and figures are not copyrightable.",
+  "reference_date": "2022-06-15",
+  "accessed": "2026-11-30",
+  "covers": ["data/stats/national.json", "data/stats/divisions.json", "data/stats/districts.json"],
+  "notes": "Final report (published November 2023), not the August 2022 Preliminary Report. Census reference point midnight 14/15 June 2022; enumeration 15-21 June 2022. Retrieved via the Internet Archive copy (https://web.archive.org/web/20240925220139/ + url) because the BBS portal TLS certificate failed to validate. Tables used: Key Indicators (pp. xxi-xxii: area 147,570 km2; enumerated 165,158,616; adjusted 169,828,911; literacy 74.80; urban 31.66% adjusted); Table 01 (households, population, density by district, pp. 143-144); Table P02 (urban/rural population by district, pp. 151-152); Table P14 (literacy age 7+ by district, pp. 265-266); Table 3.2.20 (division literacy). District and division figures are ENUMERATED, not adjusted for the 2.75% net under-count; adjusted figures exist only nationally and by division. Population includes slum and floating population. The 2022 urban definition includes City Corporations, Cantonments, Paurashavas, Growth Centres and upazila HQs, so urban shares are not comparable with 2011. Table P14 was extracted from PDF text whose rows are offset by one line; alignment was checked against Table 3.2.20 (national and all 8 divisions match) and the extremes Pirojpur (85.53, highest) and Bandarban (63.74, lowest)."
+ },
+ "bbs-statistical-yearbook-2022": {
+  "title": "Statistical Yearbook Bangladesh 2022 (42nd edition), Table 2.02 Administrative Units by District",
+  "publisher": "Bangladesh Bureau of Statistics (BBS)",
+  "url": "https://bbs.portal.gov.bd/sites/default/files/files/bbs.portal.gov.bd/page/b2db8758_8497_412c_a9ec_6bb299f8b3ab/2023-06-26-09-19-2edf60824b00a7114d8a51ef5d8ddbce.pdf",
+  "licence": "Government of Bangladesh official statistics; free public use with attribution to BBS (no open licence stated).",
+  "reference_date": "2011-03-15",
+  "accessed": "2026-11-30",
+  "covers": ["data/stats/divisions.json", "data/stats/districts.json"],
+  "notes": "Published June 2023. The table sources district areas (sq km) to the Population and Housing Census 2011; the 2022 census national report publishes no district area table. Retrieved via the Internet Archive copy (https://web.archive.org/web/20241203201921/ + url). The table groups Rangpur districts under Rajshahi and Mymensingh districts under Dhaka (pre-2010/2015 divisions), so division areas in divisions.json are summed from districts (derived). District areas sum to 147,569.1 km2 against the national 147,570. Jashore is printed '2606..9' (typo, read as 2606.9). Meherpur's 751.6 km2 does not match the census 2022 density (951/km2 implies about 742 km2), so it is marked needs-review. Official areas include rivers and forest and will differ from GIS polygon areas."
+ },
+ "wb-wdi-bgd": {
+  "title": "World Development Indicators: Bangladesh (API v2, country BGD)",
+  "publisher": "World Bank",
+  "url": "https://api.worldbank.org/v2/country/BGD/indicator/NY.GDP.MKTP.CD?format=json",
+  "licence": "CC BY 4.0",
+  "reference_date": "2026-11-11",
+  "accessed": "2026-11-30",
+  "covers": ["data/stats/national.json"],
+  "notes": "reference_date is the WDI 'lastupdated' date. Indicators (swap the code in the URL): NY.GDP.MKTP.CD, NY.GDP.PCAP.CD, SP.POP.TOTL, SP.URB.TOTL.IN.ZS (2025); SP.DYN.LE00.IN, EG.ELC.ACCS.ZS, IT.NET.USER.ZS, SP.DYN.TFRT.IN (2024). Values are revised with each WDI release; the latest years are often estimates. GDP follows Bangladesh's July-June fiscal year. WDI population and urban share are modelled and differ from census counts."
+ }
+}

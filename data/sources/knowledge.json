@@ -1,0 +1,1679 @@
+{
+  "bp-barguna-district": {
+    "title": "Banglapedia — Barguna District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Barguna_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "2023-10-14",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-barishal-district": {
+    "title": "Banglapedia — Barisal District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Barisal_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "2023-10-14",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-bhola-district": {
+    "title": "Banglapedia — Bhola District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Bhola_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "2023-10-14",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-jhalokati-district": {
+    "title": "Banglapedia — Jhalokati District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Jhalokati_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "2023-10-14",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-patuakhali-district": {
+    "title": "Banglapedia — Patuakhali District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Patuakhali_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "2023-10-14",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-pirojpur-district": {
+    "title": "Banglapedia — Pirojpur District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Pirojpur_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "2023-10-14",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-bandarban-district": {
+    "title": "Banglapedia — Bandarban District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Bandarban_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-brahmanbaria-district": {
+    "title": "Banglapedia — Brahmanbaria District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Brahmanbaria_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-chandpur-district": {
+    "title": "Banglapedia — Chandpur District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Chandpur_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-chattogram-district": {
+    "title": "Banglapedia — Chittagong District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Chittagong_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-coxs-bazar-district": {
+    "title": "Banglapedia — Cox's Bazar District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Cox%E2%80%99s_Bazar_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-cumilla-district": {
+    "title": "Banglapedia — Comilla District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Comilla_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-feni-district": {
+    "title": "Banglapedia — Feni District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Feni_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-khagrachhari-district": {
+    "title": "Banglapedia — Khagrachhari District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Khagrachhari_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-lakshmipur-district": {
+    "title": "Banglapedia — Lakshmipur District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Lakshmipur_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-noakhali-district": {
+    "title": "Banglapedia — Noakhali District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Noakhali_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-rangamati-district": {
+    "title": "Banglapedia — Rangamati District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Rangamati_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-dhaka-district": {
+    "title": "Banglapedia — Dhaka District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Dhaka_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-faridpur-district": {
+    "title": "Banglapedia — Faridpur District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Faridpur_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-gazipur-district": {
+    "title": "Banglapedia — Gazipur District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Gazipur_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-gopalganj-district": {
+    "title": "Banglapedia — Gopalganj District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Gopalganj_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-kishoreganj-district": {
+    "title": "Banglapedia — Kishoreganj District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Kishoreganj_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-madaripur-district": {
+    "title": "Banglapedia — Madaripur District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Madaripur_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-manikganj-district": {
+    "title": "Banglapedia — Manikganj District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Manikganj_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-munshiganj-district": {
+    "title": "Banglapedia — Munshiganj District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Munshiganj_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-narayanganj-district": {
+    "title": "Banglapedia — Narayanganj District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Narayanganj_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-narsingdi-district": {
+    "title": "Banglapedia — Narsingdi District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Narsingdi_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-rajbari-district": {
+    "title": "Banglapedia — Rajbari District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Rajbari_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-shariatpur-district": {
+    "title": "Banglapedia — Shariatpur District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Shariatpur_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-tangail-district": {
+    "title": "Banglapedia — Tangail District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Tangail_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-bagerhat-district": {
+    "title": "Banglapedia — Bagerhat District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Bagerhat_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-chuadanga-district": {
+    "title": "Banglapedia — Chuadanga District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Chuadanga_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-jashore-district": {
+    "title": "Banglapedia — Jessore District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Jessore_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-jhenaidah-district": {
+    "title": "Banglapedia — Jhenaidah District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Jhenaidah_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-khulna-district": {
+    "title": "Banglapedia — Khulna District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Khulna_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-kushtia-district": {
+    "title": "Banglapedia — Kushtia District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Kushtia_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-magura-district": {
+    "title": "Banglapedia — Magura District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Magura_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-meherpur-district": {
+    "title": "Banglapedia — Meherpur District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Meherpur_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-narail-district": {
+    "title": "Banglapedia — Narail District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Narail_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-satkhira-district": {
+    "title": "Banglapedia — Satkhira District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Satkhira_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-jamalpur-district": {
+    "title": "Banglapedia — Jamalpur District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Jamalpur_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-mymensingh-district": {
+    "title": "Banglapedia — Mymensingh District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Mymensingh_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-netrokona-district": {
+    "title": "Banglapedia — Netrokona District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Netrokona_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-sherpur-district": {
+    "title": "Banglapedia — Sherpur District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Sherpur_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-bogura-district": {
+    "title": "Banglapedia — Bogra District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Bogra_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-chapainawabganj-district": {
+    "title": "Banglapedia — Nawabganj District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Nawabganj_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-joypurhat-district": {
+    "title": "Banglapedia — Joypurhat District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Joypurhat_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-naogaon-district": {
+    "title": "Banglapedia — Naogaon District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Naogaon_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-natore-district": {
+    "title": "Banglapedia — Natore District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Natore_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-pabna-district": {
+    "title": "Banglapedia — Pabna District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Pabna_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-rajshahi-district": {
+    "title": "Banglapedia — Rajshahi District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Rajshahi_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-sirajganj-district": {
+    "title": "Banglapedia — Sirajganj District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Sirajganj_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-dinajpur-district": {
+    "title": "Banglapedia — Dinajpur District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Dinajpur_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-gaibandha-district": {
+    "title": "Banglapedia — Gaibandha District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Gaibandha_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-kurigram-district": {
+    "title": "Banglapedia — Kurigram District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Kurigram_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-lalmonirhat-district": {
+    "title": "Banglapedia — Lalmonirhat District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Lalmonirhat_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-nilphamari-district": {
+    "title": "Banglapedia — Nilphamari District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Nilphamari_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-panchagarh-district": {
+    "title": "Banglapedia — Panchagarh District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Panchagarh_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-rangpur-district": {
+    "title": "Banglapedia — Rangpur District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Rangpur_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-thakurgaon-district": {
+    "title": "Banglapedia — Thakurgaon District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Thakurgaon_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-habiganj-district": {
+    "title": "Banglapedia — Habiganj District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Habiganj_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-sunamganj-district": {
+    "title": "Banglapedia — Sunamganj District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Sunamganj_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-sylhet-district": {
+    "title": "Banglapedia — Sylhet District",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Sylhet_District",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-barishal-division": {
+    "title": "Banglapedia — Barisal Division",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Barisal_Division",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "2023-10-14",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-chattogram-division": {
+    "title": "Banglapedia — Chittagong Division",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Chittagong_Division",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-dhaka-division": {
+    "title": "Banglapedia — Dhaka Division",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Dhaka_Division",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-khulna-division": {
+    "title": "Banglapedia — Khulna Division",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Khulna_Division",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-rajshahi-division": {
+    "title": "Banglapedia — Rajshahi Division",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Rajshahi_Division",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "bp-sylhet-division": {
+    "title": "Banglapedia — Sylhet Division",
+    "publisher": "Asiatic Society of Bangladesh (Banglapedia: National Encyclopedia of Bangladesh)",
+    "url": "https://en.banglapedia.org/index.php/Sylhet_Division",
+    "licence": "© Asiatic Society of Bangladesh. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "English Banglapedia article; figures there mostly from 2001/2011 census (not used here)."
+  },
+  "wiki-barguna-district": {
+    "title": "Wikipedia — Barguna District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Barguna_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-barishal-district": {
+    "title": "Wikipedia — Barisal District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Barisal_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-bhola-district": {
+    "title": "Wikipedia — Bhola District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Bhola_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-jhalokati-district": {
+    "title": "Wikipedia — Jhalokati District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Jhalokati_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-pirojpur-district": {
+    "title": "Wikipedia — Pirojpur District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Pirojpur_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-kuakata": {
+    "title": "Wikipedia — Kuakata",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Kuakata",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-payra-port": {
+    "title": "Wikipedia — Payra Port",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Payra_Port",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-coxs-bazar-beach": {
+    "title": "Wikipedia — Cox's Bazar Beach",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Cox%27s_Bazar_Beach",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-st-martins-island": {
+    "title": "Wikipedia — St. Martin's Island",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/St._Martin%27s_Island",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-karnaphuli-tunnel": {
+    "title": "Wikipedia — Bangabandhu Sheikh Mujibur Rahman Tunnel (Karnaphuli Tunnel)",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Bangabandhu_Sheikh_Mujibur_Rahman_Tunnel",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-nijhum-dwip": {
+    "title": "Wikipedia — Nijhum Dwip",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Nijhum_Dwip",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-gandhi-ashram-trust": {
+    "title": "Wikipedia — Gandhi Ashram Trust",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Gandhi_Ashram_Trust",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-feni-district": {
+    "title": "Wikipedia — Feni District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Feni_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-chandpur-district": {
+    "title": "Wikipedia — Chandpur District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Chandpur_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-mainamati": {
+    "title": "Wikipedia — Mainamati",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Mainamati",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-bandarban-district": {
+    "title": "Wikipedia — Bandarban District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Bandarban_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-brahmanbaria-district": {
+    "title": "Wikipedia — Brahmanbaria District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Brahmanbaria_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-lakshmipur-district": {
+    "title": "Wikipedia — Lakshmipur District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Lakshmipur_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-khagrachhari-district": {
+    "title": "Wikipedia — Khagrachhari District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Khagrachhari_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-kaptai-lake": {
+    "title": "Wikipedia — Kaptai Lake",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Kaptai_Lake",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-wari-bateshwar": {
+    "title": "Wikipedia — Wari-Bateshwar ruins",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Wari-Bateshwar_ruins",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-baliati-palace": {
+    "title": "Wikipedia — Baliati Palace",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Baliati_Palace",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-sonargaon": {
+    "title": "Wikipedia — Sonargaon",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Sonargaon",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-tangail-district": {
+    "title": "Wikipedia — Tangail District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Tangail_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-shariatpur-district": {
+    "title": "Wikipedia — Shariatpur District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Shariatpur_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-kishoreganj-district": {
+    "title": "Wikipedia — Kishoreganj District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Kishoreganj_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-padma-bridge": {
+    "title": "Wikipedia — Padma Bridge",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Padma_Bridge",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-sundarbans": {
+    "title": "Wikipedia — Sundarbans",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Sundarbans",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-mosque-city-bagerhat": {
+    "title": "Wikipedia — Mosque City of Bagerhat",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Mosque_City_of_Bagerhat",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-jashore-district": {
+    "title": "Wikipedia — Jessore (Jashore) District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Jessore_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-jhenaidah-district": {
+    "title": "Wikipedia — Jhenaidah District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Jhenaidah_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-magura-district": {
+    "title": "Wikipedia — Magura District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Magura_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-narail-district": {
+    "title": "Wikipedia — Narail District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Narail_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-mymensingh-division": {
+    "title": "Wikipedia — Mymensingh Division",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Mymensingh_Division",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-netrokona-district": {
+    "title": "Wikipedia — Netrokona District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Netrokona_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-mymensingh-district": {
+    "title": "Wikipedia — Mymensingh District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Mymensingh_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-somapura-mahavihara": {
+    "title": "Wikipedia — Somapura Mahavihara",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Somapura_Mahavihara",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-chapainawabganj-district": {
+    "title": "Wikipedia — Chapai Nawabganj District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Chapai_Nawabganj_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-rajshahi-district": {
+    "title": "Wikipedia — Rajshahi District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Rajshahi_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-sirajganj-district": {
+    "title": "Wikipedia — Sirajganj District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Sirajganj_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-pabna-district": {
+    "title": "Wikipedia — Pabna District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Pabna_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-mahasthangarh": {
+    "title": "Wikipedia — Mahasthangarh",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Mahasthangarh",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-joypurhat-district": {
+    "title": "Wikipedia — Joypurhat District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Joypurhat_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-rangpur-division": {
+    "title": "Wikipedia — Rangpur Division",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Rangpur_Division",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-kantajew-temple": {
+    "title": "Wikipedia — Kantajew Temple",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Kantajew_Temple",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-panchagarh-district": {
+    "title": "Wikipedia — Panchagarh District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Panchagarh_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-nilphamari-district": {
+    "title": "Wikipedia — Nilphamari District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Nilphamari_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-thakurgaon-district": {
+    "title": "Wikipedia — Thakurgaon District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Thakurgaon_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date. The article carries a notice that parts may be machine-generated; items from it are marked needs-review where uncertain."
+  },
+  "wiki-gaibandha-district": {
+    "title": "Wikipedia — Gaibandha District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Gaibandha_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-kurigram-district": {
+    "title": "Wikipedia — Kurigram District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Kurigram_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-lalmonirhat-district": {
+    "title": "Wikipedia — Lalmonirhat District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Lalmonirhat_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-moulvibazar-district": {
+    "title": "Wikipedia — Moulvibazar District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Moulvibazar_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-tanguar-haor": {
+    "title": "Wikipedia — Tanguar Haor",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Tanguar_Haor",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-ratargul": {
+    "title": "Wikipedia — Ratargul Swamp Forest",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Ratargul_Swamp_Forest",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-sylhet-district": {
+    "title": "Wikipedia — Sylhet District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Sylhet_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-habiganj-district": {
+    "title": "Wikipedia — Habiganj District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Habiganj_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-sunamganj-district": {
+    "title": "Wikipedia — Sunamganj District",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Sunamganj_District",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-shah-jalal": {
+    "title": "Wikipedia — Shah Jalal",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Shah_Jalal",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-divisions-of-bangladesh": {
+    "title": "Wikipedia — Divisions of Bangladesh",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Divisions_of_Bangladesh",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  },
+  "wiki-jaflong": {
+    "title": "Wikipedia — Jaflong",
+    "publisher": "Wikimedia Foundation (English Wikipedia contributors)",
+    "url": "https://en.wikipedia.org/wiki/Jaflong",
+    "licence": "CC BY-SA 4.0. Facts paraphrased; no text reproduced.",
+    "reference_date": "unknown",
+    "accessed": "2026-11-30",
+    "covers": [
+      "data/knowledge/divisions.json",
+      "data/knowledge/districts.json"
+    ],
+    "notes": "Live article; content may change. Revision as read on the access date."
+  }
+}

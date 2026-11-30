@@ -1,0 +1,3714 @@
+{
+ "barguna": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 1010531,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 255390,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 22.8,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 80.65,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1831.3,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 552,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 552."
+  }
+ },
+ "barishal": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 2570446,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 629626,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 30.2,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 79.85,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 2784.5,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 923,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 923."
+  }
+ },
+ "bhola": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 1932518,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 449057,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 27.6,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 67.3,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 3403.5,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 568,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 568."
+  }
+ },
+ "jhalokati": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 661160,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 162401,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 27.8,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 83.21,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 706.8,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 935,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 935."
+  }
+ },
+ "patuakhali": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 1727254,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 424743,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 18.6,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 76.7,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 3221.3,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 536,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 536."
+  }
+ },
+ "pirojpur": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 1198195,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 298490,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 20.0,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 85.53,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1277.8,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 938,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 938."
+  }
+ },
+ "bandarban": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 481106,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 106155,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 40.4,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 63.74,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 4479.0,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 107,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 107."
+  }
+ },
+ "brahmanbaria": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 3306563,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 712578,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 20.6,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 72.12,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1881.2,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1758,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1758."
+  }
+ },
+ "chandpur": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 2635748,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 635431,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 26.2,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 78.23,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1645.3,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1602,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1602."
+  }
+ },
+ "chattogram": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 9169465,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 2143909,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 53.3,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 81.06,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 5282.9,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1736,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1736."
+  }
+ },
+ "coxs-bazar": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 2823268,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 587114,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 43.6,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 71.58,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 2491.9,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1133,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1133."
+  }
+ },
+ "cumilla": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 6212216,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 1407368,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 20.4,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 76.68,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 3146.3,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1974,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1974."
+  }
+ },
+ "feni": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 1648896,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 377164,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 29.7,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 80.79,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 990.4,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1665,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1665."
+  }
+ },
+ "khagrachhari": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 714119,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 169526,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 41.7,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 71.8,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 2749.2,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 260,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 260."
+  }
+ },
+ "lakshmipur": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 1937948,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 459344,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 24.9,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 73.98,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1440.4,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1345,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1345."
+  }
+ },
+ "noakhali": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 3625442,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 776070,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 18.0,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 75.52,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 3685.9,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 984,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 984."
+  }
+ },
+ "rangamati": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 647586,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 153482,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 47.6,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 71.41,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 6116.1,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 106,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 106."
+  }
+ },
+ "dhaka": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 14734701,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 4035241,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 76.3,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 84.88,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1463.6,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 10067,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 10067."
+  }
+ },
+ "faridpur": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 2162879,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 525877,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 23.8,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 72.13,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 2052.9,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1054,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1054."
+  }
+ },
+ "gazipur": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 5263450,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 1579781,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 64.3,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 81.42,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1806.4,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 2914,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 2914."
+  }
+ },
+ "gopalganj": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 1295057,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 308710,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 20.0,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 79.84,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1468.7,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 882,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 882."
+  }
+ },
+ "kishoreganj": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 3267626,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 760952,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 27.4,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 67.6,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 2688.6,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1215,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1215."
+  }
+ },
+ "madaripur": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 1293027,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 313273,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 24.4,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 74.93,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1125.7,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1149,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1149."
+  }
+ },
+ "manikganj": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 1558025,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 393524,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 14.7,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 71.17,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1383.7,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1126,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1126."
+  }
+ },
+ "munshiganj": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 1625416,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 399631,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 18.1,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 77.9,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1004.3,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1618,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1618."
+  }
+ },
+ "narayanganj": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 3909138,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 1023175,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 40.5,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 79.24,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 684.4,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 5712,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 5712."
+  }
+ },
+ "narsingdi": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 2584452,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 621511,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 24.9,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 74.81,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1150.1,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 2247,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 2247."
+  }
+ },
+ "rajbari": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 1189818,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 295216,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 15.1,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 69.49,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1092.3,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1089,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1089."
+  }
+ },
+ "shariatpur": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 1294562,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 308964,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 23.9,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 72.9,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1174.1,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1103,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1103."
+  }
+ },
+ "tangail": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 4037608,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 1061746,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 22.6,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 69.75,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 3414.3,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1183,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1183."
+  }
+ },
+ "bagerhat": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 1613076,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 408840,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 23.9,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 81.42,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 3959.1,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 407,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 407."
+  }
+ },
+ "chuadanga": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 1234054,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 326714,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 24.4,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 71.2,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1174.1,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1051,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1051."
+  }
+ },
+ "jashore": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 3076144,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 798032,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 23.4,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 77.07,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 2606.9,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1180,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1180."
+  }
+ },
+ "jhenaidah": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 2005849,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 519295,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 21.1,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 72.81,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1964.8,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1021,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1021."
+  }
+ },
+ "khulna": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 2613385,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 670861,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 40.8,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 80.66,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 4394.4,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 595,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 595."
+  }
+ },
+ "kushtia": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 2149692,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 565339,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 21.3,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 69.01,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1608.8,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1336,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1336."
+  }
+ },
+ "magura": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 1033115,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 254154,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 18.9,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 72.21,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1039.1,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 994,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 994."
+  }
+ },
+ "meherpur": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 705356,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 195322,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 22.5,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 68.14,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 751.6,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "needs-review",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011). Census 2022 Table 01 density (951/km2) implies about 742 km2; BBS area basis differs."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 938,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "needs-review",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 951."
+  }
+ },
+ "narail": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 788671,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 195660,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 22.1,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 74.66,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 968.0,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 815,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 815."
+  }
+ },
+ "satkhira": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 2196582,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 566752,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 19.7,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 75.32,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 3817.3,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 575,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 574."
+  }
+ },
+ "jamalpur": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 2499738,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 652047,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 26.0,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 61.7,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 2115.2,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1182,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1182."
+  }
+ },
+ "mymensingh": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 5899005,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 1460904,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 22.9,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 70.89,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 4394.6,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1342,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1342."
+  }
+ },
+ "netrokona": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 2324853,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 548443,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 15.5,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 66.25,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 2794.3,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 832,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 832."
+  }
+ },
+ "sherpur": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 1501853,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 396149,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 24.6,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 63.7,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1364.7,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1101,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1101."
+  }
+ },
+ "bogura": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 3734297,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 1025200,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 25.7,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 72.55,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 2898.7,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1288,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1288."
+  }
+ },
+ "chapainawabganj": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 1835528,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 448028,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 25.5,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 72.0,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1702.5,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1078,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1078."
+  }
+ },
+ "joypurhat": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 956431,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 269905,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 23.4,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 73.73,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1012.4,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 945,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 945."
+  }
+ },
+ "naogaon": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 2784599,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 765457,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 15.0,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 72.24,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 3435.6,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 811,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 811."
+  }
+ },
+ "natore": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 1859922,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 501957,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 19.1,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 71.51,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1900.2,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 979,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 979."
+  }
+ },
+ "pabna": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 2909624,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 743558,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 22.0,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 70.49,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 2376.1,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1225,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1225."
+  }
+ },
+ "rajshahi": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 2915009,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 775245,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 37.6,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 75.17,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 2425.4,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1202,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1202."
+  }
+ },
+ "sirajganj": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 3357706,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 842308,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 20.3,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 69.48,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 2402.1,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1398,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1398."
+  }
+ },
+ "dinajpur": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 3315236,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 836977,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 19.1,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 76.14,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 3444.3,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 963,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 963."
+  }
+ },
+ "gaibandha": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 2562233,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 700288,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 15.5,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 67.0,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 2114.8,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1212,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1212."
+  }
+ },
+ "kurigram": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 2329160,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 605722,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 21.7,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 65.13,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 2245.0,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1037,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1037."
+  }
+ },
+ "lalmonirhat": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 1428406,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 342028,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 20.4,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 71.3,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1247.4,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1145,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1145."
+  }
+ },
+ "nilphamari": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 2092568,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 505605,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 25.4,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 69.23,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1546.6,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1353,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1353."
+  }
+ },
+ "panchagarh": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 1179843,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 281627,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 16.1,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 73.66,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1404.6,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 840,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 840."
+  }
+ },
+ "rangpur": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 3169614,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 834307,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 32.5,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 70.73,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 2400.6,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1320,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1320."
+  }
+ },
+ "thakurgaon": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 1533895,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 382400,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 18.6,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 74.38,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 1781.7,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 861,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 861."
+  }
+ },
+ "habiganj": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 2358886,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 491884,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 15.0,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 69.44,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 2636.6,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 895,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 895."
+  }
+ },
+ "moulvibazar": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 2123447,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 446356,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 14.0,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 75.85,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 2799.4,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 759,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 759."
+  }
+ },
+ "sunamganj": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 2695496,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 528550,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 14.9,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 64.92,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 3747.2,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 719,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 719."
+  }
+ },
+ "sylhet": {
+  "population": {
+   "label": "Population (enumerated)",
+   "value": 3857123,
+   "unit": "persons",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Census 2022 final report, enumerated (not adjusted for under-enumeration); census night 2022-06-14/15."
+  },
+  "households": {
+   "label": "Households",
+   "value": 746854,
+   "unit": "households",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Total households incl. slum and floating, Table 01."
+  },
+  "urban_pct": {
+   "label": "Urban population",
+   "value": 26.2,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: urban / total enumerated population, Table P02."
+  },
+  "literacy_rate": {
+   "label": "Literacy rate (age 7+)",
+   "value": 76.43,
+   "unit": "percent",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "note": "Table P14."
+  },
+  "area_km2": {
+   "label": "Area",
+   "value": 3452.1,
+   "unit": "km2",
+   "year": 2011,
+   "source": "bbs-statistical-yearbook-2022",
+   "status": "verified",
+   "note": "Statistical Yearbook Bangladesh 2022, Table 2.02 (source: Population and Housing Census 2011)."
+  },
+  "density_per_km2": {
+   "label": "Population density",
+   "value": 1117,
+   "unit": "persons per km2",
+   "year": 2022,
+   "source": "bbs-phc2022-national-report",
+   "status": "verified",
+   "derived": true,
+   "note": "Derived: population / area. BBS Table 01 publishes 1117."
+  }
+ }
+}

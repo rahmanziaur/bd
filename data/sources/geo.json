@@ -1,0 +1,22 @@
+{
+  "geoboundaries-bgd-adm2": {
+    "title": "geoBoundaries gbOpen — Bangladesh ADM2 (districts), boundary ID BGD-ADM2-16705992",
+    "publisher": "geoBoundaries (William & Mary geoLab); upstream Bangladesh Bureau of Statistics (BBS) and OCHA ROAP via HDX",
+    "url": "https://www.geoboundaries.org/api/current/gbOpen/BGD/ADM2/",
+    "licence": "CC BY 3.0 IGO (attribution: BBS, OCHA ROAP; geoBoundaries)",
+    "reference_date": "2020",
+    "accessed": "2026-11-30",
+    "covers": ["data/geo/districts.geojson", "data/geo/divisions.geojson", "data/geo/country.geojson"],
+    "notes": "Upstream HDX dataset 'Administrative boundaries of Bangladesh as of 2015' (geoBoundaries boundaryYear 2020, source updated 2023-01-19, snapshot built 2026-11-02). Upstream names use pre-2018 spellings (Chittagong, Comilla, Jessore, Bogra, Barisal, Nawabganj) and were matched to data/admin.json ids by name/alias; no P-codes in this release, so pcode is omitted. Divisions and the country outline are dissolved from the districts (not upstream ADM1), so they always agree and include Mymensingh. Simplified with mapshaper 0.6.102 (Visvalingam weighted, interval 200 m, keep-shapes, shared arcs preserved), cleaned, coordinates rounded to 4 decimals (~11 m). Coastline, char (river-island) land and islands such as Bhola, Hatiya and the Sundarbans shoreline are generalised and reflect the source vintage, not current shorelines; the 2015 enclave exchange with India may not be fully reflected. For illustration only: not authoritative for legal, cadastral or international-boundary purposes."
+  },
+  "osm-bgd-rivers": {
+    "title": "OpenStreetMap — named major rivers of Bangladesh (waterway=river ways)",
+    "publisher": "OpenStreetMap contributors, queried via the Overpass API",
+    "url": "https://www.openstreetmap.org/copyright",
+    "licence": "ODbL 1.0 — attribution required: \"© OpenStreetMap contributors\"; derived database must remain under ODbL",
+    "reference_date": "2026-11-30",
+    "accessed": "2026-11-30",
+    "covers": ["data/geo/rivers.geojson"],
+    "notes": "Natural Earth 10m river centrelines were too coarse (no Meghna, Surma, Karnaphuli etc. within Bangladesh), so OSM was used. Ways selected by English/primary name from a fixed list in scripts/build-geo.mjs, clipped to the dissolved country outline, dissolved per river and simplified (mapshaper, interval 250 m), coordinates rounded to 4 decimals. Lines are channel centrelines from volunteer mapping: braided rivers (Jamuna, Padma, Meghna) shift seasonally and between years, so position is indicative only; 24 rivers resolved; Gorai, Shitalakshya, Pasur and Tetulia were in the query list but not matched by name in OSM and are absent. 'Brahmaputra' combines the main stem in Kurigram and the Old Brahmaputra (Jamalpur–Mymensingh–Bhairab) because OSM names both so; Ganges is mapped as Padma. Some segments may be missing or carry inconsistent names in OSM. Bangla names (name_bn) are standard spellings added by the project, not taken from OSM. Not suitable for navigation or flood analysis."
+  }
+}
