@@ -10,8 +10,6 @@ const OUT = join(ROOT, 'data', 'geo');
 const MAPSHAPER = ['-y', 'mapshaper@0.6.102'];
 // OCHA COD-AB v03 (BBS boundaries, valid 2023-05-21): upazilas with P-codes and parent districts.
 const HDX_AB = 'https://data.humdata.org/dataset/401d3fae-4262-48c9-891f-461fd776d49b/resource/cec2abe3-d8b7-4025-9362-9f7e780f2a07/download/bgd_admin_boundaries.geojson.zip';
-// OCHA COD-PS: 2022 census population by upazila (on the older 2015 upazila set, matched by name).
-const HDX_POP = 'https://data.humdata.org/dataset/fdf0606c-8a3b-421a-b3e8-903301e5b2ff/resource/f23d4da2-e473-4960-9d94-37df92c8d044/download/bgd_admpop_adm3_2022.csv';
 const BBOX = '[bbox:20.5,88.0,26.7,92.7]'; // bbox not area: far cheaper for public Overpass; outputs are clipped to the country
 const OVERPASS = ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter'];
 
@@ -101,30 +99,15 @@ async function upazilasRaw(admin) {
   return { path, list };
 }
 
-// 2022 census population per upazila, matched to v03 upazilas by district + name.
-async function upazilaStats(admin, list) {
-  const csv = readFileSync(await download(HDX_POP, 'hdx-pop-adm3.csv'), 'utf8').replace(/^﻿/, '').trim().split(/\r?\n/);
-  const head = csv[0].split(',');
-  const col = (k) => head.indexOf(k);
-  const lookup = districtLookup(admin);
-  const key = (dist, name) => `${dist}|${norm(name).replace(/upazila|thana/g, '')}`;
-  const pop = new Map();
-  for (const line of csv.slice(1)) {
-    const c = line.split(',');
-    const d = lookup.get(norm(c[col('ADM2_NAME')]));
-    if (d) pop.set(key(d.id, c[col('ADM3_NAME')]), Number(c[col('T_TL')]));
-  }
-  const out = {}, unmatched = [];
+// Upazila area from the boundary dataset. Population is left out: OCHA's 2022 upazila table does not
+// reproduce the BBS census district totals (e.g. Bagerhat 1.34 M vs 1.61 M), so it is not used.
+function upazilaStats(list) {
+  const out = {};
   for (const u of list) {
-    const p = pop.get(key(u.d.id, u.name));
-    const rec = {};
-    if (Number.isFinite(p)) rec.population = { label: 'Population', value: p, unit: 'persons', year: 2022, source: 'ocha-cod-ps-bgd-2022', status: 'verified' };
-    else unmatched.push(`${u.d.id}/${u.name}`);
-    if (Number.isFinite(u.area)) rec.area_km2 = { label: 'Area (mapped)', value: Math.round(u.area * 10) / 10, unit: 'km²', year: 2023, source: 'ocha-cod-ab-bgd', status: 'verified' };
-    if (rec.population && rec.area_km2) rec.density_per_km2 = { label: 'Population density', value: Math.round(p / rec.area_km2.value), unit: 'persons/km²', year: 2022, source: ['ocha-cod-ps-bgd-2022', 'ocha-cod-ab-bgd'], status: 'verified', derived: true };
-    out[u.id] = rec;
+    out[u.id] = Number.isFinite(u.area)
+      ? { area_km2: { label: 'Area (mapped)', value: Math.round(u.area * 10) / 10, unit: 'km²', year: 2023, source: 'ocha-cod-ab-bgd', status: 'verified' } }
+      : {};
   }
-  console.log(`upazila population: ${list.length - unmatched.length}/${list.length} matched${unmatched.length ? `; no 2022 figure for: ${unmatched.join(', ')}` : ''}`);
   return out;
 }
 
@@ -240,11 +223,14 @@ const GEO = (name) => ['-o', `data/geo/${name}.geojson`, 'format=geojson', 'rfc7
 // One mapshaper run so upazilas, districts, divisions and country share the same simplified arcs
 // (every boundary nests exactly).
 mapshaper('-i', upz.path, 'name=upazilas',
-  '-simplify', 'interval=150', 'keep-shapes', '-clean',
+  '-simplify', 'interval=160', 'keep-shapes', '-clean',
   ...GEO('upazilas'),
   '-dissolve', 'district', 'copy-fields=division', '+', 'name=districts', ...GEO('districts'),
   '-dissolve', 'division', '+', 'name=divisions', ...GEO('divisions'),
   '-target', 'districts', '-dissolve', '+', 'name=country', '-each', '"id=1"', ...GEO('country'));
+// Rounding to 4 decimals on output can fold a tiny spike into a self-crossing (seen in Sakhipur);
+// re-cleaning the rounded upazilas removes it without moving any other vertex.
+mapshaper('-i', 'data/geo/upazilas.geojson', '-clean', ...GEO('upazilas'), 'force');
 const CLIP = ['-clip', 'data/geo/country.geojson'];
 mapshaper('-i', rivers, ...CLIP, '-dissolve', 'id', '-simplify', 'interval=250', ...GEO('rivers'));
 mapshaper('-i', roads, ...CLIP, '-dissolve', 'key', 'copy-fields=cls,ref,name', '-simplify', 'interval=150', ...GEO('roads'));
@@ -288,7 +274,7 @@ ${reg.join(',\n')}
   ]
 }
 `);
-writeFileSync(join(ROOT, 'data', 'stats', 'upazilas.json'), JSON.stringify(await upazilaStats(admin, upz.list), null, 1) + '\n');
+writeFileSync(join(ROOT, 'data', 'stats', 'upazilas.json'), JSON.stringify(upazilaStats(upz.list), null, 1) + '\n');
 
 if (dist.features.length !== 64 || new Set(dist.features.map((f) => f.properties.id)).size !== 64) fail('districts output is not 64 unique ids');
 if (div.features.length !== 8 || div.features.some((f) => !f.properties.name)) fail('divisions output is not 8 named divisions');

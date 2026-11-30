@@ -4,7 +4,7 @@ Every dataset in `data/` is listed here with its source, licence, reference date
 The machine-readable registries are in `data/sources/*.json`; every `source` id used in the data must
 exist there (`npm run validate` enforces this). Accessed dates are 2026-11-30 unless stated.
 
-Status of the data at the last validation: **1016 verified · 3 unverified · 9 needs review**
+Status of the data at the last validation: **1523 verified · 3 unverified · 9 needs review**
 (run `npm run validate` for the current count; open items are listed in `research/review-queue.json`).
 
 ## Summary
@@ -12,15 +12,15 @@ Status of the data at the last validation: **1016 verified · 3 unverified · 9 
 | Dataset | File(s) | Source | Licence | Reference date |
 |---|---|---|---|---|
 | Admin register (8 divisions, 64 districts, Bangla names) | `data/admin.json` | Bangladesh National Portal; 2018 Cabinet spelling decision | Public government facts | 2018-04-02 |
-| Upazila boundaries and register (UPZ_COUNT upazilas, P-codes) | `data/geo/upazilas.geojson`, `data/upazilas.json` | [OCHA COD-AB Bangladesh v03](https://data.humdata.org/dataset/cod-ab-bgd), upstream BBS | CC BY-IGO | valid from 2023-05-21 |
+| Upazila boundaries and register (507 upazilas, P-codes) | `data/geo/upazilas.geojson`, `data/upazilas.json` | [OCHA COD-AB Bangladesh v03](https://data.humdata.org/dataset/cod-ab-bgd), upstream BBS | CC BY-IGO | valid from 2023-05-21 |
 | District and division boundaries, country outline | `data/geo/districts.geojson`, `divisions.geojson`, `country.geojson` | Dissolved from the upazila layer (same source), so all boundaries nest | CC BY-IGO | as above |
-| Upazila population (2022) and mapped area | `data/stats/upazilas.json` | [OCHA COD-PS Bangladesh 2022](https://data.humdata.org/dataset/cod-ps-bgd) (BBS census 2022); area from COD-AB | CC BY-IGO | 2022 / 2023 |
+| Upazila mapped area | `data/stats/upazilas.json` | OCHA COD-AB v03 (`area_sqkm`) | CC BY-IGO | 2023 |
 | Rivers (24 major rivers) | `data/geo/rivers.geojson` | OpenStreetMap via Overpass API | ODbL 1.0 — © OpenStreetMap contributors | 2026-11-30 |
 | Other named rivers | `data/geo/waterways.geojson` | OpenStreetMap via Overpass API | ODbL 1.0 | 2026-11-30 |
 | Lakes, reservoirs, haors, wetlands (≥ 1 km²) | `data/geo/waterbodies.geojson` | OpenStreetMap via Overpass API | ODbL 1.0 | 2026-11-30 |
 | Roads (national N, regional R, zila Z) | `data/geo/roads.geojson` | OpenStreetMap via Overpass API | ODbL 1.0 | 2026-11-30 |
 | Railways | `data/geo/railways.geojson` | OpenStreetMap via Overpass API | ODbL 1.0 | 2026-11-30 |
-| Landmark locations (LM_COUNT of 145 landmarks) | `data/geo/landmarks.geojson` | [Wikidata](https://www.wikidata.org/) coordinates (P625) | CC0 1.0 | 2026-11-30 |
+| Landmark locations (78 of 145 landmarks) | `data/geo/landmarks.geojson` | [Wikidata](https://www.wikidata.org/) coordinates (P625) | CC0 1.0 | 2026-11-30 |
 | District/division population, households, urban share, literacy | `data/stats/districts.json`, `divisions.json` | BBS Population and Housing Census 2022, National Report Vol. I (final, Nov 2023), Tables 01, P02, P14 | BBS official statistics, free use with attribution | Census night 2022-06-14/15 |
 | District areas | `data/stats/districts.json` | BBS Statistical Yearbook Bangladesh 2022, Table 2.02 | as above | 2011 (area basis) |
 | National indicators (GDP, life expectancy, internet, electricity …) | `data/stats/national.json` | [World Bank WDI API](https://data.worldbank.org/country/BD) | CC BY 4.0 | WDI update 2026-11-11; values for 2024–2025 |
@@ -36,8 +36,10 @@ Status of the data at the last validation: **1016 verified · 3 unverified · 9 
 - **Not authoritative for legal or administrative use.**
 
 ### Upazila statistics
-- Population comes from OCHA's 2022 table, which uses the older 2015 upazila list; figures were matched to the
-  v03 upazilas by district and name. UPZ_UNMATCHED
+- **No upazila population yet.** OCHA's "2022" upazila table ([COD-PS](https://data.humdata.org/dataset/cod-ps-bgd))
+  was evaluated and rejected: its totals do not reproduce the BBS census 2022 district figures already in
+  `districts.json` (e.g. Bagerhat 1.34 M vs 1.61 M, Dhaka 18.1 M vs 14.7 M), so it is not census data. Upazila
+  census figures should come from the BBS PHC 2022 Zila Reports via the research workflow.
 - "Area (mapped)" is computed from the boundary polygons by OCHA, not an official BBS land area; density is derived.
 
 ### Roads, railways and water
@@ -51,7 +53,8 @@ Status of the data at the last validation: **1016 verified · 3 unverified · 9 
 
 ### Landmarks
 - Only landmarks already in `data/knowledge/districts.json` are placed. A Wikidata coordinate is used only when it
-  falls inside the landmark's own district; LM_MISSED landmarks had no such match and are not on the map.
+  falls inside the landmark's own district (or offshore within 3 km of it) and its label names the same place;
+  67 landmarks had no such match and are not on the map.
 - Symbol kinds (heritage, place of worship, museum, natural site) are assigned from keywords, not from a source.
 
 ### Rivers

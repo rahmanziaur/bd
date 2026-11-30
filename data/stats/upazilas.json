@@ -1,0 +1,5072 @@
+{
+ "alikadam": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 785,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bandarban-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 523.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "lama": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 703.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "naikkhongchhari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 517.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "rowangchhari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 440.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "ruma": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 634.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "thanchi": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 986.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "akhaura": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 92.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "ashuganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 77.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "banchharampur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 206.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bijoynagar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 225.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "brahmanbaria-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 216.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kasba": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 209.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "nabinagar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 361.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "nasirnagar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 315.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sarail": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 223.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "chandpur-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 319.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "faridganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 235.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "haimchar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 167.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "hajiganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 191.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kachua-chandpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 237.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "matlab-dakkhin": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 130.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "matlab-uttar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 283.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "shahrasti": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 154.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "anwara": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 160.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "banshkhali": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 362.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "boalkhali": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 139.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "chandanaish": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 199.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "fatikchhari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 759,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "hathazari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 228.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "karnaphuli": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 50.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "lohagara-chattogram": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 260.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "mirsarai": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 508.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "patiya": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 253.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "rangunia": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 354.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "raozan": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 243.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sandwip": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 390.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "satkania": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 276.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sitakunda": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 492.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "chakaria": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 493.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "coxs-bazar-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 120.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "eidgaon": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 86.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kutubdia": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 71.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "maheshkhali": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 400.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "pekua": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 143.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "ramu": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 384.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "teknaf": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 368,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "ukhia": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 258.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "adarsha-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 111.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "barura": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 246.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "brahmanpara": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 128.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "burichang": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 167.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "chandina": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 200,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "chauddagram": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 273.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "daudkandi": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 219,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "debidwar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 239.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "homna": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 124.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "laksam": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 140.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "lalmai": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 120.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "manoharganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 163.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "meghna": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 110,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "muradnagar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 341.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "nangalkot": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 235.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sadar-dakkhin": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 112.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "titas": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 110.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "chhagalnaiya": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 135.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "daganbhuiyan": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 141.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "feni-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 214.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "fulgazi": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 103,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "parashuram": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 101.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sonagazi": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 234.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "dighinala": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 881.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "guimara": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 224.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "khagrachhari-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 271.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "lakkhichhari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 210.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "mahalchhari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 234.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "manikchhari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 181.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "matiranga": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 491,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "panchhari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 333.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "ramgarh": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 148.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kamalnagar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 237.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "lakshmipur-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 553,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "raipur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 183.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "ramganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 169.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "ramgati": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 359.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "begumganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 237.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "chatkhil": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 137.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "companiganj-noakhali": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 409.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "hatiya": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 1065.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kabirhat": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 136.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "noakhali-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 349,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "senbag": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 165.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sonaimuri": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 168.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "subarnachar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 566.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "baghaichhari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 1490.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "barkal": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 665.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "belaichhari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 750.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "jurachhari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 644.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kaptai": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 252.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kawkhali-rangamati": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 237.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "langadu": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 494.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "naniarchar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 336.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "rajasthali": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 148.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "rangamati-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 621.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "dhamrai": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 305.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "dohar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 142.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "keraniganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 183.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "nawabganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 248.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "savar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 285.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "alfadanga": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 130.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bhanga": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 218.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "boalmari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 262.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "char-bhadrasan": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 136.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "faridpur-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 394.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "madhukhali": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 236.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "nagarkanda": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 194,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sadarpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 274,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "saltha": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 190.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "gazipur-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 138,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kaliakair": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 311.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kaliganj-gazipur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 221.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kapasia": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 361.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sreepur-gazipur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 462,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "gopalganj-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 383.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kashiani": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 291.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kotalipara": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 368.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "muksudpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 311,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "tungipara": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 131.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "austagram": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 303,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bajitpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 188.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bhairab": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 118.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "hossainpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 120.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "itna": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 390.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "karimganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 199.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "katiadi": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 215.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kishoreganj-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 177.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kuliarchar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 105,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "mithamain": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 221.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "nikli": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 201.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "pakundia": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 176.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "tarail": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 144.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "dasar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 78.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kalkini": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 208.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "madaripur-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 263.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "rajoir": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 236.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "shibchar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 366.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "daulatpur-manikganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 210.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "ghior": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 145.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "harirampur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 263.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "manikganj-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 217.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "saturia": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 138.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "shibalay": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 198.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "singair": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 218.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "gazaria": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 137.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "louhajang": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 139.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "munshiganj-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 162.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sirajdikhan": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 179.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sreenagar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 201.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "tongibari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 113.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "araihazar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 179.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bandar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 44.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "narayanganj-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 68.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "rupganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 184.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sonargaon": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 180.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "belabo": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 120.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "manohardi": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 194.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "narsingdi-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 222.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "palash": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 95,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "raipura": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 322,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "shibpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 209.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "baliakandi": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 231.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "goalanda": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 145.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kalukhali": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 169.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "pangsha": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 256.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "rajbari-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 325.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bhedarganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 278.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "damudya": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 98.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "gosairhat": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 180.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "naria": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 230.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "shariatpur-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 174,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "zajira": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 240.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "basail": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 156.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bhuanpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 228.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "delduar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 171.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "dhanbari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 135.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "ghatail": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 453.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "gopalpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 192.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kalihati": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 299.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "madhupur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 374.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "mirzapur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 370.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "nagarpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 256.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sakhipur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 435.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "tangail-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 298.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bagerhat-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 315.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "chitalmari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 194.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "fakirhat": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 159.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kachua-bagerhat": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 125,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "mollahat": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 180.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "mongla": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 1467.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "morelganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 442.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "rampal": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 277.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sharankhola": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 909.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "alamdanga": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 366,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "chuadanga-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 296.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "damurhuda": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 304,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "jibannagar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 199.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "abhaynagar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 245.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bagharpara": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 272.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "chaugachha": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 271.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "jashore-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 436.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "jhikargachha": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 307.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "keshabpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 256.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "manirampur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 444.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sharsha": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 340.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "harinakundu": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 228.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "jhenaidah-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 466.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kaliganj-jhenaidah": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 309.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kotchandpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 164.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "maheshpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 419.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "shailkupa": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 376.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "batiaghata": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 237.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "dacope": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 1103.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "dighalia": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 86.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "dumuria": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 456.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "koyra": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 1763,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "paikgachha": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 378.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "phultala": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 76.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "rupsa": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 119.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "terokhada": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 189.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bheramara": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 151.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "daulatpur-kushtia": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 483.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "khoksa": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 106.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kumarkhali": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 267.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kushtia-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 319.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "mirpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 310.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "magura-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 401.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "mohammadpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 226.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "shalikha": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 229.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sreepur-magura": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 185.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "gangni": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 340.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "meherpur-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 264.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "mujibnagar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 113.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kalia": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 300.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "lohagara-narail": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 292.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "narail-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 390.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "ashashuni": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 378.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "debhata": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 173.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kalaroa": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 233.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kaliganj-satkhira": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 330.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "satkhira-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 399.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "shyamnagar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 2109.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "tala": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 338.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "adamdighi": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 170.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bogura-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 178.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "dhunat": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 251.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "dupchachia": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 165.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "gabtali": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 244,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kahaloo": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 237.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "nandigram": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 272,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sariakandi": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 416.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "shajahanpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 221.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sherpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 297,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "shibganj-bogura": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 315.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sonatala": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 160,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bholahat": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 123.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "chapainawabganj-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 438.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "gomastapur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 318.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "nachole": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 283.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "shibganj-chapainawabganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 525.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "akkelpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 140.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "joypurhat-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 236.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kalai": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 166.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "khetlal": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 143.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "panchbibi": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 279.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "atrai": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 262.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "badalgachhi": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 212.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "dhamoirhat": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 301.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "mahadebpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 391.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "manda": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 413.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "naogaon-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 277.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "niamatpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 450.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "patnitala": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 379.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "porsha": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 258.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "raninagar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 246.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sapahar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 244.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bagatipara": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 139.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "baraigram": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 307.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "gurudaspur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 200.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "lalpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 323.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "naldanga": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 175.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "natore-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 229.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "singra": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 529.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "atgharia": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 181.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bera": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 266.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bhangura": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 134.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "chatmohar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 305.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "faridpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 139.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "ishwardi": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 269.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "pabna-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 430,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "santhia": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 330.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sujanagar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 333.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bagha": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 185.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bagmara": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 366.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "charghat": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 174.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "durgapur-rajshahi": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 199.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "godagari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 490,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "mohanpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 161.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "paba": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 305.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "puthia": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 196.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "tanore": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 297.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "belkuchi": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 164.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "chouhali": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 253.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kamarkhanda": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 92.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kazipur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 372.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "rayganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 265,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "shahjadpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 324.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sirajganj-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 325.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "tarash": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 300.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "ullapara": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 414.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "amtali": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 309.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bamna": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 99.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "barguna-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 376.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "betagi": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 168.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "patharghata": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 299.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "taltali": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 281,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "agailjhara": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 158.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "babuganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 161.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bakerganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 404,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "banaripara": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 134.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "barishal-sadar-kotwali": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 242.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "gaurnadi": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 147.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "hijla": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 363.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "mehendiganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 406.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "muladi": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 229.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "ujirpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 246.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bhola-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 435.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "borhanuddin": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 286.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "charfasson": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 1221.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "daulatkhan": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 306.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "lalmohan": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 381.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "monpura": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 513.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "tazumuddin": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 325.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "jhalokathi-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 204,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kanthalia": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 158.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "nalchhity": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 209.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "rajapur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 163.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bauphal": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 487.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "dashmina": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 301.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "dumki": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 94.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "galachipa": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 528.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kalapara": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 490.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "mirzaganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 176.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "patuakhali-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 366,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "rangabali": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 680.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bhandaria": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 165.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "indurkani": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 100.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kawkhali-pirojpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 80.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "mathbaria": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 351.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "nazirpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 227.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "nesarabad-swarupkathi": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 182.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "pirojpur-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 163.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bakshiganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 205.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "dewanganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 261.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "islampur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 342.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "jamalpur-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 488.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "madarganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 223.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "melandaha": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 268.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sarishabari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 261.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bhaluka": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 446.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "dhobaura": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 257.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "fulbaria": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 396.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "fulpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 284.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "gafargaon": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 397.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "gouripur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 282.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "haluaghat": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 349.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "ishwarganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 278.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "muktagachha": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 313.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "mymensingh-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 282.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "nandail": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 327.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "tarakanda": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 281,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "trishal": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 336.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "atpara": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 193.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "barhatta": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 221.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "durgapur-netrokona": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 277.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kalmakanda": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 383.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kendua": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 311.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "khaliajuri": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 292.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "madan": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 226.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "mohanganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 242.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "netrakona-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 334.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "purbadhala": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 317.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "jhenaigati": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 203.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "nakla": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 171.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "nalitabari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 333.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sherpur-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 351.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sreebardi": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 268.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "birampur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 214.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "birganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 414.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "birol": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 350.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bochaganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 223.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "chirirbandar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 315.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "dinajpur-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 355.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "fulbari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 233.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "ghoraghat": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 152.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "hakimpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 101.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kaharole": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 205.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "khansama": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 179.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "nababganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 316.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "parbatipur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 396.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "fulchhari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 310.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "gaibandha-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 324.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "gobindaganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 461.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "palashbari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 185.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sadullapur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 228.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "saghata": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 233.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sundarganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 406.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bhurungamari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 230.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "chilmari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 243.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kurigram-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 274.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "nageshwari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 416.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "phulbari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 160.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "rajarhat": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 163.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "rajibpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 113.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "roumari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 200.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "ulipur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 465.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "aditmari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 189.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "hatibandha": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 286.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kaliganj-lalmonirhat": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 237.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "lalmonirhat-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 262.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "patgram": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 259.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "dimla": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 333.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "domar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 251.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "jaldhaka": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 308.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kishoreganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 208.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "nilphamari-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 373.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "saidpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 121.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "atowari": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 208.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "boda": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 338.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "debiganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 303.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "panchagarh-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 362.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "tentulia": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 190.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "badarganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 301.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "gangachara": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 245,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kaunia": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 148,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "mithapukur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 518.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "pirgachha": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 264.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "pirganj-rangpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 412,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "rangpur-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 137.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "taraganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 129.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "baliadangi": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 280.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "haripur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 200.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "pirganj-thakurgaon": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 353.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "ranishankail": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 291,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "thakurgaon-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 680.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "ajmiriganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 179.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bahubal": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 263.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "baniachong": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 514.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "chunarughat": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 504,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "habiganj-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 188.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "lakhai": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 191.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "madhabpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 280.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "nabiganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 441.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "shayestaganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 47.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "baralekha": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 384.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "juri": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 245.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kamalganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 417.2,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kulaura": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 502.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "moulvibazar-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 345.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "rajnagar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 347.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sreemangal": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 431.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bishwambharpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 190,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "chhatak": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 439,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "derai": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 399.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "dharmapasha": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 274,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "dowarabazar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 274.8,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "jagannathpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 368.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "jamalganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 334.4,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "madhyanagar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 227.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "shalla": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 258.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "shantiganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 311.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sunamganj-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 276.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "tahirpur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 313.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "balaganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 170.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "beanibazar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 246.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "bishwanath": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 210.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "companiganj-sylhet": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 261.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "dakkhin-surma": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 189.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "fenchuganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 112.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "golapganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 273,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "gowainghat": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 486,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "jaintapur": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 268.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "kanaighat": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 401,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "osmaninagar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 215.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sylhet-sadar": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 295.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "zakiganj": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 264.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "chattogram-city-corporation": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 198.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "cumilla-city-corporation": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 52.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "dhaka-north-city-corporation": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 205.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "dhaka-south-city-corporation": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 98.9,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "gazipur-city-corporation": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 319.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "narayanganj-city-corporation": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 48.7,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "khulna-city-corporation": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 46.6,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "rajshahi-city-corporation": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 46.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "barishal-city-corporation": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 58.5,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "mymensingh-city-corporation": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 99.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "rangpur-city-corporation": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 207.3,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ },
+ "sylhet-city-corporation": {
+  "area_km2": {
+   "label": "Area (mapped)",
+   "value": 27.1,
+   "unit": "km²",
+   "year": 2023,
+   "source": "ocha-cod-ab-bgd",
+   "status": "verified"
+  }
+ }
+}

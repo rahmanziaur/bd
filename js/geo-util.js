@@ -26,6 +26,31 @@ export function pointInGeometry(pt, g) {
   return polygonsOf(g).some(([outer, ...holes]) => inRing(pt, outer) && !holes.some((h) => inRing(pt, h)));
 }
 
+/** Approximate distance in km from pt to the edges of a Polygon/MultiPolygon (local equirectangular). */
+export function distanceKm(pt, g) {
+  const ky = 111.32, kx = ky * Math.cos((pt[1] * Math.PI) / 180);
+  let best = Infinity;
+  for (const ring of polygonsOf(g).flat()) {
+    for (let i = 0; i < ring.length - 1; i++) {
+      const ax = (ring[i][0] - pt[0]) * kx, ay = (ring[i][1] - pt[1]) * ky;
+      const bx = (ring[i + 1][0] - pt[0]) * kx, by = (ring[i + 1][1] - pt[1]) * ky;
+      const dx = bx - ax, dy = by - ay, len = dx * dx + dy * dy;
+      const t = len ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / len)) : 0;
+      best = Math.min(best, Math.hypot(ax + t * dx, ay + t * dy));
+    }
+  }
+  return best;
+}
+
+/**
+ * Landmark placement rule shared by the build and the validator: inside its own district, or in no
+ * district at all (sea, river gap — the coastline is generalised) and within maxKm of its own district.
+ */
+export function placedInDistrict(pt, own, others, maxKm = 3) {
+  if (pointInGeometry(pt, own)) return true;
+  return !others.some((g) => pointInGeometry(pt, g)) && distanceKm(pt, own) <= maxKm;
+}
+
 const cross = (a, b, c) => (b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0]);
 function segsCross(a, b, c, d) {
   const d1 = cross(a, b, c), d2 = cross(a, b, d), d3 = cross(c, d, a), d4 = cross(c, d, b);

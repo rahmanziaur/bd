@@ -4,7 +4,7 @@
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, dirname, resolve, posix } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { pointInGeometry } from '../js/geo-util.js';
+import { placedInDistrict } from '../js/geo-util.js';
 
 export const BBOX = { minLon: 87.5, maxLon: 93, minLat: 20, maxLat: 27 };
 export const STATUSES = ['verified', 'unverified', 'needs-review'];
@@ -214,14 +214,15 @@ export function checkGeo(fc, kind, admin) {
   return r;
 }
 
-/** Each landmark point must lie inside its own district and name a sourced landmark of that district. */
+/** Each landmark point must lie inside its own district (or just offshore of it, see placedInDistrict) and name a sourced landmark of that district. */
 export function checkLandmarkPlacement(landmarks, districtsGeo, knowledge) {
   const r = result();
   const geom = new Map((districtsGeo?.features ?? []).map((f) => [f.properties?.id, f.geometry]));
   for (const f of landmarks?.features ?? []) {
     const p = f.properties ?? {};
     if (f.geometry?.type !== 'Point' || !geom.has(p.district)) continue;
-    if (!pointInGeometry(f.geometry.coordinates, geom.get(p.district))) r.errors.push(`landmark "${p.id}" lies outside its district "${p.district}"`);
+    const others = [...geom].filter(([id]) => id !== p.district).map(([, g]) => g);
+    if (!placedInDistrict(f.geometry.coordinates, geom.get(p.district), others)) r.errors.push(`landmark "${p.id}" lies outside its district "${p.district}"`);
     if (!knowledge?.[p.district]?.landmarks?.some((l) => l.name === p.name)) r.warnings.push(`landmark "${p.id}" has no matching entry in data/knowledge/districts.json`);
   }
   r.info.push(`${landmarks?.features?.length ?? 0} landmarks placed`);

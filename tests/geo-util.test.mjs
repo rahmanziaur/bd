@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { pointInGeometry, touchesPolygon, bboxOf } from '../js/geo-util.js';
+import { pointInGeometry, touchesPolygon, bboxOf, placedInDistrict, distanceKm } from '../js/geo-util.js';
 
 // 10×10 square with a 2×2 hole in the middle
 const sq = { type: 'Polygon', coordinates: [[[0, 0], [10, 0], [10, 10], [0, 10], [0, 0]], [[4, 4], [6, 4], [6, 6], [4, 6], [4, 4]]] };
@@ -19,4 +19,14 @@ test('touchesPolygon: inside vertex, pass-through segment, and miss', () => {
   assert.equal(touchesPolygon({ type: 'LineString', coordinates: [[-5, 2], [15, 2]] }, sq), true);
   assert.equal(touchesPolygon({ type: 'MultiLineString', coordinates: [[[-5, -5], [-1, 20]]] }, sq), false);
   assert.deepEqual(bboxOf(sq), [0, 0, 10, 10]);
+});
+
+test('placedInDistrict: inside, near-coast gap, and inside a neighbour', () => {
+  const own = { type: 'Polygon', coordinates: [[[90, 22], [90.1, 22], [90.1, 22.1], [90, 22.1], [90, 22]]] };
+  const other = { type: 'Polygon', coordinates: [[[90.1, 22], [90.2, 22], [90.2, 22.1], [90.1, 22.1], [90.1, 22]]] };
+  assert.equal(placedInDistrict([90.05, 22.05], own, [other]), true);
+  assert.equal(placedInDistrict([90.05, 21.99], own, [other]), true); // ~1 km offshore
+  assert.equal(placedInDistrict([90.05, 21.9], own, [other]), false); // ~11 km offshore
+  assert.equal(placedInDistrict([90.15, 22.05], own, [other]), false); // in the neighbour
+  assert.ok(Math.abs(distanceKm([90.05, 21.99], own) - 1.11) < 0.05);
 });

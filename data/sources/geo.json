@@ -6,18 +6,15 @@
     "licence": "CC BY-IGO (Creative Commons Attribution for Intergovernmental Organisations); attribution: BBS, OCHA ROAP",
     "reference_date": "2023-05-21",
     "accessed": "2026-11-30",
-    "covers": ["data/upazilas.json", "data/geo/upazilas.geojson", "data/geo/districts.geojson", "data/geo/divisions.geojson", "data/geo/country.geojson", "data/stats/upazilas.json"],
+    "covers": [
+      "data/upazilas.json",
+      "data/geo/upazilas.geojson",
+      "data/geo/districts.geojson",
+      "data/geo/divisions.geojson",
+      "data/geo/country.geojson",
+      "data/stats/upazilas.json"
+    ],
     "notes": "File bgd_admin_boundaries.geojson.zip, layer admin3 (valid_on 2023-05-21). Upazila names and P-codes are taken as published (English only: the dataset has no Bangla names, so none are shown). Parent districts were matched to data/admin.json ids by name/alias. Districts, divisions and the country outline are dissolved from the upazilas so every boundary nests exactly. 'Area (mapped)' is the dataset's area_sqkm (computed from the boundary polygons, not an official BBS land area). Simplified with mapshaper 0.6.102 (Visvalingam weighted, interval 150 m, keep-shapes, shared arcs), cleaned, coordinates rounded to 4 decimals (~11 m). Coastlines, chars and islands are generalised. For illustration only: not authoritative for legal, cadastral or international-boundary purposes."
-  },
-  "ocha-cod-ps-bgd-2022": {
-    "title": "Bangladesh — Subnational Population Statistics, 2022 (COD-PS), ADM3 table bgd_admpop_adm3_2022.csv",
-    "publisher": "OCHA ROAP on the Humanitarian Data Exchange; upstream Bangladesh Bureau of Statistics, Population and Housing Census 2022",
-    "url": "https://data.humdata.org/dataset/cod-ps-bgd",
-    "licence": "CC BY-IGO (Creative Commons Attribution for Intergovernmental Organisations); attribution: BBS, OCHA ROAP",
-    "reference_date": "2022",
-    "accessed": "2026-11-30",
-    "covers": ["data/stats/upazilas.json"],
-    "notes": "Column T_TL (total persons). The table uses the older 2015 upazila list with different P-codes, so figures were matched to the v03 upazilas by district and name; upazilas with no name match have no population figure rather than a guessed one. Density is derived (population ÷ mapped area). npm run validate compares each district's upazila total with the district's census figure and warns on a >2% gap."
   },
   "osm-bgd-rivers": {
     "title": "OpenStreetMap — named major rivers of Bangladesh (waterway=river ways)",
@@ -26,7 +23,9 @@
     "licence": "ODbL 1.0 — attribution required: \"© OpenStreetMap contributors\"; derived database must remain under ODbL",
     "reference_date": "2026-11-30",
     "accessed": "2026-11-30",
-    "covers": ["data/geo/rivers.geojson"],
+    "covers": [
+      "data/geo/rivers.geojson"
+    ],
     "notes": "Natural Earth 10m river centrelines were too coarse (no Meghna, Surma, Karnaphuli etc. within Bangladesh), so OSM was used. Ways selected by English/primary name from a fixed list in scripts/build-geo.mjs, clipped to the dissolved country outline, dissolved per river and simplified (mapshaper, interval 250 m), coordinates rounded to 4 decimals. Lines are channel centrelines from volunteer mapping: braided rivers (Jamuna, Padma, Meghna) shift seasonally and between years, so position is indicative only; 24 rivers resolved; Gorai, Shitalakshya, Pasur and Tetulia were in the query list but not matched by name in OSM and are absent. 'Brahmaputra' combines the main stem in Kurigram and the Old Brahmaputra (Jamalpur–Mymensingh–Bhairab) because OSM names both so; Ganges is mapped as Padma. Some segments may be missing or carry inconsistent names in OSM. Bangla names (name_bn) are standard spellings added by the project, not taken from OSM. Not suitable for navigation or flood analysis."
   },
   "osm-bgd-waterways": {
@@ -36,7 +35,9 @@
     "licence": "ODbL 1.0 — attribution required: \"© OpenStreetMap contributors\"; derived database must remain under ODbL",
     "reference_date": "2026-11-30",
     "accessed": "2026-11-30",
-    "covers": ["data/geo/waterways.geojson"],
+    "covers": [
+      "data/geo/waterways.geojson"
+    ],
     "notes": "All named river ways except the major rivers in rivers.geojson; rivers named only in Bangla in OSM are left out because the map has no English name to show. Clipped to the country, dissolved by name, simplified (interval 250 m). Names come from OSM as mapped (spellings vary) and different rivers sharing a name are merged into one feature. Shown on the map only when zoomed in."
   },
   "osm-bgd-roads": {
@@ -46,7 +47,9 @@
     "licence": "ODbL 1.0 — attribution required: \"© OpenStreetMap contributors\"; derived database must remain under ODbL",
     "reference_date": "2026-11-30",
     "accessed": "2026-11-30",
-    "covers": ["data/geo/roads.geojson"],
+    "covers": [
+      "data/geo/roads.geojson"
+    ],
     "notes": "Class follows the Roads and Highways Department numbering in the OSM ref tag (N = national highway, R = regional, Z = zila road); ways without such a ref are classed by highway tag (motorway/trunk → national, primary → regional, secondary → zila) and grouped as 'Other … roads'. Dissolved by ref, clipped to the country, simplified (interval 150 m). Road numbers and completeness depend on volunteer mapping; not for navigation."
   },
   "osm-bgd-railways": {
@@ -56,7 +59,9 @@
     "licence": "ODbL 1.0 — attribution required: \"© OpenStreetMap contributors\"; derived database must remain under ODbL",
     "reference_date": "2026-11-30",
     "accessed": "2026-11-30",
-    "covers": ["data/geo/railways.geojson"],
+    "covers": [
+      "data/geo/railways.geojson"
+    ],
     "notes": "Ways tagged railway=rail without a service tag (so sidings, yards and spurs are dropped), clipped to the country, dissolved into one network and simplified (interval 150 m). Includes lines under construction only if mapped as railway=rail. Metro rail inside Dhaka is not included (railway=subway/light_rail)."
   },
   "osm-bgd-waterbodies": {
@@ -66,7 +71,9 @@
     "licence": "ODbL 1.0 — attribution required: \"© OpenStreetMap contributors\"; derived database must remain under ODbL",
     "reference_date": "2026-11-30",
     "accessed": "2026-11-30",
-    "covers": ["data/geo/waterbodies.geojson"],
+    "covers": [
+      "data/geo/waterbodies.geojson"
+    ],
     "notes": "Named water and wetland areas, excluding rivers, canals and ponds; converted with osmtogeojson 3.0.0-beta.5, clipped to the country, dissolved by name, kept only when at least 1 km², simplified (interval 100 m). Haor and beel extents are seasonal; the mapped outline is whatever the OSM mapper drew. Features named only in Bangla are labelled in Bangla."
   },
   "wikidata-landmarks": {
@@ -76,7 +83,9 @@
     "licence": "CC0 1.0 (public domain dedication)",
     "reference_date": "2026-11-30",
     "accessed": "2026-11-30",
-    "covers": ["data/geo/landmarks.geojson"],
-    "notes": "Built by scripts/build-landmarks.mjs: each landmark name already sourced in the knowledge file was searched on Wikidata, and the first result whose coordinates fall inside that landmark's own district polygon was kept (the item id is stored in properties.wikidata). Landmarks with no such match are left off the map rather than placed by guess. Bangla names are Wikidata's bn labels. The symbol kind (heritage, religious, museum, nature) is assigned from keywords in the name and the Wikidata description. Coordinates rounded to 4 decimals."
+    "covers": [
+      "data/geo/landmarks.geojson"
+    ],
+    "notes": "Built by scripts/build-landmarks.mjs: each landmark name already sourced in the knowledge file was searched on Wikidata (label/alias search, then a full-text search limited to items with country Bangladesh and a coordinate). A result is used only when (1) its English label or matched alias names the same place — it contains every word of our name and adds only generic words such as 'museum' or 'ruins' — and (2) its coordinate lies inside the landmark's own district, or in no district (sea or river gap, because the coastline is generalised) within 3 km of it. 78 of 145 landmarks were placed; the rest had no such match and are left off the map rather than placed by guess. The Wikidata item id is stored in properties.wikidata. Bangla names are Wikidata's bn labels. The symbol kind (heritage, religious, museum, nature) is assigned from keywords in the name and the Wikidata description. Coordinates rounded to 4 decimals."
   }
 }
