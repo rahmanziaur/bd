@@ -1,6 +1,7 @@
 # Bangladesh Civilisation
 
-An interactive, game-like atlas of Bangladesh: 8 divisions, 64 districts, rivers, and sourced facts,
+An interactive, game-like atlas of Bangladesh: 8 divisions, 64 districts, their upazilas, roads, railways,
+rivers, water bodies, landmarks and sourced facts,
 explored as a strategy-style map. Static site for GitHub Pages. No backend, no build step, no AI APIs,
 no paid services, no runtime third-party requests.
 
@@ -12,20 +13,24 @@ atlas.html            Dashboard: sortable tables and division summaries
 about.html            About, credits, licences (links to DATA_SOURCES.md content)
 css/style.css         Site styles; CSS custom properties for theme; mobile-first
 css/game.css          Game HUD/challenge styles (uses the same custom properties)
-js/data.js            loadAll(): fetches every JSON file, merges source registries
+js/data.js            loadAll(): fetches core JSON, merges source registries; loadLayers(): map detail layers
 js/map.js             createMap(): SVG renderer (own projection, pan/zoom, no libraries)
-js/ui.js              Stat bar, lenses, legend, district/division panel, search, toasts
+js/ui.js              Stat bar, lenses, legend, layers control, info panels, search, toasts
+js/geo-util.js        Pure lon/lat helpers (point-in-polygon, line-crosses-polygon) shared with scripts
 js/app.js             Entry point for index.html: wires data + map + ui + game
 js/atlas.js           Entry point for atlas.html
 js/game-core.js       Pure game logic (no DOM): state, scoring, challenges, achievements
 js/game-ui.js         initGame(): DOM for the game HUD and challenges; uses game-core
 data/admin.json       Canonical register: divisions + districts (ids, names, Bangla names, parent)
-data/geo/*.geojson    divisions, districts, rivers (WGS84, simplified)
+data/upazilas.json    Generated upazila register (id, name, district, pcode); loadAll merges it into admin.upazilas
+data/geo/*.geojson    country, divisions, districts, upazilas, rivers, waterways, waterbodies, roads,
+                      railways, landmarks (WGS84, simplified)
 data/stats/*.json     Statistics with per-value source references
 data/knowledge/*.json Sourced facts per division / district
 data/sources/*.json   Source registries (merged at load time; ids must be unique across files)
 scripts/validate.mjs  Data + site validation (run in CI)
-scripts/build-geo.mjs Rebuilds data/geo from upstream (dev-only; uses mapshaper via npx)
+scripts/build-geo.mjs Rebuilds data/geo, upazilas.json, stats/upazilas.json from upstream (dev-only; mapshaper via npx)
+scripts/build-landmarks.mjs  Places knowledge-file landmarks via Wikidata coordinates (dev-only)
 scripts/research/     apply.mjs (proposals → data or review queue), report.mjs (→ research/FLAGGED.md)
 research/             Data-maintenance workflow: proposals, review queue, changelog (see research/README.md)
 .claude/agents/       bd-researcher: research subagent that only writes proposal files
@@ -33,16 +38,22 @@ tests/*.test.mjs      node:test unit tests
 ```
 
 Data flow: `data.js` → `{admin, geo:{divisions,districts,rivers}, stats, knowledge, sources}` → `app.js`
-passes it to `createMap`, `ui`, and `initGame`.
+passes it to `createMap`, `ui`, and `initGame`. After the first paint `loadLayers()` fetches
+`{upazilas, roads, railways, waterways, waterbodies, landmarks}`; app.js hands them to `map.addLayers()`
+and stores them as `data.layers` for the panels. Every layer is optional.
 
 ## Module contracts (keep stable)
 
-- `js/data.js`: `export async function loadAll(base = 'data/')` → `{ admin, geo, stats, knowledge, sources }`.
+- `js/data.js`: `export async function loadAll(base = 'data/')` → `{ admin, geo, stats, knowledge, sources }`;
+  `export async function loadLayers(base = 'data/')` → `{ upazilas, roads, railways, waterways, waterbodies, landmarks }` (each null if missing).
   `sources` is the merged object of every file in `data/sources/` (listed in `data/sources/index.json`).
 - `js/map.js`: `export function createMap(svg, geo, admin)` returns
   `{ on(event, fn), setFill(fnOrNull), highlight(id, className), clearHighlights(className), focus(id), reset(), getCentroid(id) }`.
-  Events: `'districtclick'` and `'districthover'` with payload `{ id }` (district id or null).
-  District paths carry `data-id` and `data-division`; classes are additive.
+  plus `addLayers(layers)`, `showUpazilasOf(districtIdOrNull)`, `highlightUpazila/clearUpazilaHighlights/focusUpazila`,
+  `highlightLandmark/clearLandmarkHighlights/focusLandmark`, `setLayer(name, on)` (adds `hide-<name>` to the svg).
+  Events: `'districtclick'`, `'districthover'`, `'upazilaclick'`, `'upazilahover'`, `'landmarkclick'` with payload
+  `{ id }` (or null for hover). District paths carry `data-id` and `data-division`; upazila paths `data-id` and
+  `data-district`; classes are additive. Upazilas are interactive only inside the district passed to `showUpazilasOf`.
 - `js/game-ui.js`: `export function initGame({ map, data, root, hud })` — `root` is `#game-panel`,
   `hud` is `#game-hud`. It may listen to map events but must not replace them.
 - `js/game-core.js`: pure functions only, importable in Node for tests. State is a plain object;
@@ -51,15 +62,20 @@ passes it to `createMap`, `ui`, and `initGame`.
 ## Data standards
 
 - Ids: lowercase ASCII slugs from `data/admin.json`. Never key data by display name.
-- Exactly 8 divisions and 64 districts; every district has exactly one valid `division`.
+- Exactly 8 divisions and 64 districts; every district has exactly one valid `division`; every upazila one valid
+  `district`, and every district at least one upazila. Upazila ids are slugs of the name, suffixed `-<district>` only
+  where a name repeats. `data/upazilas.json` is generated — rebuild, don't hand-edit.
 - GeoJSON: RFC 7946, WGS84 lon/lat, coordinates rounded to 4 decimals (~11 m), polygons valid,
-  each feature `properties: { id, name, division? , pcode? }`. Divisions are the dissolve of districts.
+  each feature `properties: { id, name, division? , district?, pcode? }`. Districts, divisions and country are the
+  dissolve of upazilas, so boundaries nest. Layer files (rivers, roads, …) carry a top-level `source`; roads have
+  `class` ∈ national|regional|zila; landmarks are Points with `kind` ∈ heritage|religious|museum|nature|landmark,
+  `district`, `wikidata`, `source`, and must lie inside their district and name a landmark in the knowledge file.
 - Every statistic is an object, never a bare number:
   `{ "value": 1234, "unit": "persons", "year": 2022, "source": "<source id>", "status": "verified" }`.
   Metric objects also carry a human `label` (e.g. "Population"); `derived: true` marks values computed
   from other sourced values (e.g. density), with `source` naming the inputs' source.
 - Stats files: `data/stats/national.json` `{ <metricKey>: metric }`; `data/stats/divisions.json` and
-  `data/stats/districts.json` `{ <id>: { <metricKey>: metric } }`. Shared keys: `population`,
+  `data/stats/districts.json`, `data/stats/upazilas.json` `{ <id>: { <metricKey>: metric } }`. Shared keys: `population`,
   `area_km2`, `density_per_km2`, `literacy_rate` (percent). Extra keys allowed; the UI is generic.
 - Knowledge files: `data/knowledge/divisions.json` / `districts.json`
   `{ <id>: { summary: {text, source, status}, facts: [fact], landmarks: [{name, text, source, status}] } }`.

@@ -1,5 +1,5 @@
 // Entry point for index.html: wires data → map → UI → game.
-import { loadAll } from './data.js';
+import { loadAll, loadLayers } from './data.js';
 import { createMap } from './map.js';
 import * as ui from './ui.js';
 
@@ -29,19 +29,39 @@ async function main() {
   const districtsById = new Map(data.admin.districts.map((d) => [d.id, d]));
   let current = null;
 
+  const upazilasById = new Map((data.admin.upazilas ?? []).map((u) => [u.id, u]));
+  const landmarkOf = (id) => data.layers?.landmarks?.features.find((f) => f.properties.id === id)?.properties;
+
   function select(sel, { fly = true } = {}) {
     map.clearHighlights('is-selected');
+    map.clearHighlights('is-parent');
+    map.clearUpazilaHighlights('is-selected');
+    map.clearLandmarkHighlights('is-selected');
     if (!sel) {
       current = null;
       panel.hidden = true;
+      map.showUpazilasOf(null);
       history.replaceState(null, '', location.pathname + location.search);
       return;
     }
     current = sel;
-    if (sel.type === 'district') {
+    if (sel.type === 'upazila') {
+      const u = upazilasById.get(sel.id);
+      map.highlight(u.district, 'is-parent');
+      map.showUpazilasOf(u.district);
+      map.highlightUpazila(sel.id, 'is-selected');
+      if (fly) map.focusUpazila(sel.id);
+    } else if (sel.type === 'landmark') {
+      const lm = landmarkOf(sel.id);
+      map.showUpazilasOf(lm.district);
+      map.highlightLandmark(sel.id, 'is-selected');
+      if (fly) map.focusLandmark(sel.id);
+    } else if (sel.type === 'district') {
       map.highlight(sel.id, 'is-selected');
+      map.showUpazilasOf(sel.id);
       if (fly) map.focus(sel.id);
     } else {
+      map.showUpazilasOf(null);
       for (const d of data.admin.districts) if (d.division === sel.id) map.highlight(d.id, 'is-selected');
       if (fly) map.focusDivision(sel.id);
     }
@@ -49,6 +69,8 @@ async function main() {
     history.replaceState(null, '', `#${sel.type}=${sel.id}`);
   }
 
+  map.on('upazilaclick', ({ id }) => select({ type: 'upazila', id }, { fly: false }));
+  map.on('landmarkclick', ({ id }) => select({ type: 'landmark', id }, { fly: false }));
   map.on('districtclick', ({ id }) => {
     if (current?.type === 'district' && current.id === id) return;
     select({ type: 'district', id }, { fly: false });
@@ -58,6 +80,10 @@ async function main() {
   map.on('districthover', ({ id }) => {
     const d = districtsById.get(id);
     readout.textContent = d ? `${d.name} · ${d.name_bn}` : '';
+  });
+  map.on('upazilahover', ({ id }) => {
+    const u = upazilasById.get(id);
+    readout.textContent = u ? `${u.name} upazila · ${districtsById.get(u.district)?.name}` : '';
   });
 
   ui.setupLenses({ toolbar: $('#lens-bar'), legend: $('#legend'), map, data });
@@ -72,11 +98,21 @@ async function main() {
     if (e.key === '/' && document.activeElement?.tagName !== 'INPUT') { e.preventDefault(); $('#search').focus(); }
   });
 
-  // Deep links: #district=dhaka or #division=sylhet
-  const m = /^#(district|division)=([a-z0-9-]+)$/.exec(location.hash);
-  if (m && (m[1] === 'district' ? districtsById.has(m[2]) : data.admin.divisions.some((d) => d.id === m[2]))) {
+  // Deep links: #district=dhaka, #division=sylhet, #upazila=…, #landmark=…
+  const m = /^#(district|division|upazila|landmark)=([a-z0-9-]+)$/.exec(location.hash);
+  if (m && (m[1] === 'district' ? districtsById.has(m[2]) : m[1] === 'division' ? data.admin.divisions.some((d) => d.id === m[2]) : false)) {
     select({ type: m[1], id: m[2] });
   }
+
+  // Detail layers load after the first paint; the map works without them.
+  loadLayers('./data/').then((layers) => {
+    data.layers = { ...layers, rivers: data.geo.rivers };
+    map.addLayers(layers);
+    ui.setupLayers($('#layers'), map);
+    if (m?.[1] === 'upazila' && upazilasById.has(m[2])) select({ type: 'upazila', id: m[2] });
+    else if (m?.[1] === 'landmark' && landmarkOf(m[2])) select({ type: 'landmark', id: m[2] });
+    else if (current) select(current, { fly: false }); // re-render so the panel gains map links
+  }).catch((err) => console.warn('[app] map layers unavailable:', err));
 
   // The game is optional: if its module is missing or throws, the atlas keeps working.
   try {

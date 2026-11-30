@@ -4,12 +4,16 @@
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, dirname, resolve, posix } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { pointInGeometry } from '../js/geo-util.js';
 
 export const BBOX = { minLon: 87.5, maxLon: 93, minLat: 20, maxLat: 27 };
 export const STATUSES = ['verified', 'unverified', 'needs-review'];
 export const FACT_CATEGORIES = ['history', 'culture', 'economy', 'education', 'infrastructure', 'geography', 'nature'];
 export const SOURCE_FIELDS = ['title', 'publisher', 'url', 'licence', 'reference_date', 'accessed'];
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+export const LANDMARK_KINDS = ['heritage', 'religious', 'museum', 'nature', 'landmark'];
+export const ROAD_CLASSES = ['national', 'regional', 'zila'];
+export const LAYER_KINDS = ['roads', 'railways', 'waterways', 'waterbodies', 'landmarks'];
 const isObj = (x) => x !== null && typeof x === 'object' && !Array.isArray(x);
 const isComment = (k) => k.startsWith('_'); // "_comment" etc. are allowed in any JSON object
 const result = () => ({ errors: [], warnings: [], info: [] });
@@ -17,10 +21,11 @@ const result = () => ({ errors: [], warnings: [], info: [] });
 // ---------- admin ----------
 
 export function adminIndex(admin) {
-  const divisions = new Set(), districts = new Set(), districtDivision = new Map();
+  const divisions = new Set(), districts = new Set(), districtDivision = new Map(), upazilas = new Set(), upazilaDistrict = new Map();
   for (const d of admin?.divisions ?? []) if (d?.id) divisions.add(d.id);
   for (const d of admin?.districts ?? []) if (d?.id) { districts.add(d.id); districtDivision.set(d.id, d.division); }
-  return { divisions, districts, districtDivision };
+  for (const u of admin?.upazilas ?? []) if (u?.id) { upazilas.add(u.id); upazilaDistrict.set(u.id, u.district); }
+  return { divisions, districts, districtDivision, upazilas, upazilaDistrict };
 }
 
 export function checkAdmin(admin) {
@@ -51,6 +56,27 @@ export function checkAdmin(admin) {
   }
   for (const id of divIds) if (!perDivision.get(id)) r.errors.push(`division "${id}" has no districts`);
   r.info.push(`${divisions.length} divisions, ${districts.length} districts`);
+  return r;
+}
+
+/** data/upazilas.json: { source, upazilas: [{ id, name, district, pcode }] }. */
+export function checkUpazilaRegister(reg, admin) {
+  const r = result();
+  if (!isObj(reg) || !Array.isArray(reg.upazilas)) { r.errors.push('expected an object with upazilas[]'); return r; }
+  if (!reg.source) r.errors.push('missing top-level "source"');
+  const idx = adminIndex(admin), ids = new Set(), pcodes = new Set(), perDistrict = new Map();
+  for (const [i, u] of reg.upazilas.entries()) {
+    const where = `upazilas[${i}] ${JSON.stringify(u?.id)}`;
+    if (typeof u?.id !== 'string' || !SLUG.test(u.id)) r.errors.push(`${where}: id is not a lowercase slug`);
+    else if (ids.has(u.id)) r.errors.push(`duplicate upazila id "${u.id}"`);
+    else ids.add(u.id);
+    if (!u?.name) r.errors.push(`${where}: no name`);
+    if (!idx.districts.has(u?.district)) r.errors.push(`${where}: unknown district ${JSON.stringify(u?.district)}`);
+    else perDistrict.set(u.district, (perDistrict.get(u.district) ?? 0) + 1);
+    if (u?.pcode) { if (pcodes.has(u.pcode)) r.errors.push(`${where}: duplicate pcode ${u.pcode}`); pcodes.add(u.pcode); }
+  }
+  for (const d of idx.districts) if (!perDistrict.get(d)) r.errors.push(`district "${d}" has no upazilas`);
+  r.info.push(`${reg.upazilas.length} upazilas`);
   return r;
 }
 
@@ -103,6 +129,7 @@ function checkPositions(list, where, r) {
 
 /** Validates one geometry, pushing errors to r. Returns the number of rings with non-RFC 7946 winding. */
 function checkGeometry(g, label, r) {
+  if (g.type === 'Point') { checkPositions([g.coordinates], label, r); return 0; }
   const polys = g.type === 'Polygon' ? [g.coordinates] : g.type === 'MultiPolygon' ? g.coordinates : null;
   const lines = g.type === 'LineString' ? [g.coordinates] : g.type === 'MultiLineString' ? g.coordinates : null;
   if (!Array.isArray(polys ?? lines) || (polys && polys.some((p) => !Array.isArray(p)))) {
@@ -132,7 +159,14 @@ function checkGeometry(g, label, r) {
   return badWinding;
 }
 
-/** kind: 'districts' | 'divisions' | 'rivers' */
+const ALLOWED = {
+  rivers: ['LineString', 'MultiLineString', 'Polygon', 'MultiPolygon'],
+  roads: ['LineString', 'MultiLineString'], railways: ['LineString', 'MultiLineString'], waterways: ['LineString', 'MultiLineString'],
+  landmarks: ['Point'],
+};
+const REGISTERED = { districts: 'districts', divisions: 'divisions', upazilas: 'upazilas' };
+
+/** kind: 'districts' | 'divisions' | 'upazilas' | 'rivers' | 'roads' | 'railways' | 'waterways' | 'waterbodies' | 'landmarks' */
 export function checkGeo(fc, kind, admin) {
   const r = result();
   if (!isObj(fc) || fc.type !== 'FeatureCollection' || !Array.isArray(fc.features)) {
@@ -140,7 +174,8 @@ export function checkGeo(fc, kind, admin) {
     return r;
   }
   const idx = adminIndex(admin);
-  const allowed = kind === 'rivers' ? ['LineString', 'MultiLineString', 'Polygon', 'MultiPolygon'] : ['Polygon', 'MultiPolygon'];
+  const allowed = ALLOWED[kind] ?? ['Polygon', 'MultiPolygon'];
+  if (!REGISTERED[kind] && !fc.source) r.errors.push('missing top-level "source"');
   const seen = new Map();
   let badWinding = 0;
   fc.features.forEach((f, i) => {
@@ -152,20 +187,44 @@ export function checkGeo(fc, kind, admin) {
     const g = f?.geometry;
     if (!g || !allowed.includes(g.type)) r.errors.push(`${label}: geometry type ${JSON.stringify(g?.type)} not allowed (${allowed.join(', ')})`);
     else badWinding += checkGeometry(g, label, r);
-    if (kind === 'rivers' && !f?.properties?.name) r.errors.push(`${label}: missing properties.name`);
+    const p = f?.properties ?? {};
+    if (!REGISTERED[kind] && !p.name) r.errors.push(`${label}: missing properties.name`);
+    if (kind === 'roads' && !ROAD_CLASSES.includes(p.class)) r.errors.push(`${label}: class ${JSON.stringify(p.class)} not one of ${ROAD_CLASSES.join('|')}`);
+    if (kind === 'landmarks') {
+      if (!LANDMARK_KINDS.includes(p.kind)) r.errors.push(`${label}: kind ${JSON.stringify(p.kind)} not one of ${LANDMARK_KINDS.join('|')}`);
+      if (!idx.districts.has(p.district)) r.errors.push(`${label}: unknown district ${JSON.stringify(p.district)}`);
+      if (!p.source) r.errors.push(`${label}: missing properties.source`);
+    }
+    if (kind === 'upazilas' && idx.upazilaDistrict.has(id) && p.district !== idx.upazilaDistrict.get(id)) {
+      r.errors.push(`${label}: properties.district ${JSON.stringify(p.district)} ≠ register "${idx.upazilaDistrict.get(id)}"`);
+    }
     if (kind === 'districts' && idx.districtDivision.has(id) && f.properties.division !== idx.districtDivision.get(id)) {
       r.errors.push(`${label}: properties.division ${JSON.stringify(f.properties.division)} ≠ admin "${idx.districtDivision.get(id)}"`);
     }
   });
   for (const [id, n] of seen) if (n > 1) r.errors.push(`"${id}" appears ${n} times`);
-  if (kind !== 'rivers') {
-    const expected = kind === 'districts' ? idx.districts : idx.divisions;
-    for (const id of seen.keys()) if (!expected.has(id)) r.errors.push(`"${id}" is not a ${kind.slice(0, -1)} id in admin.json`);
+  if (REGISTERED[kind]) {
+    const expected = idx[kind];
+    for (const id of seen.keys()) if (!expected.has(id)) r.errors.push(`"${id}" is not a ${kind.slice(0, -1)} id in the register`);
     const missing = [...expected].filter((id) => !seen.has(id));
     if (missing.length) r.errors.push(`missing ${missing.length} ${kind}: ${missing.join(', ')}`);
   }
   if (badWinding) r.warnings.push(`${badWinding} ring(s) not RFC 7946 wound (exterior counter-clockwise, holes clockwise)`);
   r.info.push(`${fc.features.length} features`);
+  return r;
+}
+
+/** Each landmark point must lie inside its own district and name a sourced landmark of that district. */
+export function checkLandmarkPlacement(landmarks, districtsGeo, knowledge) {
+  const r = result();
+  const geom = new Map((districtsGeo?.features ?? []).map((f) => [f.properties?.id, f.geometry]));
+  for (const f of landmarks?.features ?? []) {
+    const p = f.properties ?? {};
+    if (f.geometry?.type !== 'Point' || !geom.has(p.district)) continue;
+    if (!pointInGeometry(f.geometry.coordinates, geom.get(p.district))) r.errors.push(`landmark "${p.id}" lies outside its district "${p.district}"`);
+    if (!knowledge?.[p.district]?.landmarks?.some((l) => l.name === p.name)) r.warnings.push(`landmark "${p.id}" has no matching entry in data/knowledge/districts.json`);
+  }
+  r.info.push(`${landmarks?.features?.length ?? 0} landmarks placed`);
   return r;
 }
 
@@ -207,12 +266,12 @@ function checkMetricSet(set, where, r) {
   }
 }
 
-/** kind: 'national' | 'divisions' | 'districts' */
+/** kind: 'national' | 'divisions' | 'districts' | 'upazilas' */
 export function checkStats(stats, kind, admin) {
   const r = result();
   if (kind === 'national') { checkMetricSet(stats, 'national', r); return r; }
   const idx = adminIndex(admin);
-  const entries = entityEntries(stats, kind === 'divisions' ? idx.divisions : idx.districts, kind.slice(0, -1), r);
+  const entries = entityEntries(stats, idx[kind], kind.slice(0, -1), r);
   for (const [id, set] of entries) checkMetricSet(set, id, r);
   r.info.push(`${entries.length} entities`);
   return r;
@@ -229,6 +288,19 @@ export function checkDivisionTotals(divStats, distStats, admin) {
     if (!vals.length || !vals.every(Number.isFinite)) continue;
     const sum = vals.reduce((a, b) => a + b, 0), off = Math.abs(sum - total) / total;
     if (off > 0.02) r.warnings.push(`${div.id}: population ${total} vs sum of districts ${sum} (${(off * 100).toFixed(1)}% off)`);
+  }
+  return r;
+}
+
+/** Warn when a district's population differs from the sum of its upazilas by more than 2%. */
+export function checkUpazilaTotals(distStats, upzStats, admin) {
+  const r = result();
+  for (const d of admin?.districts ?? []) {
+    const total = distStats?.[d.id]?.population?.value;
+    const vals = (admin.upazilas ?? []).filter((u) => u.district === d.id).map((u) => upzStats?.[u.id]?.population?.value);
+    if (!Number.isFinite(total) || !vals.length || !vals.every(Number.isFinite)) continue;
+    const sum = vals.reduce((a, b) => a + b, 0), off = Math.abs(sum - total) / total;
+    if (off > 0.02) r.warnings.push(`${d.id}: population ${total} vs sum of upazilas ${sum} (${(off * 100).toFixed(1)}% off)`);
   }
   return r;
 }
@@ -475,12 +547,17 @@ export function runAll(root) {
   };
 
   const admin = withLoad('Admin register (data/admin.json)', 'data/admin.json', checkAdmin);
-  for (const kind of ['districts', 'divisions', 'rivers']) withLoad(`GeoJSON data/geo/${kind}.geojson`, `data/geo/${kind}.geojson`, (d) => checkGeo(d, kind, admin));
+  const upzReg = withLoad('Upazila register (data/upazilas.json)', 'data/upazilas.json', (d) => checkUpazilaRegister(d, admin));
+  if (admin && upzReg) admin.upazilas = upzReg.upazilas;
+  const geo = {};
+  for (const kind of ['districts', 'divisions', 'upazilas', 'rivers', ...LAYER_KINDS]) geo[kind] = withLoad(`GeoJSON data/geo/${kind}.geojson`, `data/geo/${kind}.geojson`, (d) => checkGeo(d, kind, admin));
   const stats = {};
-  for (const kind of ['national', 'divisions', 'districts']) stats[kind] = withLoad(`Stats data/stats/${kind}.json`, `data/stats/${kind}.json`, (d) => checkStats(d, kind, admin));
+  for (const kind of ['national', 'divisions', 'districts', 'upazilas']) stats[kind] = withLoad(`Stats data/stats/${kind}.json`, `data/stats/${kind}.json`, (d) => checkStats(d, kind, admin));
   group('Stats: division totals vs districts', checkDivisionTotals(stats.divisions, stats.districts, admin));
+  group('Stats: district totals vs upazilas', checkUpazilaTotals(stats.districts, stats.upazilas, admin));
   const knowledge = {};
   for (const kind of ['divisions', 'districts']) knowledge[kind] = withLoad(`Knowledge data/knowledge/${kind}.json`, `data/knowledge/${kind}.json`, (d) => checkKnowledge(d, kind, admin));
+  group('Landmarks placed inside their districts', checkLandmarkPlacement(geo.landmarks, geo.districts, knowledge.districts));
 
   // Sources: registry files listed in index.json, refs collected from every JSON/GeoJSON under data/
   const sr = result();

@@ -1,0 +1,49 @@
+// Pure lon/lat geometry helpers shared by the browser and the dev build scripts (no DOM).
+
+const polygonsOf = (g) => (g?.type === 'Polygon' ? [g.coordinates] : g?.type === 'MultiPolygon' ? g.coordinates : []);
+const linesOf = (g) => (g?.type === 'LineString' ? [g.coordinates] : g?.type === 'MultiLineString' ? g.coordinates
+  : polygonsOf(g).flat()); // a water-body outline counts as its boundary lines
+
+export function bboxOf(g) {
+  const b = [Infinity, Infinity, -Infinity, -Infinity];
+  const add = ([x, y]) => { if (x < b[0]) b[0] = x; if (y < b[1]) b[1] = y; if (x > b[2]) b[2] = x; if (y > b[3]) b[3] = y; };
+  if (g?.type === 'Point') add(g.coordinates); else for (const l of linesOf(g)) l.forEach(add);
+  return b;
+}
+export const bboxOverlap = (a, b) => a[0] <= b[2] && b[0] <= a[2] && a[1] <= b[3] && b[1] <= a[3];
+
+function inRing([x, y], ring) {
+  let inside = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [xi, yi] = ring[i], [xj, yj] = ring[j];
+    if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) inside = !inside;
+  }
+  return inside;
+}
+
+/** True when pt [lon, lat] is inside a Polygon/MultiPolygon (holes respected). */
+export function pointInGeometry(pt, g) {
+  return polygonsOf(g).some(([outer, ...holes]) => inRing(pt, outer) && !holes.some((h) => inRing(pt, h)));
+}
+
+const cross = (a, b, c) => (b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0]);
+function segsCross(a, b, c, d) {
+  const d1 = cross(a, b, c), d2 = cross(a, b, d), d3 = cross(c, d, a), d4 = cross(c, d, b);
+  return ((d1 > 0) !== (d2 > 0)) && ((d3 > 0) !== (d4 > 0));
+}
+
+/** True when any part of a line/polygon geometry lies inside or crosses polygon g. polyBox = bboxOf(g). */
+export function touchesPolygon(lineGeom, g, polyBox = bboxOf(g)) {
+  const edges = polygonsOf(g).flat();
+  for (const line of linesOf(lineGeom)) {
+    for (let i = 0; i < line.length; i++) {
+      const p = line[i];
+      const inBox = p[0] >= polyBox[0] && p[0] <= polyBox[2] && p[1] >= polyBox[1] && p[1] <= polyBox[3];
+      if (inBox && pointInGeometry(p, g)) return true;
+      const q = line[i + 1];
+      if (!q || Math.max(p[0], q[0]) < polyBox[0] || Math.min(p[0], q[0]) > polyBox[2] || Math.max(p[1], q[1]) < polyBox[1] || Math.min(p[1], q[1]) > polyBox[3]) continue;
+      for (const ring of edges) for (let k = 0; k < ring.length - 1; k++) if (segsCross(p, q, ring[k], ring[k + 1])) return true;
+    }
+  }
+  return false;
+}

@@ -12,9 +12,15 @@ Status of the data at the last validation: **1016 verified · 3 unverified · 9 
 | Dataset | File(s) | Source | Licence | Reference date |
 |---|---|---|---|---|
 | Admin register (8 divisions, 64 districts, Bangla names) | `data/admin.json` | Bangladesh National Portal; 2018 Cabinet spelling decision | Public government facts | 2018-04-02 |
-| District boundaries | `data/geo/districts.geojson` | [geoBoundaries gbOpen BGD ADM2](https://www.geoboundaries.org/api/current/gbOpen/BGD/ADM2/) (BGD-ADM2-16705992), upstream BBS & OCHA ROAP via [HDX](https://data.humdata.org/dataset/administrative-boundaries-of-bangladesh-as-of-2015) | CC BY 3.0 IGO | 2015 boundaries; geoBoundaries year 2020 |
-| Division boundaries, country outline | `data/geo/divisions.geojson`, `country.geojson` | Dissolved from the district layer (same source) | CC BY 3.0 IGO | as above |
+| Upazila boundaries and register (UPZ_COUNT upazilas, P-codes) | `data/geo/upazilas.geojson`, `data/upazilas.json` | [OCHA COD-AB Bangladesh v03](https://data.humdata.org/dataset/cod-ab-bgd), upstream BBS | CC BY-IGO | valid from 2023-05-21 |
+| District and division boundaries, country outline | `data/geo/districts.geojson`, `divisions.geojson`, `country.geojson` | Dissolved from the upazila layer (same source), so all boundaries nest | CC BY-IGO | as above |
+| Upazila population (2022) and mapped area | `data/stats/upazilas.json` | [OCHA COD-PS Bangladesh 2022](https://data.humdata.org/dataset/cod-ps-bgd) (BBS census 2022); area from COD-AB | CC BY-IGO | 2022 / 2023 |
 | Rivers (24 major rivers) | `data/geo/rivers.geojson` | OpenStreetMap via Overpass API | ODbL 1.0 — © OpenStreetMap contributors | 2026-11-30 |
+| Other named rivers | `data/geo/waterways.geojson` | OpenStreetMap via Overpass API | ODbL 1.0 | 2026-11-30 |
+| Lakes, reservoirs, haors, wetlands (≥ 1 km²) | `data/geo/waterbodies.geojson` | OpenStreetMap via Overpass API | ODbL 1.0 | 2026-11-30 |
+| Roads (national N, regional R, zila Z) | `data/geo/roads.geojson` | OpenStreetMap via Overpass API | ODbL 1.0 | 2026-11-30 |
+| Railways | `data/geo/railways.geojson` | OpenStreetMap via Overpass API | ODbL 1.0 | 2026-11-30 |
+| Landmark locations (LM_COUNT of 145 landmarks) | `data/geo/landmarks.geojson` | [Wikidata](https://www.wikidata.org/) coordinates (P625) | CC0 1.0 | 2026-11-30 |
 | District/division population, households, urban share, literacy | `data/stats/districts.json`, `divisions.json` | BBS Population and Housing Census 2022, National Report Vol. I (final, Nov 2023), Tables 01, P02, P14 | BBS official statistics, free use with attribution | Census night 2022-06-14/15 |
 | District areas | `data/stats/districts.json` | BBS Statistical Yearbook Bangladesh 2022, Table 2.02 | as above | 2011 (area basis) |
 | National indicators (GDP, life expectancy, internet, electricity …) | `data/stats/national.json` | [World Bank WDI API](https://data.worldbank.org/country/BD) | CC BY 4.0 | WDI update 2026-11-11; values for 2024–2025 |
@@ -23,11 +29,30 @@ Status of the data at the last validation: **1016 verified · 3 unverified · 9 
 ## Limitations
 
 ### Boundaries
-- 2015 BBS edition. Coastlines, chars (river islands) and islands (Bhola, Hatiya, Sundarbans) are simplified
-  (mapshaper Visvalingam, 200 m interval, 4-decimal coordinates ≈ 11 m) and will not match current shorelines.
-- The 2015 India–Bangladesh enclave exchange may not be fully reflected.
+- OCHA COD-AB v03 (BBS boundaries valid from 2023-05-21), replacing the earlier geoBoundaries (2015) district layer.
+  Coastlines, chars (river islands) and islands (Bhola, Hatiya, Sundarbans) are simplified (mapshaper Visvalingam,
+  150 m interval, 4-decimal coordinates ≈ 11 m) and will not match current shorelines.
+- Upazila names are English only (the dataset has no Bangla names), spelled as OCHA publishes them.
 - **Not authoritative for legal or administrative use.**
-- geoBoundaries ships no P-codes for Bangladesh, so features carry slug ids only.
+
+### Upazila statistics
+- Population comes from OCHA's 2022 table, which uses the older 2015 upazila list; figures were matched to the
+  v03 upazilas by district and name. UPZ_UNMATCHED
+- "Area (mapped)" is computed from the boundary polygons by OCHA, not an official BBS land area; density is derived.
+
+### Roads, railways and water
+- From volunteer-mapped OpenStreetMap: completeness, road numbers and names vary. Not for navigation.
+- Road class follows the RHD number in OSM (N/R/Z); unnumbered roads are classed by OSM highway tag.
+- Railways exclude sidings and yards; Dhaka Metro is not included.
+- Only named water bodies of at least 1 km² are kept; haor and beel extents are seasonal.
+- Rivers named only in Bangla in OSM are not in `waterways.geojson`.
+- What an upazila panel lists as "on the map" is worked out in the browser from the simplified lines, so a road
+  that only grazes a border may be listed or missed.
+
+### Landmarks
+- Only landmarks already in `data/knowledge/districts.json` are placed. A Wikidata coordinate is used only when it
+  falls inside the landmark's own district; LM_MISSED landmarks had no such match and are not on the map.
+- Symbol kinds (heritage, place of worship, museum, natural site) are assigned from keywords, not from a source.
 
 ### Rivers
 - Braided rivers (Jamuna, Padma, Meghna) migrate seasonally; lines are indicative.

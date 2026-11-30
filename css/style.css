@@ -290,3 +290,67 @@ th[aria-sort="descending"] .sort-btn::after { content: "▼"; color: var(--accen
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* ---- detail layers: upazilas, water, roads, rail, landmarks ---- */
+.waterbodies, .waterways, .roads, .railways { pointer-events: none; }
+.upazila { display: none; fill: transparent; stroke: rgba(255, 255, 255, .55); stroke-width: .6px; stroke-dasharray: 3 2; vector-effect: non-scaling-stroke; }
+.map:not(.hide-upazilas) .upazila { display: inline; pointer-events: none; stroke: rgba(255, 255, 255, .3); }
+.map .upazila.is-active { display: inline; pointer-events: all; cursor: pointer; stroke: rgba(255, 255, 255, .8); stroke-dasharray: none; }
+.upazila.is-active:hover, .upazila.is-active:focus { fill: rgba(255, 255, 255, .14); outline: none; }
+.upazila.is-active:focus-visible { stroke: var(--accent); stroke-width: 2px; }
+.upazila.is-selected { fill: rgba(240, 213, 80, .28); stroke: var(--accent); stroke-width: 2.5px; }
+.district.is-parent { stroke: var(--accent); stroke-width: 1.5px; }
+.label-upz { fill: #fff8dc; font-weight: 500; }
+
+.waterbody { fill: rgba(92, 200, 255, .5); stroke: #7fd6ff; stroke-width: .6px; vector-effect: non-scaling-stroke; }
+.waterway { fill: none; stroke: #6cc4ef; stroke-opacity: .8; stroke-width: .8px; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; display: none; }
+.map[data-z="1"] .waterway, .map[data-z="2"] .waterway { display: inline; }
+
+.road, .road-casing, .rail-base, .rail-dash { fill: none; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.road-casing { stroke: rgba(10, 16, 24, .75); }
+.road-casing.road-national { stroke-width: 3.6px; } .road.road-national { stroke: #ff9a3c; stroke-width: 2px; }
+.road-casing.road-regional { stroke-width: 2.8px; } .road.road-regional { stroke: #ffd166; stroke-width: 1.3px; }
+.road-casing.road-zila { stroke-width: 2px; }       .road.road-zila { stroke: #f4f1e8; stroke-width: .8px; }
+.road-zila { display: none; }
+.map[data-z="2"] .road-zila { display: inline; }
+.rail-base { stroke: #1b1b1b; stroke-width: 3px; }
+.rail-dash { stroke: #f2f2f2; stroke-width: 1.6px; stroke-dasharray: 5 5; stroke-linecap: butt; }
+
+.landmark { cursor: pointer; }
+.landmark circle { fill: #1a2a3a; stroke: #fff; stroke-width: 1.5px; }
+.landmark .lm-glyph { fill: #fff; font-size: 10px; pointer-events: none; }
+.lm-heritage circle { fill: #9c4f1f; } .lm-religious circle { fill: #2c7d6b; } .lm-museum circle { fill: #5b4a9e; }
+.lm-nature circle { fill: #2f7a2f; } .lm-landmark circle { fill: #44546a; }
+.landmark:hover circle, .landmark:focus circle { stroke: var(--accent); stroke-width: 2.5px; }
+.landmark:focus { outline: none; }
+.landmark.is-selected circle { stroke: var(--accent); stroke-width: 3px; r: 10; }
+
+.hide-landmarks .landmarks, .hide-rail .railways, .hide-rivers .rivers, .hide-waterways .waterways,
+.hide-water .waterbodies, .hide-roads-national .road-national, .hide-roads-regional .road-regional,
+.map.hide-roads-zila .road-zila { display: none; }
+
+.layers-control { position: absolute; top: 156px; right: 12px; z-index: 6; }
+.layers-panel > summary { list-style: none; }
+.layers-panel > summary::-webkit-details-marker { display: none; }
+.layers-panel[open] > summary { border-color: var(--accent); color: var(--accent); }
+.layers-panel fieldset {
+  position: absolute; right: 48px; top: 0; width: 250px; margin: 0; padding: 10px 12px; display: grid; gap: 6px;
+  background: rgba(20, 37, 54, .97); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); font-size: .85rem;
+}
+.layers-panel legend { font-weight: 600; padding: 0; float: left; margin-bottom: 4px; }
+.layers-panel label { display: flex; align-items: center; gap: 8px; cursor: pointer; }
+.swatch { display: inline-block; width: 22px; height: 10px; flex: none; border-radius: 2px; text-align: center; font-size: 10px; line-height: 10px; }
+.sw-lm { background: #9c4f1f; color: #fff; height: 14px; line-height: 14px; border-radius: 50%; width: 14px; margin: 0 4px; }
+.sw-road-national { background: #ff9a3c; height: 4px; } .sw-road-regional { background: #ffd166; height: 3px; } .sw-road-zila { background: #f4f1e8; height: 2px; }
+.sw-rail { height: 4px; background: repeating-linear-gradient(90deg, #f2f2f2 0 5px, #1b1b1b 5px 10px); }
+.sw-river { background: #7fd6ff; height: 3px; } .sw-waterway { background: #6cc4ef; height: 2px; }
+.sw-waterbody { background: rgba(92, 200, 255, .5); border: 1px solid #7fd6ff; }
+.sw-upazila { border: 1px dashed rgba(255, 255, 255, .8); background: none; }
+.lm-key { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 4px 0 0; }
+.lm-link { color: var(--text); text-align: left; }
+.road-tag { display: inline-block; padding: 0 6px; border-radius: 4px; font-size: .8rem; font-weight: 600; color: #111; background: #f4f1e8; margin: 1px 0; }
+.road-tag-national { background: #ff9a3c; } .road-tag-regional { background: #ffd166; }
+@media (max-width: 640px) {
+  .layers-control { top: 204px; }
+  .layers-panel fieldset { width: min(250px, calc(100vw - 80px)); }
+}

@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import {
   checkAdmin, checkGeo, checkStats, checkDivisionTotals, checkKnowledge,
   checkSources, collectSourceRefs, checkSite, countStatuses, selfIntersection,
+  checkUpazilaRegister, checkUpazilaTotals, checkLandmarkPlacement,
 } from '../scripts/validate.mjs';
 
 const fixture = (name) => fileURLToPath(new URL(`./fixtures/${name}`, import.meta.url));
@@ -100,7 +101,8 @@ test('divisions need exactly the 8 ids; rivers need id + name', () => {
   const divs = fc(admin.divisions.slice(1).map((d, i) => poly(d.id, square(i))));
   assert.ok(has(checkGeo(divs, 'divisions', admin).errors, /missing 1 divisions: div0/));
   const line = (id, name) => ({ type: 'Feature', properties: { id, name }, geometry: { type: 'LineString', coordinates: [[89, 23], [90, 23.5]] } });
-  assert.deepEqual(checkGeo(fc([line('padma', 'Padma')]), 'rivers', admin).errors, []);
+  assert.deepEqual(checkGeo({ ...fc([line('padma', 'Padma')]), source: 'osm' }, 'rivers', admin).errors, []);
+  assert.ok(has(checkGeo(fc([line('padma', 'Padma')]), 'rivers', admin).errors, /missing top-level "source"/));
   const bad = checkGeo(fc([line('padma', 'Padma'), line('padma', '')]), 'rivers', admin).errors;
   assert.ok(has(bad, /appears 2 times/) && has(bad, /missing properties.name/));
 });
@@ -179,4 +181,42 @@ test('site: broken link, wrong case, root-absolute, external script, bad anchor,
   assert.ok(has(errors, /anchor "#nowhere"/));
   assert.ok(has(errors, /js\/app.js.*nope.js/));
   assert.ok(has(errors, /README.md.*docs\/missing.md/));
+});
+
+test('upazila register: good passes; unknown district, duplicate id and empty district fail', () => {
+  const admin = makeAdmin();
+  const upazilas = admin.districts.map((d, i) => ({ id: `u${i}`, name: `U ${i}`, district: d.id, pcode: `BD${i}` }));
+  assert.deepEqual(checkUpazilaRegister({ source: 's', upazilas }, admin).errors, []);
+  const bad = checkUpazilaRegister({ source: 's', upazilas: [...upazilas.slice(1), { id: 'u1', name: 'x', district: 'nowhere' }] }, admin).errors;
+  assert.ok(has(bad, /duplicate upazila id "u1"/) && has(bad, /unknown district/) && has(bad, /"dist0" has no upazilas/));
+});
+
+test('upazila geometry must match the register; district totals vs upazilas warn when >2% off', () => {
+  const admin = { ...makeAdmin(), upazilas: [{ id: 'u0', name: 'U', district: 'dist0' }] };
+  assert.deepEqual(checkGeo(fc([poly('u0', square(0), { district: 'dist0' })]), 'upazilas', admin).errors, []);
+  const bad = checkGeo(fc([poly('u0', square(0), { district: 'dist1' }), poly('zz', square(1))]), 'upazilas', admin).errors;
+  assert.ok(has(bad, /≠ register "dist0"/) && has(bad, /"zz" is not a upazila id/));
+  const metric = (v) => ({ population: { label: 'P', value: v, unit: 'p', year: 2022, source: 's', status: 'verified' } });
+  assert.equal(checkUpazilaTotals({ dist0: metric(100) }, { u0: metric(101) }, admin).warnings.length, 0);
+  assert.equal(checkUpazilaTotals({ dist0: metric(100) }, { u0: metric(90) }, admin).warnings.length, 1);
+});
+
+test('landmarks: points need kind, district and source, and must lie inside their district', () => {
+  const admin = makeAdmin();
+  const pt = (id, coords, p = {}) => ({ type: 'Feature', properties: { id, name: id, kind: 'heritage', district: 'dist0', source: 's', ...p }, geometry: { type: 'Point', coordinates: coords } });
+  const inside = [88.02, 21.02];
+  assert.deepEqual(checkGeo({ ...fc([pt('a', inside)]), source: 's' }, 'landmarks', admin).errors, []);
+  const bad = checkGeo({ ...fc([pt('b', inside, { kind: 'castle', district: 'x' })]), source: 's' }, 'landmarks', admin).errors;
+  assert.ok(has(bad, /kind "castle"/) && has(bad, /unknown district/));
+  const knowledge = { dist0: { landmarks: [{ name: 'a' }] } };
+  const placed = checkLandmarkPlacement(fc([pt('a', inside), pt('far', [92, 26])]), districtsFc(admin), knowledge);
+  assert.ok(has(placed.errors, /"far" lies outside/) && !has(placed.errors, /"a"/));
+  assert.ok(has(placed.warnings, /"far" has no matching entry/));
+});
+
+test('roads need a known class', () => {
+  const admin = makeAdmin();
+  const road = (cls) => ({ type: 'Feature', properties: { id: 'n1', name: 'N1', class: cls }, geometry: { type: 'LineString', coordinates: [[89, 23], [90, 23.5]] } });
+  assert.deepEqual(checkGeo({ ...fc([road('national')]), source: 's' }, 'roads', admin).errors, []);
+  assert.ok(has(checkGeo({ ...fc([road('motorway')]), source: 's' }, 'roads', admin).errors, /class "motorway"/));
 });

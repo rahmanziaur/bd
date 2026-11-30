@@ -36,13 +36,15 @@ function table(data) {
     const k = knowledge.districts?.[d.id];
     const items = [...keys.map((key) => s[key]).filter(Boolean), ...allItems(k)];
     const pending = items.filter((i) => i.status !== 'verified').length;
-    return { d, s, facts: (k?.facts || []).length, verified: countVerified(k), items: items.length, pending,
+    const upazilas = (admin.upazilas ?? []).filter((u) => u.district === d.id).length;
+    return { d, s, upazilas, facts: (k?.facts || []).length, verified: countVerified(k), items: items.length, pending,
       search: [d.name, d.name_bn, ...(d.aliases || [])].join(' ').toLowerCase() };
   });
 
   const cols = [
     { key: 'name', label: 'District', get: (r) => r.d.name },
     { key: 'division', label: 'Division', get: (r) => divName[r.d.division] },
+    { key: 'upazilas', label: 'Upazilas', num: true, get: (r) => r.upazilas || null },
     ...keys.map((key) => ({ key, label: metricLabel(key, stats.districts), num: true, get: (r) => r.s[key]?.value ?? null })),
     { key: 'facts', label: 'Facts (verified)', num: true, get: (r) => r.verified },
     { key: 'status', label: 'Review status', num: true, get: (r) => r.pending },
@@ -58,6 +60,7 @@ function table(data) {
     if (c.key === 'name') return `<th scope="row"><a href="index.html#district=${esc(r.d.id)}">${esc(r.d.name)}</a> <span lang="bn">${esc(r.d.name_bn)}</span></th>`;
     if (c.key === 'division') return `<td>${esc(divName[r.d.division])}</td>`;
     if (c.key === 'facts') return `<td class="num">${r.verified} / ${r.facts}</td>`;
+    if (c.key === 'upazilas') return `<td class="num">${r.upazilas || '<span class="muted">—</span>'}</td>`;
     if (c.key === 'status') {
       return `<td>${!r.items ? '<span class="muted small">no data</span>'
         : r.pending ? `<span class="tag tag-warn">${r.pending} to review</span>` : '<span class="tag tag-ok">verified</span>'}</td>`;

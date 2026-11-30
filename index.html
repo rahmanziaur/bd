@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Bangladesh Civilisation — interactive map</title>
-  <meta name="description" content="An interactive, strategy-game-styled atlas of Bangladesh: 8 divisions, 64 districts, rivers, sourced statistics and facts.">
+  <meta name="description" content="An interactive, strategy-game-styled atlas of Bangladesh: 8 divisions, 64 districts, upazilas, roads, railways, rivers, landmarks, sourced statistics and facts.">
   <meta name="theme-color" content="#0b1622">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
@@ -30,11 +30,11 @@
   <main id="main" class="map-main">
     <h1 class="visually-hidden">Bangladesh Civilisation — interactive map of divisions and districts</h1>
     <div id="map-stage" class="map-stage">
-      <svg id="map" role="group" aria-label="Map of Bangladesh districts. Use Tab to move between districts and Enter to open one."></svg>
+      <svg id="map" role="group" aria-label="Map of Bangladesh districts. Use Tab to move between districts, upazilas and landmarks, and Enter to open one."></svg>
 
       <div class="search-box">
-        <label for="search" class="visually-hidden">Search divisions and districts (English or Bangla)</label>
-        <input id="search" type="search" placeholder="Search district or বিভাগ…" autocomplete="off" spellcheck="false"
+        <label for="search" class="visually-hidden">Search divisions, districts and upazilas (English or Bangla)</label>
+        <input id="search" type="search" placeholder="Search district, upazila or বিভাগ…" autocomplete="off" spellcheck="false"
                role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results">
         <ul id="search-results" role="listbox" aria-label="Search results" hidden></ul>
       </div>
@@ -45,6 +45,7 @@
         <button type="button" id="zoom-reset" class="icon-btn" aria-label="Reset view">⌂</button>
       </div>
 
+      <div id="layers" class="layers-control"></div>
       <section id="legend" class="legend" aria-label="Legend" aria-live="polite"></section>
       <div id="minimap" class="minimap" title="Overview — click to move the view"></div>
 
@@ -55,7 +56,7 @@
     <div class="toolbar">
       <div id="lens-bar" class="lens-bar" role="group" aria-label="Map lens"></div>
       <p id="hover-readout" class="hover-readout" aria-live="off"></p>
-      <p class="map-credit">Boundaries: <a href="https://www.geoboundaries.org/">geoBoundaries</a> (BBS/OCHA, CC BY 3.0 IGO) · Rivers © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL) · <a href="about.html#sources">Sources</a></p>
+      <p class="map-credit">Boundaries: BBS via <a href="https://data.humdata.org/dataset/cod-ab-bgd">OCHA</a> (CC BY-IGO) · Roads, railways, rivers, water © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL) · Landmark locations: <a href="https://www.wikidata.org/">Wikidata</a> (CC0) · <a href="about.html#sources">Sources</a></p>
     </div>
   </main>
 

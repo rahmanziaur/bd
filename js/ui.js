@@ -1,3 +1,5 @@
+import { pointInGeometry, touchesPolygon, bboxOf } from './geo-util.js';
+import { GLYPH } from './map.js';
 // UI pieces shared by index.html (and partly atlas.html / about.html): formatting, source links,
 // stat bar, lenses + legend, info panel, search, minimap, toasts. No framework; HTML strings are escaped.
 
@@ -65,7 +67,7 @@ export function statusTag(status) {
 }
 
 const provenance = (item, sources) =>
-  `<span class="prov">${item?.derived ? '<span class="tag">derived</span>' : ''}${sourceLink(sources, item?.source)}${statusTag(item?.status)}</span>`;
+  `<span class="prov">${item?.derived ? '<span class="tag">derived</span>' : ''}${[item?.source].flat().map((id) => sourceLink(sources, id)).join(' ')}${statusTag(item?.status)}</span>`;
 
 // ---- generic bits ----
 export function showMessage(container, title, detail) {
@@ -151,7 +153,7 @@ function metricsHtml(rec, sources) {
       <dd><span class="metric-value">${esc(formatValue(m, false))}</span>${m.year ? ` <span class="year">${esc(m.year)}</span>` : ''} ${provenance(m, sources)}</dd></div>`).join('')}</dl>`;
 }
 
-function knowledgeHtml(k, sources) {
+function knowledgeHtml(k, sources, located = new Map()) {
   if (!k) return '<p class="muted">No sourced facts yet.</p>';
   let html = '';
   if (k.summary?.text) html += `<p class="summary">${esc(k.summary.text)} ${provenance(k.summary, sources)}</p>`;
@@ -162,13 +164,14 @@ function knowledgeHtml(k, sources) {
     if (list.length) html += `<h3>${esc(prettyKey(c))}</h3><ul class="facts">${list.map((f) => `<li>${esc(f.text)} ${provenance(f, sources)}</li>`).join('')}</ul>`;
   }
   if (k.landmarks?.length) {
-    html += `<h3>Landmarks</h3><ul class="facts">${k.landmarks.map((l) => `<li><strong>${esc(l.name)}</strong>${l.text ? ` — ${esc(l.text)}` : ''} ${provenance(l, sources)}</li>`).join('')}</ul>`;
+    html += `<h3>Landmarks</h3><ul class="facts">${k.landmarks.map((l) => `<li>${located.has(l.name) ? `<button type="button" class="linkish lm-link" data-landmark="${esc(located.get(l.name))}" title="Show on map"><strong>${esc(l.name)}</strong> <span aria-hidden="true">⌖</span></button>` : `<strong>${esc(l.name)}</strong>`}${l.text ? ` — ${esc(l.text)}` : ''} ${provenance(l, sources)}</li>`).join('')}</ul>`;
   }
   return html || '<p class="muted">No sourced facts yet.</p>';
 }
 
 /** sel = { type: 'district' | 'division', id }. onSelect(sel) is called for in-panel navigation. */
 export function renderPanel(panel, sel, data, { onSelect, onClose } = {}) {
+  if (sel.type === 'upazila' || sel.type === 'landmark') return renderDetailPanel(panel, sel, data, { onSelect, onClose });
   const { admin, stats, knowledge, sources } = data;
   const isDiv = sel.type === 'division';
   const rec = (isDiv ? admin.divisions : admin.districts).find((x) => x.id === sel.id);
@@ -177,6 +180,10 @@ export function renderPanel(panel, sel, data, { onSelect, onClose } = {}) {
   const sub = isDiv
     ? `Division · ${admin.districts.filter((d) => d.division === rec.id).length} districts`
     : `District · <button type="button" class="linkish" data-division="${esc(division?.id)}">${esc(division?.name)} Division</button>`;
+  const upzList = isDiv ? [] : (admin.upazilas ?? []).filter((u) => u.district === rec.id);
+  const upazilas = upzList.length ? `<h3>Upazilas (${upzList.length})</h3><ul class="chips">${upzList.map((u) =>
+    `<li><button type="button" class="chip" data-upazila="${esc(u.id)}">${esc(u.name)}</button></li>`).join('')}</ul>` : '';
+  const located = new Map((data.layers?.landmarks?.features ?? []).filter((f) => !isDiv && f.properties.district === rec.id).map((f) => [f.properties.name, f.properties.id]));
   const districts = isDiv
     ? `<h3>Districts</h3><ul class="chips">${admin.districts.filter((d) => d.division === rec.id).map((d) =>
         `<li><button type="button" class="chip" data-district="${esc(d.id)}">${esc(d.name)}</button></li>`).join('')}</ul>` : '';
@@ -192,17 +199,132 @@ export function renderPanel(panel, sel, data, { onSelect, onClose } = {}) {
     <div class="panel-body">
       <h3>Statistics</h3>
       ${metricsHtml((isDiv ? stats.divisions : stats.districts)?.[rec.id], sources)}
-      ${knowledgeHtml((isDiv ? knowledge.divisions : knowledge.districts)?.[rec.id], sources)}
+      ${upazilas}
+      ${knowledgeHtml((isDiv ? knowledge.divisions : knowledge.districts)?.[rec.id], sources, located)}
       ${districts}
     </div>`;
+  wirePanel(panel, { onSelect, onClose });
+}
+
+function wirePanel(panel, { onSelect, onClose }) {
   panel.hidden = false;
   panel.querySelector('.panel-close').onclick = () => onClose?.();
   panel.onclick = (e) => {
-    const d = e.target.closest('[data-district]'), v = e.target.closest('[data-division]');
-    if (d) onSelect?.({ type: 'district', id: d.dataset.district });
-    else if (v) onSelect?.({ type: 'division', id: v.dataset.division });
+    const t = e.target.closest('[data-district], [data-division], [data-upazila], [data-landmark]');
+    if (!t) return;
+    const type = ['district', 'division', 'upazila', 'landmark'].find((k) => k in t.dataset);
+    onSelect?.({ type, id: t.dataset[type] });
   };
   panel.querySelector('#panel-title').focus({ preventScroll: true });
+}
+
+const KIND_LABEL = { heritage: 'Heritage site', religious: 'Place of worship', museum: 'Museum', nature: 'Natural site', landmark: 'Landmark' };
+const ROAD_ORDER = { national: 0, regional: 1, zila: 2 };
+const linkCache = new Map();
+
+/** What the map shows inside one upazila polygon (computed from the drawn geometry, cached). */
+export function upazilaContents(id, layers) {
+  if (linkCache.has(id)) return linkCache.get(id);
+  const poly = layers?.upazilas?.features.find((f) => f.properties.id === id)?.geometry;
+  if (!poly) return null;
+  const box = bboxOf(poly);
+  const hits = (fc) => (fc?.features ?? []).filter((f) => touchesPolygon(f.geometry, poly, box)).map((f) => f.properties);
+  const out = {
+    roads: hits(layers.roads).filter((p) => p.ref).sort((a, b) => ROAD_ORDER[a.class] - ROAD_ORDER[b.class] || a.ref.localeCompare(b.ref, 'en', { numeric: true })),
+    railway: hits(layers.railways).length > 0,
+    rivers: [...hits(layers.rivers), ...hits(layers.waterways)],
+    water: hits(layers.waterbodies),
+    landmarks: (layers.landmarks?.features ?? []).filter((f) => pointInGeometry(f.geometry.coordinates, poly)).map((f) => f.properties),
+  };
+  linkCache.set(id, out);
+  return out;
+}
+
+const nameBn = (p) => (p.name_bn ? ` <span lang="bn" class="bn">${esc(p.name_bn)}</span>` : '');
+
+function renderDetailPanel(panel, sel, data, opts) {
+  const { admin, stats, knowledge, sources, layers } = data;
+  const geoSrc = (fc) => (fc?.source ? sourceLink(sources, fc.source) : '');
+  let rec, district, title, sub, body = '';
+  if (sel.type === 'upazila') {
+    rec = admin.upazilas?.find((u) => u.id === sel.id);
+    if (!rec) return;
+    district = admin.districts.find((d) => d.id === rec.district);
+    title = esc(rec.name);
+    sub = `Upazila · <button type="button" class="linkish" data-district="${esc(district?.id)}">${esc(district?.name)} District</button>`;
+    body += `<h3>Statistics</h3>${metricsHtml(stats.upazilas?.[rec.id], sources)}`;
+    const c = upazilaContents(rec.id, layers);
+    if (!c) body += '<p class="muted">Map layers are still loading…</p>';
+    else {
+      const list = (items, fn) => `<ul class="facts">${items.map((x) => `<li>${fn(x)}</li>`).join('')}</ul>`;
+      body += `<h3>On the map</h3>`;
+      body += c.roads.length ? `<p><strong>Highways and main roads:</strong> ${c.roads.map((r) => `<span class="road-tag road-tag-${esc(r.class)}" title="${esc(r.class)} road${r.label ? ': ' + esc(r.label) : ''}">${esc(r.ref)}</span>`).join(' ')} ${geoSrc(layers.roads)}</p>` : '<p class="muted">No numbered national, regional or zila road mapped here.</p>';
+      body += `<p><strong>Railway:</strong> ${c.railway ? 'yes, a line passes through' : 'none mapped'} ${geoSrc(layers.railways)}</p>`;
+      if (c.rivers.length) body += `<p><strong>Rivers:</strong> ${c.rivers.map((r) => esc(r.name) + (r.name_bn ? ` (<span lang="bn">${esc(r.name_bn)}</span>)` : '')).join(', ')} ${geoSrc(layers.waterways)}</p>`;
+      if (c.water.length) body += `<p><strong>Water bodies:</strong> ${c.water.map((w) => esc(w.name)).join(', ')} ${geoSrc(layers.waterbodies)}</p>`;
+      if (c.landmarks.length) body += `<p><strong>Landmarks:</strong></p>${list(c.landmarks, (l) => `<button type="button" class="linkish" data-landmark="${esc(l.id)}">${esc(GLYPH[l.kind] ?? '')} ${esc(l.name)}</button>`)}`;
+      body += '<p class="muted small">Worked out from the simplified map lines, so very short crossings near a border may be listed or missed.</p>';
+    }
+    body += `<p class="muted small">Boundary ${geoSrc(layers?.upazilas)} · P-code ${esc(rec.pcode)}</p>`;
+  } else {
+    const f = layers?.landmarks?.features.find((x) => x.properties.id === sel.id);
+    if (!f) return;
+    rec = f.properties;
+    district = admin.districts.find((d) => d.id === rec.district);
+    const up = layers.upazilas?.features.find((u) => u.properties.district === rec.district && pointInGeometry(f.geometry.coordinates, u.geometry))?.properties;
+    title = `${esc(GLYPH[rec.kind] ?? '')} ${esc(rec.name)}${nameBn(rec)}`;
+    sub = `${esc(KIND_LABEL[rec.kind] ?? 'Landmark')} · ${up ? `<button type="button" class="linkish" data-upazila="${esc(up.id)}">${esc(up.name)}</button>, ` : ''}<button type="button" class="linkish" data-district="${esc(district?.id)}">${esc(district?.name)} District</button>`;
+    const k = knowledge.districts?.[rec.district]?.landmarks?.find((l) => l.name === rec.name);
+    if (k?.text) body += `<p class="summary">${esc(k.text)} ${provenance(k, sources)}</p>`;
+    const [lon, lat] = f.geometry.coordinates;
+    body += `<p class="muted small">Location ${lat.toFixed(4)}° N, ${lon.toFixed(4)}° E from <a href="https://www.wikidata.org/wiki/${esc(rec.wikidata)}" target="_blank" rel="noopener">Wikidata ${esc(rec.wikidata)}</a> ${sourceLink(sources, rec.source)}</p>`;
+  }
+  const division = admin.divisions.find((d) => d.id === district?.division);
+  panel.innerHTML = `
+    <div class="panel-head div-accent-${esc(division?.id)}">
+      <div>
+        <h2 id="panel-title" tabindex="-1">${title}</h2>
+        <p class="panel-sub">${sub}</p>
+      </div>
+      <button type="button" class="icon-btn panel-close" aria-label="Close panel">×</button>
+    </div>
+    <div class="panel-body">${body}</div>`;
+  wirePanel(panel, opts);
+}
+
+// ---- layers control ----
+export const LAYERS = [
+  ['landmarks', 'Landmarks', 'lm', true],
+  ['roads-national', 'National highways (N)', 'road-national', true],
+  ['roads-regional', 'Regional roads (R)', 'road-regional', true],
+  ['roads-zila', 'Zila roads (Z, when zoomed in)', 'road-zila', true],
+  ['rail', 'Railways', 'rail', true],
+  ['rivers', 'Major rivers', 'river', true],
+  ['waterways', 'Other rivers (when zoomed in)', 'waterway', true],
+  ['water', 'Lakes, haors and wetlands', 'waterbody', true],
+  ['upazilas', 'All upazila borders', 'upazila', false],
+];
+const LAYER_KEY = 'bdciv.layers.v1';
+
+export function setupLayers(container, map) {
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem(LAYER_KEY)) || {}; } catch { /* storage unavailable */ }
+  const state = Object.fromEntries(LAYERS.map(([id, , , def]) => [id, saved[id] ?? def]));
+  container.innerHTML = `<details class="layers-panel">
+    <summary class="icon-btn layers-btn" aria-label="Map layers" title="Map layers">☰</summary>
+    <fieldset><legend>Map layers</legend>
+    ${LAYERS.map(([id, label, sw]) => `<label><input type="checkbox" data-layer="${id}"${state[id] ? ' checked' : ''}> <span class="swatch sw-${sw}" aria-hidden="true">${sw === 'lm' ? '♜' : ''}</span> ${esc(label)}</label>`).join('')}
+    <p class="muted small lm-key" aria-label="Landmark symbols">${Object.entries(KIND_LABEL).map(([k, v]) => `<span><span aria-hidden="true">${GLYPH[k]}</span> ${esc(v)}</span>`).join(' ')}</p>
+    </fieldset></details>`;
+  const apply = () => { for (const [id, on] of Object.entries(state)) map.setLayer(id, on); };
+  container.addEventListener('change', (e) => {
+    const id = e.target.dataset.layer;
+    if (!id) return;
+    state[id] = e.target.checked;
+    apply();
+    try { localStorage.setItem(LAYER_KEY, JSON.stringify(state)); } catch { /* storage unavailable */ }
+  });
+  apply();
 }
 
 // ---- search (ARIA combobox) ----
@@ -210,9 +332,11 @@ const norm = (s) => String(s ?? '').toLowerCase().normalize('NFKD').replace(/[̀
 
 export function buildSearchIndex(admin) {
   const divName = Object.fromEntries(admin.divisions.map((d) => [d.id, d.name]));
+  const distName = Object.fromEntries(admin.districts.map((d) => [d.id, d.name]));
   return [
     ...admin.divisions.map((d) => ({ type: 'division', id: d.id, name: d.name, name_bn: d.name_bn, aliases: d.aliases || [], hint: 'Division' })),
     ...admin.districts.map((d) => ({ type: 'district', id: d.id, name: d.name, name_bn: d.name_bn, aliases: d.aliases || [], hint: `${divName[d.division]} Division` })),
+    ...(admin.upazilas ?? []).map((u) => ({ type: 'upazila', id: u.id, name: u.name, aliases: [], hint: `Upazila · ${distName[u.district]}` })),
   ];
 }
 
