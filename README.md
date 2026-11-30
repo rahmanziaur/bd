@@ -1,4 +1,4 @@
-# Bangladesh Civilisation
+# DeshDarpan - দেশদর্পণ
 
 An interactive, strategy-game-styled atlas of Bangladesh: explore 8 divisions and 64 districts on a map,
 switch data lenses (population, density, literacy, area …), read sourced facts, and play challenges to

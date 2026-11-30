@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Data + site validation for Bangladesh Civilisation. Zero dependencies, Node 20+.
+// Data + site validation for DeshDarpan. Zero dependencies, Node 20+.
 // Usage: node scripts/validate.mjs [repoRoot]   Exit code 1 on any error; warnings never fail.
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, dirname, resolve, posix } from 'node:path';

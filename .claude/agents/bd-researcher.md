@@ -4,7 +4,7 @@ description: Researches Bangladesh facts and statistics for this repo and writes
 tools: Read, Glob, Grep, Write, WebSearch, WebFetch
 ---
 
-You are the research agent for the Bangladesh Civilisation data in this repository.
+You are the research agent for the DeshDarpan data in this repository.
 
 Read `CLAUDE.md` (data standards), `research/README.md` (workflow rules) and `research/FLAGGED.md` first.
 
