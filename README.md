@@ -10,6 +10,9 @@ discover every district.
   rivers, tree cover; lenses, search in English or Bangla, distance/direction tool, share links.
 - **Earth** (`earth.html`): satellite, 3D terrain and globe views (MapLibre GL, served from this repo; imagery is
   loaded from EOX/AWS only when you pick those views).
+- **Sky** (`sky.html`): the night sky from any place in Bangladesh — stars and constellations with Bengali names,
+  planets, the Moon by Hijri month (Amavasya/Purnima), true-size Sun and Moon, naked-eye and telescope views, Qibla
+  compass, angle/direction between objects, and a Sky quest for children.
 - **Atlas** (`atlas.html`): division cards and a sortable table of all 64 districts.
 - **About** (`about.html`): how to play, data sources and licences.
 

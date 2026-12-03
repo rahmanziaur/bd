@@ -27,6 +27,9 @@ Status of the data at the last validation: **2681 verified · 3 unverified · 9 
 | Tree cover and built-up overlays; tree / built-up % per division, district, upazila | `data/geo/treecover.png`, `builtup.png`, `data/stats/*.json` | [ESA WorldCover 2021 v200](https://esa-worldcover.org/en) | CC BY 4.0 | 2021 |
 | Satellite imagery (Earth view only, loaded on request) | not stored | [Sentinel-2 cloudless 2016](https://s2maps.eu) by EOX | CC BY 4.0 | 2016 |
 | Elevation (3D terrain only, loaded on request) | not stored | [AWS Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) (SRTM, GMTED2010, ETOPO1) | open data, attribution | — |
+| Stars (8,404 to mag 6.5) | `data/sky/stars.json` | [Yale Bright Star Catalogue, 5th ed.](https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=V/50) via VizieR | Public domain | 1991 (J2000) |
+| Constellation lines and names, IAU star names | `data/sky/constellations.json`, `stars.json` | [d3-celestial](https://github.com/ofrohn/d3-celestial) (Olaf Frohn) | BSD-3-Clause | 2015 |
+| Bengali names of stars, constellations, planets, Hijri months | `data/sky/*.json` | Wikidata labels / Bengali Wikipedia titles | CC0 / CC BY-SA 4.0 | 2026-12-03 |
 | Landmark locations (78 of 145 landmarks) | `data/geo/landmarks.geojson` | [Wikidata](https://www.wikidata.org/) coordinates (P625) | CC0 1.0 | 2026-11-30 |
 | District/division population, households, urban share, literacy | `data/stats/districts.json`, `divisions.json` | BBS Population and Housing Census 2022, National Report Vol. I (final, Nov 2023), Tables 01, P02, P14 | BBS official statistics, free use with attribution | Census night 2022-06-14/15 |
 | District areas | `data/stats/districts.json` | BBS Statistical Yearbook Bangladesh 2022, Table 2.02 | as above | 2011 (area basis) |
@@ -77,6 +80,17 @@ Status of the data at the last validation: **2681 verified · 3 unverified · 9 
 ### Earth view imagery
 - Satellite tiles are a 2016 cloud-free mosaic and do not show newer construction or river changes. Terrain
   heights are exaggerated ×1.8. Both are fetched from third-party servers only when the visitor chooses those views.
+
+### Night sky
+- Positions are computed in the browser: Sun and Moon from Meeus, *Astronomical Algorithms* (Moon ≈ 0.05°), planets
+  from JPL's approximate Keplerian elements (≈ 0.1°), with precession, refraction and lunar parallax. Tested against
+  Meeus's worked examples and published new/full-moon times (within 15 minutes).
+- Hijri months are **predicted**: day 1 follows the first evening when the crescent is at least 5° high and 10° from
+  the Sun at sunset at the chosen place. This matched Bangladesh's announced starts of Ramadan, Shawwal and Dhu
+  al-Hijjah 1446 within a day, but the official date is set by the National Moon Sighting Committee.
+- Bengali names exist on Wikidata for only 16 of 173 named stars (84 of 89 constellations); others are shown in
+  English only rather than invented. The catalogue stops at magnitude 6.5, so the telescope view shows no fainter stars.
+- Qibla is the great-circle bearing to the Kaaba (21.4225° N, 39.8262° E) from the chosen point.
 
 ### Landmarks
 - Only landmarks already in `data/knowledge/districts.json` are placed. A Wikidata coordinate is used only when it

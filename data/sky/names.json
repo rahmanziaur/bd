@@ -1,0 +1,123 @@
+{
+ "source": "wikidata-sky-names",
+ "bodies": {
+  "sun": {
+   "en": "Sun",
+   "bn": "সূর্য",
+   "wikidata": "Q525"
+  },
+  "moon": {
+   "en": "Moon",
+   "bn": "চাঁদ",
+   "wikidata": "Q405"
+  },
+  "mercury": {
+   "en": "Mercury",
+   "bn": "বুধ গ্রহ",
+   "wikidata": "Q308"
+  },
+  "venus": {
+   "en": "Venus",
+   "bn": "শুক্র গ্রহ",
+   "wikidata": "Q313"
+  },
+  "mars": {
+   "en": "Mars",
+   "bn": "মঙ্গল গ্রহ",
+   "wikidata": "Q111"
+  },
+  "jupiter": {
+   "en": "Jupiter",
+   "bn": "বৃহস্পতি গ্রহ",
+   "wikidata": "Q319"
+  },
+  "saturn": {
+   "en": "Saturn",
+   "bn": "শনি গ্রহ",
+   "wikidata": "Q193"
+  },
+  "uranus": {
+   "en": "Uranus",
+   "bn": "ইউরেনাস গ্রহ",
+   "wikidata": "Q324"
+  },
+  "neptune": {
+   "en": "Neptune",
+   "bn": "নেপচুন গ্রহ",
+   "wikidata": "Q332"
+  }
+ },
+ "months": [
+  {
+   "n": 1,
+   "en": "Muharram",
+   "bn": "মুহররম",
+   "wikidata": "Q1952053"
+  },
+  {
+   "n": 2,
+   "en": "Safar",
+   "bn": "সফর",
+   "wikidata": "Q489557"
+  },
+  {
+   "n": 3,
+   "en": "Rabi' al-Awwal",
+   "bn": "রবিউল আউয়াল",
+   "wikidata": "Q474167"
+  },
+  {
+   "n": 4,
+   "en": "Rabi' al-Thani",
+   "bn": "রবিউস সানি",
+   "wikidata": "Q273815"
+  },
+  {
+   "n": 5,
+   "en": "Jumada al-Awwal",
+   "bn": "জমাদিউল আউয়াল",
+   "wikidata": "Q852002"
+  },
+  {
+   "n": 6,
+   "en": "Jumada al-Thani",
+   "bn": "জমাদিউস সানি",
+   "wikidata": "Q822218"
+  },
+  {
+   "n": 7,
+   "en": "Rajab",
+   "bn": "রজব",
+   "wikidata": "Q194210"
+  },
+  {
+   "n": 8,
+   "en": "Sha'ban",
+   "wikidata": "Q220914"
+  },
+  {
+   "n": 9,
+   "en": "Ramadan",
+   "bn": "রমজান",
+   "wikidata": "Q8867089"
+  },
+  {
+   "n": 10,
+   "en": "Shawwal",
+   "bn": "শাওয়াল",
+   "wikidata": "Q685440"
+  },
+  {
+   "n": 11,
+   "en": "Dhu al-Qa'dah",
+   "bn": "জ্বিলকদ",
+   "wikidata": "Q150853"
+  },
+  {
+   "n": 12,
+   "en": "Dhu al-Hijjah",
+   "bn": "জ্বিলহজ্জ",
+   "wikidata": "Q186022"
+  }
+ ]
+}

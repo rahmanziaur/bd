@@ -341,7 +341,7 @@ function cityHtml(rec, f, data, geoSrc) {
     html += '<p class="muted small">GHSL urban centres are contiguous 1 km cells with at least 1,500 people per km²; population is a satellite-based model, not a census count.</p>';
   }
   const [lon, lat] = f.geometry.coordinates;
-  html += `<p class="muted small">Headquarters point ${lat.toFixed(4)}° N, ${lon.toFixed(4)}° E ${geoSrc(layers.cities)}</p>`;
+  html += `<p class="muted small">Headquarters point ${lat.toFixed(4)}° N, ${lon.toFixed(4)}° E ${geoSrc(layers.cities)} · <a href="sky.html#at=${lon},${lat}">Night sky from here</a></p>`;
   return html;
 }
 

@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import {
   checkAdmin, checkGeo, checkStats, checkDivisionTotals, checkKnowledge,
   checkSources, collectSourceRefs, checkSite, countStatuses, selfIntersection,
-  checkUpazilaRegister, checkUpazilaTotals, checkLandmarkPlacement, checkCities, checkUnions, checkLandcover,
+  checkUpazilaRegister, checkUpazilaTotals, checkLandmarkPlacement, checkCities, checkUnions, checkLandcover, checkSky,
 } from '../scripts/validate.mjs';
 
 const fixture = (name) => fileURLToPath(new URL(`./fixtures/${name}`, import.meta.url));
@@ -248,4 +248,14 @@ test('land cover: bounds and overlay images are checked', () => {
   assert.deepEqual(checkLandcover(lc, () => true).errors, []);
   const errs = checkLandcover({ ...lc, bounds: [92, 20, 88, 26] }, (rel) => rel.endsWith('t.png')).errors;
   assert.ok(has(errs, /bounds must be/) && has(errs, /builtup image/));
+});
+
+test('night sky: catalogue size, sorted rows, names resolve, 88 constellations, 12 months', () => {
+  const rows = Array.from({ length: 5000 }, (_, i) => [i % 360, 0, i / 1000, 0.5, i + 1]);
+  const stars = { stars: rows, names: { list: [{ hr: 1, en: 'A', bn: 'আ' }] } };
+  const cons = { constellations: Array.from({ length: 88 }, (_, i) => ({ id: `c${i}`, en: `C${i}`, label: [10, 10], lines: [[[1, 1], [2, 2]]] })) };
+  const names = { months: Array.from({ length: 12 }, (_, i) => ({ n: i + 1, en: `M${i}` })), bodies: Object.fromEntries(['sun', 'moon', 'mercury', 'venus', 'mars', 'jupiter', 'saturn'].map((k) => [k, { en: k }])) };
+  assert.deepEqual(checkSky(stars, cons, names).errors, []);
+  const bad = checkSky({ stars: rows.slice(0, 10).reverse(), names: { list: [{ hr: 99999, en: 'X', bn: 'HR 1' }] } }, { constellations: [] }, { months: [], bodies: {} }).errors;
+  assert.ok(has(bad, /≥ 5,000/) && has(bad, /sorted brightest first/) && has(bad, /HR 99999/) && has(bad, /plain Bengali/) && has(bad, /88 IAU/) && has(bad, /12 Hijri months/));
 });

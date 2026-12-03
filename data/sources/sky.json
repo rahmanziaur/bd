@@ -1,0 +1,32 @@
+{
+  "bsc5-vizier": {
+    "title": "Yale Bright Star Catalogue, 5th revised ed. (Hoffleit & Warren 1991), VizieR V/50",
+    "publisher": "Yale University Observatory; distributed by CDS Strasbourg (VizieR, CfA mirror)",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/VizieR?-source=V/50",
+    "licence": "Public domain (NASA/ADC catalogue); cite Hoffleit & Warren 1991",
+    "reference_date": "1991",
+    "accessed": "2026-12-03",
+    "covers": ["data/sky/stars.json"],
+    "notes": "9,110 entries; the 8,404 with a V magnitude of 6.5 or brighter and a position are kept (J2000 RA/Dec, V, B−V, HR number). The naked eye sees about mag 6 under a dark village sky and far less in cities. Positions are precessed to the date in the browser; proper motion over 2000→today (well under 1′ for almost all of these stars) is ignored."
+  },
+  "d3-celestial": {
+    "title": "d3-celestial data: constellation lines, names and IAU star names",
+    "publisher": "Olaf Frohn (d3-celestial, GitHub ofrohn/d3-celestial)",
+    "url": "https://github.com/ofrohn/d3-celestial",
+    "licence": "BSD 3-Clause (Copyright (c) 2015, Olaf Frohn)",
+    "reference_date": "2015",
+    "accessed": "2026-12-03",
+    "covers": ["data/sky/constellations.json", "data/sky/stars.json (names)"],
+    "notes": "Constellation stick figures follow the common modern (IAU/Sky & Telescope style) lines; label points and IAU constellation names from constellations.json; proper star names (IAU Working Group on Star Names) from starnames.json, matched to the Bright Star Catalogue by HD number. Constellation lines are J2000 and shown unprecessed (shift ≈ 0.3°, invisible at naked-eye scale)."
+  },
+  "wikidata-sky-names": {
+    "title": "Wikidata — Bengali (bn) labels and Bengali Wikipedia titles for stars, constellations, Sun, Moon, planets and Islamic months",
+    "publisher": "Wikidata and Wikipedia contributors (Wikimedia Foundation)",
+    "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+    "licence": "Wikidata labels CC0 1.0; Wikipedia titles CC BY-SA 4.0",
+    "reference_date": "2026-12-03",
+    "accessed": "2026-12-03",
+    "covers": ["data/sky/stars.json (bn names)", "data/sky/constellations.json (bn names)", "data/sky/names.json"],
+    "notes": "Built by scripts/build-sky.mjs. A Bengali name is used only when the label or article title is made of Bengali letters alone (auto-transliterated catalogue codes are rejected) and belongs to the same object; star systems are used only when their English name equals the star's. Coverage: 84 of 89 constellations, 16 of 173 named stars, all of Sun, Moon and planets, 11 of 12 months. Missing names are left out rather than invented."
+  }
+}

@@ -39,7 +39,7 @@ jobs:
       - name: Assemble public files into _site (dev-only files are not published)
         run: |
           mkdir _site
-          for p in index.html earth.html atlas.html about.html css js data assets vendor .nojekyll; do
+          for p in index.html earth.html sky.html atlas.html about.html css js data assets vendor .nojekyll; do
             if [ -e "$p" ]; then cp -R "$p" _site/; else echo "::warning::$p not found, not published"; fi
           done
           test -f _site/index.html && test -f _site/vendor/maplibre-gl/maplibre-gl.js || { echo "::error::index.html or the vendored map engine is missing"; exit 1; }

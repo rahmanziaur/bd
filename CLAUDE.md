@@ -2,7 +2,8 @@
 
 An interactive, game-like atlas of Bangladesh: 8 divisions, 64 districts, 507 upazilas, 5,160 unions, cities and
 urban areas, roads, railways, rivers, water bodies, tree cover, landmarks and sourced facts, explored as a
-strategy-style 2D map and an Earth view (satellite, 3D terrain, globe). Static site for GitHub Pages. No backend,
+strategy-style 2D map, an Earth view (satellite, 3D terrain, globe) and a Night-sky view (stars, constellations,
+planets, Moon by Hijri month, Qibla). Static site for GitHub Pages. No backend,
 no build step, no AI APIs, no paid services.
 
 **Third-party requests — the one exception.** Everything is served from this repository. The only runtime
@@ -16,11 +17,13 @@ the 2D map, the Atlas or About, or to the Earth view's default Map mode.
 ```
 index.html            Map game: stat bar, SVG map, lenses, panels, measure/share tools, game HUD
 earth.html            Earth view: MapLibre GL (vendored) with Map / Satellite / 3D terrain / Globe modes
+sky.html              Night sky from any place in Bangladesh: canvas planetarium, Hijri month, Qibla, Sky quest
 atlas.html            Dashboard: sortable tables and division summaries
 about.html            About, credits, licences (links to DATA_SOURCES.md content)
 css/style.css         Site styles; CSS custom properties for theme; mobile-first
 css/game.css          Game HUD/challenge styles (uses the same custom properties)
 css/earth.css         Earth view controls, HTML labels and markers
+css/sky.css           Night-sky controls and sheets
 js/data.js            loadAll(): fetches core JSON, merges source registries; loadLayers(): map detail layers
 js/map.js             createMap(): SVG renderer (own projection, pan/zoom, no libraries)
 js/ui.js              Stat bar, lenses, legend, layers control, info panels (division → union, city, landmark),
@@ -29,6 +32,9 @@ js/geo-util.js        Pure lon/lat helpers (point-in-polygon, line-crosses-polyg
 js/app.js             Entry point for index.html: wires data + map + ui + game
 js/earth.js           Entry point for earth.html: MapLibre style built from the same data files; reuses ui.js panels
 js/atlas.js           Entry point for atlas.html
+js/astro.js           Pure astronomy (no DOM): sidereal time, precession, Sun/Moon (Meeus), planets (JPL elements),
+                      refraction, parallax, new/full moon, Hijri month by crescent visibility, Kaaba position
+js/sky.js             Entry point for sky.html: stereographic canvas renderer, controls, challenges
 js/game-core.js       Pure game logic (no DOM): state, scoring, challenges, achievements
 js/game-ui.js         initGame(): DOM for the game HUD and challenges; uses game-core
 data/admin.json       Canonical register: divisions + districts (ids, names, Bangla names, parent)
@@ -38,6 +44,7 @@ data/geo/*.geojson    country, divisions, districts, upazilas, rivers, waterways
 data/geo/unions/      one GeoJSON per district (<district>.geojson) + index.json for search; loaded on demand
 data/geo/*.png        treecover.png, builtup.png overlays; bounds and legend in landcover.json
 data/geo/basemaps.json  the opt-in third-party tile services used by the Earth view
+data/sky/             stars.json (Bright Star Catalogue to mag 6.5 + names), constellations.json, names.json
 vendor/maplibre-gl/   MapLibre GL JS 5.24.1 (BSD-3-Clause), checked against the npm tarball; do not edit
 data/stats/*.json     Statistics with per-value source references
 data/knowledge/*.json Sourced facts per division / district
@@ -143,6 +150,7 @@ python -m venv .cache/venv && .cache/venv/Scripts/pip install -r scripts/require
 node scripts/build-unions.mjs                      # unions per district + search index
 node scripts/build-places.mjs                      # cities/towns, pourashavas, cleans urban centres
 node scripts/build-landmarks.mjs                   # landmark points from Wikidata
+node scripts/build-sky.mjs                         # stars, constellation lines, Bengali sky names (independent of the rest)
 ```
 
 `build-geo` merges into `stats/upazilas.json` (keeps the land-cover metrics); `build-landcover.py` rewrites only
@@ -153,7 +161,7 @@ its own metric keys in the stats files.
 Before every commit that touches data or code: `npm run validate && npm test` must pass.
 `validate` checks: 8 divisions, 64 districts, district→division links, the upazila register, union files and
 index, 8 divisional + 64 district headquarters, GeoJSON validity and id coverage for every layer, landmark and
-land-cover placement, duplicates/missing records, every source reference resolves, internal links and
+land-cover placement, night-sky catalogue/lines/names, duplicates/missing records, every source reference resolves, internal links and
 referenced assets exist (including earth.html and the vendored map engine). CI runs the same on every push and PR; Pages deploys only if it passes.
 
 ## Research workflow

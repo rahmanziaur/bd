@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Night sky — DeshDarpan দেশদর্পণ</title>
+  <meta name="description" content="The night sky from anywhere in Bangladesh: stars, constellations, planets, the Moon by Hijri month, Qibla direction, naked-eye and telescope views, and sky challenges for children.">
+  <meta name="theme-color" content="#030812">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/sky.css">
+  <script type="module" src="js/sky.js"></script>
+</head>
+<body class="page-map page-sky">
+  <a class="skip-link" href="#objects-btn">Skip to sky controls</a>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/favicon.svg" alt="" width="28" height="28"> <span>DeshDarpan <span lang="bn">দেশদর্পণ</span></span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Map</a>
+      <a href="earth.html">Earth</a>
+      <a href="sky.html" aria-current="page">Sky</a>
+      <a href="atlas.html">Atlas</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main id="main" class="sky-main">
+    <h1 class="visually-hidden">DeshDarpan — the night sky from Bangladesh</h1>
+    <div id="sky-stage" class="sky-stage">
+      <canvas id="sky" class="sky-canvas" role="img" aria-label="Night sky"></canvas>
+
+      <div class="sky-top">
+        <button type="button" id="place-btn" class="pill" aria-haspopup="dialog" aria-controls="place-panel" title="Change place"><span aria-hidden="true">⌖</span> <span id="place-label">Dhaka</span></button>
+        <button type="button" id="date-btn" class="pill" aria-haspopup="dialog" aria-controls="date-panel" title="Hijri month and date"><span aria-hidden="true">☾</span> <span id="date-label">…</span></button>
+        <fieldset class="seg" id="mode">
+          <legend class="visually-hidden">View</legend>
+          <label title="Naked eye"><input type="radio" name="mode" value="eye" checked><span aria-hidden="true">👁</span><span class="visually-hidden">Naked eye</span></label>
+          <label title="Telescope"><input type="radio" name="mode" value="scope"><span aria-hidden="true">🔭</span><span class="visually-hidden">Telescope</span></label>
+        </fieldset>
+      </div>
+
+      <div class="sky-side" role="group" aria-label="Sky tools">
+        <button type="button" class="icon-btn" id="zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+        <button type="button" class="icon-btn" id="zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+        <button type="button" class="icon-btn" id="objects-btn" aria-label="What's in the sky" title="What's in the sky" aria-haspopup="dialog" aria-controls="objects-panel">☰</button>
+        <button type="button" class="icon-btn" id="measure-btn" aria-pressed="false" aria-label="Direction between two objects" title="Direction between two objects">∠</button>
+        <button type="button" class="icon-btn" id="quest-btn" aria-label="Sky quest for children" title="Sky quest" aria-haspopup="dialog" aria-controls="quest-panel">★</button>
+        <button type="button" class="icon-btn" id="cloud-btn" aria-pressed="true" aria-label="Clouds" title="Clouds">☁</button>
+        <button type="button" class="icon-btn" id="label-btn" aria-pressed="true" aria-label="Names and constellation lines" title="Names and lines">Aa</button>
+        <button type="button" class="icon-btn" id="share-btn" aria-label="Share this sky" title="Share">⤴</button>
+        <button type="button" class="icon-btn" id="full-btn" aria-label="Full screen" title="Full screen">⛶</button>
+      </div>
+
+      <div class="sky-bottom">
+        <button type="button" class="icon-btn play" id="play-btn" aria-pressed="false" aria-label="Play time" title="Play time">▶</button>
+        <label class="time"><span class="visually-hidden">Time of night</span>
+          <input type="range" id="time" min="0" max="720" step="5" value="180" aria-describedby="time-label">
+          <output id="time-label">21:00</output>
+        </label>
+        <button type="button" class="compass" id="compass" aria-label="Compass. Activate to face the Qibla" title="Face the Qibla (Kaaba)">
+          <svg viewBox="-50 -50 100 100" aria-hidden="true">
+            <circle r="46" class="c-ring"/>
+            <g id="compass-dial">
+              <text y="-32" class="c-n">N</text><text x="34" y="4" class="c-t">E</text><text y="40" class="c-t">S</text><text x="-34" y="4" class="c-t">W</text>
+              <g id="qibla-mark"><path d="M0,-44 L5,-34 L-5,-34 Z" class="c-q"/><rect x="-4" y="-30" width="8" height="8" class="c-k"/></g>
+            </g>
+            <path d="M0,-24 L5,0 L0,6 L-5,0 Z" class="c-needle"/>
+          </svg>
+          <span id="heading" class="c-read">W</span>
+        </button>
+      </div>
+
+      <div id="info" class="sky-card" role="dialog" aria-modal="false" aria-labelledby="info-title" hidden></div>
+      <div id="place-panel" class="sky-sheet" role="dialog" aria-labelledby="place-title" hidden></div>
+      <div id="date-panel" class="sky-sheet" role="dialog" aria-labelledby="date-title" hidden></div>
+      <div id="objects-panel" class="sky-sheet" role="dialog" aria-labelledby="objects-title" hidden></div>
+      <div id="quest-panel" class="sky-sheet" role="dialog" aria-labelledby="quest-title" hidden></div>
+      <p id="hint" class="sky-hint" aria-live="polite"></p>
+    </div>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

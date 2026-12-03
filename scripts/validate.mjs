@@ -292,6 +292,35 @@ export function checkLandcover(lc, exists) {
   return r;
 }
 
+/** Night-sky data: star rows, star names, constellation lines, Sun/Moon/planet and Hijri month names. */
+export function checkSky(stars, cons, names) {
+  const r = result();
+  const okRaDec = (ra, dec) => Number.isFinite(ra) && Number.isFinite(dec) && ra >= 0 && ra < 360 && dec >= -90 && dec <= 90;
+  const rows = stars?.stars ?? [];
+  if (rows.length < 5000) r.errors.push(`stars.json has ${rows.length} stars; expected the Bright Star Catalogue (≥ 5,000)`);
+  const hrs = new Set();
+  rows.forEach(([ra, dec, mag, , hr], i) => {
+    if (!okRaDec(ra, dec) || !Number.isFinite(mag)) r.errors.push(`stars[${i}] (HR ${hr}): bad position or magnitude`);
+    hrs.add(hr);
+  });
+  for (let i = 1; i < rows.length; i++) if (rows[i][2] < rows[i - 1][2]) { r.errors.push('stars must be sorted brightest first'); break; }
+  for (const n of stars?.names?.list ?? []) {
+    if (!hrs.has(n.hr)) r.errors.push(`star name "${n.en}": HR ${n.hr} is not in the catalogue`);
+    if (n.bn !== undefined && !/^[ঀ-৿\s]+$/.test(n.bn)) r.errors.push(`star name "${n.en}": bn "${n.bn}" is not plain Bengali`);
+  }
+  const list = cons?.constellations ?? [];
+  if (list.length < 88) r.errors.push(`expected the 88 IAU constellations, found ${list.length}`);
+  for (const c of list) {
+    if (!c.id || !c.en) r.errors.push(`constellation ${JSON.stringify(c.id)}: missing id or name`);
+    if (!okRaDec(...(c.label ?? []))) r.errors.push(`constellation "${c.id}": bad label point`);
+    if ((c.lines ?? []).some((l) => l.length < 2 || l.some(([ra, dec]) => !okRaDec(ra, dec)))) r.errors.push(`constellation "${c.id}": bad line coordinates`);
+  }
+  if (names?.months?.length !== 12 || names.months.some((m, i) => m.n !== i + 1 || !m.en)) r.errors.push('names.json must list the 12 Hijri months in order');
+  for (const k of ['sun', 'moon', 'mercury', 'venus', 'mars', 'jupiter', 'saturn']) if (!names?.bodies?.[k]?.en) r.errors.push(`names.json: missing body "${k}"`);
+  r.info.push(`${rows.length} stars, ${stars?.names?.list?.length ?? 0} named, ${list.length} constellations`);
+  return r;
+}
+
 // ---------- stats + knowledge ----------
 
 function requireFields(obj, fields, where, r) {
@@ -625,6 +654,12 @@ export function runAll(root) {
   group('Cities and towns (headquarters, links)', checkCities(geo.cities, geo['urban-centres']));
   group('Unions (data/geo/unions/)', checkUnions((rel) => { try { return exists(rel) ? JSON.parse(readFileSync(join(root, rel), 'utf8')) : undefined; } catch { return undefined; } }, admin));
   withLoad('Land cover overlays (data/geo/landcover.json)', 'data/geo/landcover.json', (d) => checkLandcover(d, exists));
+  {
+    const sk = result();
+    const [stars, cons, names] = ['data/sky/stars.json', 'data/sky/constellations.json', 'data/sky/names.json'].map((rel) => load(rel, sk));
+    const c = checkSky(stars, cons, names);
+    group('Night sky (data/sky/)', { errors: [...sk.errors, ...c.errors], warnings: c.warnings, info: c.info });
+  }
 
   // Sources: registry files listed in index.json, refs collected from every JSON/GeoJSON under data/
   const sr = result();
@@ -646,7 +681,7 @@ export function runAll(root) {
   group('Sources (data/sources/)', { errors: [...sr.errors, ...s.errors], warnings: [...sr.warnings, ...s.warnings], info: s.info });
 
   const site = checkSite(root);
-  for (const p of ['index.html', 'earth.html', 'atlas.html', 'about.html', 'vendor/maplibre-gl/maplibre-gl.js']) if (!exists(p)) site.errors.unshift(`${p} is missing`);
+  for (const p of ['index.html', 'earth.html', 'sky.html', 'atlas.html', 'about.html', 'vendor/maplibre-gl/maplibre-gl.js']) if (!exists(p)) site.errors.unshift(`${p} is missing`);
   group('Site links and assets', site);
 
   const counts = countStatuses([stats, knowledge]);
