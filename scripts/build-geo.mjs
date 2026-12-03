@@ -146,7 +146,7 @@ async function waterwaysRaw() {
 }
 
 async function waterRaw() {
-  await overpass('osm-water.json', '(wr[natural=water][name][water!~"^(river|canal|stream|ditch|drain|pond|fishpond|wastewater|basin|moat)$"];wr[natural=wetland][name];);out tags geom;');
+  await overpass('osm-water.json', '(wr[natural=water][name][water!~"^(river|canal|stream|ditch|drain|pond|fishpond|wastewater|basin|moat)$"];wr[natural=wetland][name];);out geom;'); // not "out tags geom": relations need their member ways
   const conv = join(CACHE, 'water.geojson');
   if (!existsSync(conv)) execFileSync('npx', ['-y', 'osmtogeojson@3.0.0-beta.5', `"${join(CACHE, 'osm-water.json')}"`, '>', `"${conv}"`], { cwd: ROOT, shell: true, stdio: ['ignore', 'ignore', 'inherit'] });
   const gj = JSON.parse(readFileSync(conv, 'utf8'));
@@ -242,6 +242,7 @@ mapshaper('-i', waterways, ...CLIP, '-dissolve', 'key', 'copy-fields=name_bn', '
 // Water bodies of at least 1 km² only: Bangladesh has hundreds of thousands of mapped ponds.
 mapshaper('-i', water, ...CLIP, '-dissolve2', 'key', 'copy-fields=name_bn,kind',
   '-filter', '"this.area >= 1e6"', '-simplify', 'interval=100', 'keep-shapes', '-clean', ...GEO('waterbodies'));
+mapshaper('-i', 'data/geo/waterbodies.geojson', '-clean', ...GEO('waterbodies'), 'force'); // re-clean after rounding (Kaptai Lake)
 
 const divName = new Map(admin.divisions.map((d) => [d.id, d.name]));
 const distName = new Map(admin.districts.map((d) => [d.id, d.name]));
